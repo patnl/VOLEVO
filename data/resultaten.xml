@@ -4,8 +4,16 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Sun, 29 Nov 2026 10:27:26 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:42:42 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss" rel="self" type="text/xml"/>
+    <item>
+      <title><![CDATA[vc De Where MC - VOLEVO MC, Uitslag: 0-2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2101326</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2101326</guid>
+      <description><![CDATA[Wedstrijd: vc De Where MC - VOLEVO MC, Uitslag: 0-2, Setstanden: 20-25, 9-25]]></description>
+      <pubDate>Sun, 29 Nov 2026 10:50:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
     <item>
       <title><![CDATA[OKK '70 HS 1 - VOLEVO HS 1, Uitslag: 3-2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/1963858</link>
