@@ -4,16 +4,8 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Mon, 30 Nov 2026 01:14:55 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:39:56 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
-    <item>
-      <title><![CDATA[: VSTS MA 1 - VOLEVO MA 3]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2099692</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2099692</guid>
-      <description><![CDATA[Wedstrijd: 3000MA1J1 DC, Datum: , Speellocatie: De Sporthoeve, Vromade 1, 2411LG  Bodegraven]]></description>
-      <pubDate/>
-      <nevobo:status>gepland</nevobo:status>
-    </item>
     <item>
       <title><![CDATA[3 dec 19:30: VOLEVO MB 3 - VCH MB 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2029457</link>
@@ -52,6 +44,14 @@
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2029769</guid>
       <description><![CDATA[Wedstrijd: 3000XC1H1 CE, Datum: zaterdag 5 december, 12:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
       <pubDate>Sat, 05 Dec 2026 12:30:00 +0100</pubDate>
+      <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[10 dec 19:30: VSTS MA 1 - VOLEVO MA 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2099692</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2099692</guid>
+      <description><![CDATA[Wedstrijd: 3000MA1J1 DC, Datum: donderdag 10 december, 19:30, Speellocatie: De Sporthoeve, Vromade 1, 2411LG  Bodegraven]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:30:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
