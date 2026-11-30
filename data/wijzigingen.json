@@ -1,6 +1,27 @@
 {
-  "bijgewerkt": "2026-11-29T20:51:14+00:00",
+  "bijgewerkt": "2026-11-30T08:52:55+00:00",
   "wijzigingen": [
+    {
+      "id": "verplaatst|None|VSTS MA 1|VOLEVO MA 3|2026-12-10T19:30:00+01:00|VSTS MA 1|VOLEVO MA 3",
+      "gezien": "2026-11-30T08:52:55+00:00",
+      "soort": "verplaatst",
+      "thuis": "VSTS MA 1",
+      "uit": "VOLEVO MA 3",
+      "van": {
+        "tijdstip": null,
+        "hal": "De Sporthoeve",
+        "plaats": "Bodegraven",
+        "status": "gepland"
+      },
+      "naar": {
+        "tijdstip": "2026-12-10T19:30:00+01:00",
+        "hal": "De Sporthoeve",
+        "plaats": "Bodegraven",
+        "status": "gepland"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
     {
       "id": "verplaatst|None|Dosko MA 1|VOLEVO MA 1|2026-12-17T20:00:00+01:00|Dosko MA 1|VOLEVO MA 1",
       "gezien": "2026-11-27T21:34:16+00:00",
@@ -2868,22 +2889,6 @@
       "uit": "Zovoc L4 8",
       "van": {
         "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T12:40:00+01:00|VOLEVO L4 4|DEO L4 2|None",
-      "gezien": "2026-11-12T20:17:36+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L4 4",
-      "uit": "DEO L4 2",
-      "van": {
-        "tijdstip": "2026-11-21T12:40:00+01:00",
         "hal": "Houtrust sporthal",
         "plaats": "'s-Gravenhage",
         "status": "concept"
