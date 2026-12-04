@@ -4,8 +4,24 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Fri, 04 Dec 2026 16:57:36 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:04:29 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss" rel="self" type="text/xml"/>
+    <item>
+      <title><![CDATA[GGV HS 1 - VOLEVO HS 5, Uitslag: 4-0]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2018006</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2018006</guid>
+      <description><![CDATA[Wedstrijd: GGV HS 1 - VOLEVO HS 5, Uitslag: 4-0, Setstanden: 25-15, 38-36, 25-14, 25-8]]></description>
+      <pubDate>Fri, 04 Dec 2026 20:00:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[Gemini-Kangeroes MB 1 - VOLEVO MB 2, Uitslag: 1-3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2029506</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2029506</guid>
+      <description><![CDATA[Wedstrijd: Gemini-Kangeroes MB 1 - VOLEVO MB 2, Uitslag: 1-3, Setstanden: 8-25, 19-25, 15-25, 25-17]]></description>
+      <pubDate>Fri, 04 Dec 2026 19:30:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
     <item>
       <title><![CDATA[VOLEVO DS 2 - Compaen DS 2, Uitslag: 1-3]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2009740</link>
