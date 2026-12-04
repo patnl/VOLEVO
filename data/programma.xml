@@ -4,24 +4,8 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Thu, 03 Dec 2026 11:15:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:10:11 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
-    <item>
-      <title><![CDATA[3 dec 19:30: VOLEVO MB 3 - VCH MB 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2029457</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2029457</guid>
-      <description><![CDATA[Wedstrijd: 3000MB1H1 CA, Datum: donderdag 3 december, 19:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
-      <pubDate>Thu, 03 Dec 2026 19:30:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[3 dec 21:00: VOLEVO DS 2 - Compaen DS 2]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2009740</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2009740</guid>
-      <description><![CDATA[Wedstrijd: 30003BD   IG, Datum: donderdag 3 december, 21:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
-    </item>
     <item>
       <title><![CDATA[4 dec 19:30: Gemini-Kangeroes MB 1 - VOLEVO MB 2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2029506</link>
@@ -191,12 +175,92 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[12 dec 13:30: Inter Rijswijk L5 3 - VOLEVO L5 7]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105004</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105004</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADGB, Datum: zaterdag 12 december, 13:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 13:30: VOLEVO L5 9 - Inter Rijswijk L5 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2104998</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2104998</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADHA, Datum: zaterdag 12 december, 13:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 13:30: VOLEVO L5 6 - Inter Rijswijk L5 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105014</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105014</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51BDAB, Datum: zaterdag 12 december, 13:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 13:30: VOLEVO L5 8 - Zovoc L5 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105020</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105020</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51BDCD, Datum: zaterdag 12 december, 13:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 13:50: Zovoc L5 2 - VOLEVO L5 10]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2104999</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2104999</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADED, Datum: zaterdag 12 december, 13:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 13:50: Zovoc L5 3 - VOLEVO L5 9]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105005</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105005</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADFH, Datum: zaterdag 12 december, 13:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 13:50: Inter Rijswijk L5 4 - VOLEVO L5 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105015</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105015</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51BDEA, Datum: zaterdag 12 december, 13:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 13:50: Zovoc L5 4 - VOLEVO L5 8]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105021</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105021</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51BDFC, Datum: zaterdag 12 december, 13:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[12 dec 14:00: Zovoc MB 1 - VOLEVO MB 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2025639</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2025639</guid>
       <description><![CDATA[Wedstrijd: 3000MBHB1 FE, Datum: zaterdag 12 december, 14:00, Speellocatie: De Limiet, Buytenparklaan 6, 2717AX  Zoetermeer]]></description>
       <pubDate>Sat, 12 Dec 2026 14:00:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 14:10: VOLEVO L5 7 - Zovoc L5 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105000</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105000</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADBE, Datum: zaterdag 12 december, 14:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 14:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 14:10: VOLEVO L5 10 - Monza L5 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105006</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105006</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADDC, Datum: zaterdag 12 december, 14:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 14:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[12 dec 14:15: ZVH JA 2 - VOLEVO JA 1]]></title>
@@ -215,12 +279,44 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[12 dec 14:30: VOLEVO L5 7 - VOLEVO L5 9]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105001</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105001</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADBH, Datum: zaterdag 12 december, 14:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 14:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 14:30: VOLEVO L5 6 - VOLEVO L5 8]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105017</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105017</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51BDAC, Datum: zaterdag 12 december, 14:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 14:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[12 dec 14:30: Kalinko JC 1 - VOLEVO MC 5]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2031067</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2031067</guid>
       <description><![CDATA[Wedstrijd: 3000XC2P1 ED, Datum: zaterdag 12 december, 14:30, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
       <pubDate>Sat, 12 Dec 2026 14:30:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 14:50: VOLEVO L5 10 - Zovoc L5 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105002</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105002</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADDF, Datum: zaterdag 12 december, 14:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 14:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 14:50: Zovoc L5 4 - VOLEVO L5 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105024</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105024</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51BDFA, Datum: zaterdag 12 december, 14:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 14:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[12 dec 15:00: VOLEVO HS 1 - Vollido HS 1]]></title>
@@ -245,6 +341,30 @@
       <description><![CDATA[Wedstrijd: 3000XC2O1 BA, Datum: zaterdag 12 december, 15:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
       <pubDate>Sat, 12 Dec 2026 15:00:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 15:10: Monza L5 1 - VOLEVO L5 7]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105003</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105003</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADCB, Datum: zaterdag 12 december, 15:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 15:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 15:10: VOLEVO L5 9 - VOLEVO L5 10]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105009</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105009</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51ADHD, Datum: zaterdag 12 december, 15:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 15:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[12 dec 15:10: VOLEVO L5 8 - Inter Rijswijk L5 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2105019</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2105019</guid>
+      <description><![CDATA[Wedstrijd: 3000VH51BDCE, Datum: zaterdag 12 december, 15:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 12 Dec 2026 15:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[12 dec 16:00: Zovoc JC 1 - VOLEVO MC 2]]></title>
