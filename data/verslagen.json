@@ -54,6 +54,12 @@
    "tekst": "VOLEVO DS 2 heeft thuis tegen Forza Hoogland DS 1 met 1-3 verloren. De ploeg liet in de vierde set zien wat er in zat en kan daar met vertrouwen op verder bouwen.",
    "tijd": "2026-11-21T15:00:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2009740": {
+   "gemaakt": "2026-12-04T08:41:12.425381+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO DS 2 speelde thuis tegen Compaen DS 2 en moest de winst met 1-3 aan de bezoekers laten. De ploeg pakte nog knap de vierde set met 25-23 en kan daar met vertrouwen op verder bouwen.",
+   "tijd": "2026-12-03T21:00:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2016268": {
    "gemaakt": "2026-11-27T02:23:54.193010+00:00",
    "model": "gpt-5.4-mini",
@@ -239,6 +245,12 @@
    "model": "gpt-5.4-mini",
    "tekst": "VOLEVO MA 6 speelde thuis tegen Kalinko MA 4 een spannende wedstrijd die nipt met 2-3 werd verloren. Na een sterke start bleef het team tot het einde knokken en kan het met vertrouwen vooruitkijken naar de volgende wedstrijd.",
    "tijd": "2026-11-21T17:30:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2029457": {
+   "gemaakt": "2026-12-04T08:41:12.425381+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO MB 3 heeft een spannende vijfsetter gespeeld tegen VCH MB 1 en na een sterke strijd met 3-2 gewonnen. De setstanden waren 25-27, 25-21, 25-23, 12-25 en 15-11.",
+   "tijd": "2026-12-03T19:30:00+01:00"
   },
   "https://api.nevobo.nl/permalink/wedstrijd/2029474": {
    "gemaakt": "2026-11-27T11:23:48.392682+00:00",
