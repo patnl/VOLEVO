@@ -1,6 +1,33 @@
 {
-  "bijgewerkt": "2026-12-04T08:09:19+00:00",
+  "bijgewerkt": "2026-12-04T21:09:32+00:00",
   "wijzigingen": [
+    {
+      "id": "verplaatst|2026-12-10T21:00:00+01:00|VOLEVO DS 3|Inter Rijswijk DS 2|2027-02-18T21:00:00+01:00|VOLEVO DS 3|Inter Rijswijk DS 2",
+      "gezien": "2026-12-04T21:09:32+00:00",
+      "soort": "verplaatst",
+      "thuis": "VOLEVO DS 3",
+      "uit": "Inter Rijswijk DS 2",
+      "van": {
+        "tijdstip": "2026-12-10T21:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "gepland"
+      },
+      "naar": {
+        "tijdstip": "2027-02-18T21:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "gepland"
+      },
+      "veldVoorheen": "4G",
+      "officials": [
+        {
+          "taak": "teller",
+          "team": "DS 1",
+          "opmerking": null
+        }
+      ]
+    },
     {
       "id": "nieuw|None|2026-12-12T13:30:00+01:00|Inter Rijswijk L5 3|VOLEVO L5 7",
       "gezien": "2026-12-04T08:09:19+00:00",
@@ -2823,27 +2850,6 @@
         "status": "concept"
       },
       "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T09:40:00+01:00|VOLEVO L3 7|Zovoc L3 2|2026-11-21T11:30:00+01:00|VOLEVO L3 7|Zovoc L3 2",
-      "gezien": "2026-11-12T20:17:36+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 7",
-      "uit": "Zovoc L3 2",
-      "van": {
-        "tijdstip": "2026-11-21T09:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
       "veldVoorheen": null,
       "officials": []
     }

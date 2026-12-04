@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T08:09:19+00:00",
+ "gegenereerd": "2026-12-04T21:09:32+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7639,7 +7639,7 @@
    "tijdstip": "2026-12-04T19:30:00+01:00",
    "thuis": "Gemini-Kangeroes MB 1",
    "uit": "VOLEVO MB 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Vliethorst",
    "plaats": "Voorschoten",
    "adres": "Burgemeester Van der Haarplein 9",
@@ -7647,7 +7647,7 @@
    "lat": 52.12202,
    "lon": 4.44616,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/e77374f1-7570-43c7-ac99-21db9e9b201b"
+   "dwf": "https://dwf.nevobo.nl/results/e77374f1-7570-43c7-ac99-21db9e9b201b/scoresheets/4585d2a6-c317-4b0a-ae78-175c8609a685"
   },
   {
    "tijdstip": "2026-12-04T20:00:00+01:00",
@@ -7690,20 +7690,6 @@
    "lon": 4.75181,
    "veld": "5",
    "dwf": "https://dwf.nevobo.nl/matches/1a0e0788-c434-464e-9919-f9695be63ae0"
-  },
-  {
-   "tijdstip": "2026-12-10T21:00:00+01:00",
-   "thuis": "VOLEVO DS 3",
-   "uit": "Inter Rijswijk DS 2",
-   "status": "gepland",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "6",
-   "dwf": "https://dwf.nevobo.nl/matches/5628d3ce-f8cc-4703-b68a-0dd53285d02f"
   },
   {
    "tijdstip": "2026-12-11T19:00:00+01:00",
@@ -9311,6 +9297,20 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/4773457e-e605-4ff7-92f8-53db08fa3147"
+  },
+  {
+   "tijdstip": "2027-02-18T21:00:00+01:00",
+   "thuis": "VOLEVO DS 3",
+   "uit": "Inter Rijswijk DS 2",
+   "status": "gepland",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "6",
+   "dwf": "https://dwf.nevobo.nl/matches/5628d3ce-f8cc-4703-b68a-0dd53285d02f"
   },
   {
    "tijdstip": "2027-02-20T15:30:00+01:00",
