@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-30T08:52:55+00:00",
+ "gegenereerd": "2026-12-04T08:09:19+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7611,7 +7611,7 @@
    "tijdstip": "2026-12-03T19:30:00+01:00",
    "thuis": "VOLEVO MB 3",
    "uit": "VCH MB 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7619,13 +7619,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/8997e4b0-de67-4b03-b3fe-977b05c609c6"
+   "dwf": "https://dwf.nevobo.nl/results/8997e4b0-de67-4b03-b3fe-977b05c609c6/scoresheets/d84175f4-0103-43c5-9c60-8cf3b4a7192d"
   },
   {
    "tijdstip": "2026-12-03T21:00:00+01:00",
    "thuis": "VOLEVO DS 2",
    "uit": "Compaen DS 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7633,7 +7633,7 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "6",
-   "dwf": "https://dwf.nevobo.nl/matches/2f7a28cf-c694-45c5-8485-0a6839fd6ff1"
+   "dwf": "https://dwf.nevobo.nl/results/2f7a28cf-c694-45c5-8485-0a6839fd6ff1/scoresheets/27530ca1-7161-4348-b079-e0f7c86caf89"
   },
   {
    "tijdstip": "2026-12-04T19:30:00+01:00",
@@ -7917,6 +7917,58 @@
   },
   {
    "tijdstip": "2026-12-12T13:30:00+01:00",
+   "thuis": "Inter Rijswijk L5 3",
+   "uit": "VOLEVO L5 7",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C2"
+  },
+  {
+   "tijdstip": "2026-12-12T13:30:00+01:00",
+   "thuis": "VOLEVO L5 6",
+   "uit": "Inter Rijswijk L5 2",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C4"
+  },
+  {
+   "tijdstip": "2026-12-12T13:30:00+01:00",
+   "thuis": "VOLEVO L5 8",
+   "uit": "Zovoc L5 1",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C5"
+  },
+  {
+   "tijdstip": "2026-12-12T13:30:00+01:00",
+   "thuis": "VOLEVO L5 9",
+   "uit": "Inter Rijswijk L5 1",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C1"
+  },
+  {
+   "tijdstip": "2026-12-12T13:30:00+01:00",
    "thuis": "VVV Delta JB 1",
    "uit": "VOLEVO JB 2",
    "status": "gepland",
@@ -7928,6 +7980,58 @@
    "lon": 4.32616,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/9143da3f-2dd5-4a18-ad0f-050e156ca482"
+  },
+  {
+   "tijdstip": "2026-12-12T13:50:00+01:00",
+   "thuis": "Inter Rijswijk L5 4",
+   "uit": "VOLEVO L5 6",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C4"
+  },
+  {
+   "tijdstip": "2026-12-12T13:50:00+01:00",
+   "thuis": "Zovoc L5 2",
+   "uit": "VOLEVO L5 10",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C1"
+  },
+  {
+   "tijdstip": "2026-12-12T13:50:00+01:00",
+   "thuis": "Zovoc L5 3",
+   "uit": "VOLEVO L5 9",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C2"
+  },
+  {
+   "tijdstip": "2026-12-12T13:50:00+01:00",
+   "thuis": "Zovoc L5 4",
+   "uit": "VOLEVO L5 8",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C5"
   },
   {
    "tijdstip": "2026-12-12T14:00:00+01:00",
@@ -7942,6 +8046,32 @@
    "lon": 4.46189,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/31c82265-b4a8-4e06-aa1d-9a60ede1f994"
+  },
+  {
+   "tijdstip": "2026-12-12T14:10:00+01:00",
+   "thuis": "VOLEVO L5 10",
+   "uit": "Monza L5 1",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C2"
+  },
+  {
+   "tijdstip": "2026-12-12T14:10:00+01:00",
+   "thuis": "VOLEVO L5 7",
+   "uit": "Zovoc L5 2",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C1"
   },
   {
    "tijdstip": "2026-12-12T14:15:00+01:00",
@@ -7986,6 +8116,58 @@
    "dwf": "https://dwf.nevobo.nl/matches/d2e13d38-2a67-4c8c-954e-0d09afebf5d5"
   },
   {
+   "tijdstip": "2026-12-12T14:30:00+01:00",
+   "thuis": "VOLEVO L5 6",
+   "uit": "VOLEVO L5 8",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C4"
+  },
+  {
+   "tijdstip": "2026-12-12T14:30:00+01:00",
+   "thuis": "VOLEVO L5 7",
+   "uit": "VOLEVO L5 9",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C1"
+  },
+  {
+   "tijdstip": "2026-12-12T14:50:00+01:00",
+   "thuis": "VOLEVO L5 10",
+   "uit": "Zovoc L5 3",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C1"
+  },
+  {
+   "tijdstip": "2026-12-12T14:50:00+01:00",
+   "thuis": "Zovoc L5 4",
+   "uit": "VOLEVO L5 6",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C5"
+  },
+  {
    "tijdstip": "2026-12-12T15:00:00+01:00",
    "thuis": "VOLEVO HS 1",
    "uit": "Vollido HS 1",
@@ -8026,6 +8208,45 @@
    "lon": 4.39517,
    "veld": "6",
    "dwf": "https://dwf.nevobo.nl/matches/e6098abf-de5b-4807-b21f-8ddcb212d27c"
+  },
+  {
+   "tijdstip": "2026-12-12T15:10:00+01:00",
+   "thuis": "Monza L5 1",
+   "uit": "VOLEVO L5 7",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C1"
+  },
+  {
+   "tijdstip": "2026-12-12T15:10:00+01:00",
+   "thuis": "VOLEVO L5 8",
+   "uit": "Inter Rijswijk L5 4",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C4"
+  },
+  {
+   "tijdstip": "2026-12-12T15:10:00+01:00",
+   "thuis": "VOLEVO L5 9",
+   "uit": "VOLEVO L5 10",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "C2"
   },
   {
    "tijdstip": "2026-12-12T16:00:00+01:00",
