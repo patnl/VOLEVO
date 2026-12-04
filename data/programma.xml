@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Fri, 04 Dec 2026 08:10:11 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:57:33 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[4 dec 19:30: Gemini-Kangeroes MB 1 - VOLEVO MB 2]]></title>
@@ -36,14 +36,6 @@
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2099692</guid>
       <description><![CDATA[Wedstrijd: 3000MA1J1 DC, Datum: donderdag 10 december, 19:30, Speellocatie: De Sporthoeve, Vromade 1, 2411LG  Bodegraven]]></description>
       <pubDate>Thu, 10 Dec 2026 19:30:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[10 dec 21:00: VOLEVO DS 3 - Inter Rijswijk DS 2]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2009694</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2009694</guid>
-      <description><![CDATA[Wedstrijd: 30003CD   HD, Datum: donderdag 10 december, 21:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
-      <pubDate>Thu, 10 Dec 2026 21:00:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
@@ -972,6 +964,14 @@
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2041532</guid>
       <description><![CDATA[Wedstrijd: 3000D2K   DH, Datum: dinsdag 16 februari, 21:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
       <pubDate>Tue, 16 Feb 2027 21:00:00 +0100</pubDate>
+      <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[18 feb 21:00: VOLEVO DS 3 - Inter Rijswijk DS 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2009694</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2009694</guid>
+      <description><![CDATA[Wedstrijd: 30003CD   HD, Datum: donderdag 18 februari, 21:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
+      <pubDate>Thu, 18 Feb 2027 21:00:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
