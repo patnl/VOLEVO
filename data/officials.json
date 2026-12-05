@@ -1,7 +1,7 @@
 {
  "bron": "https://volevo.nl/wp-content/uploads/2026/10/20261012-Officialbeurten-sept-dec-web.xlsx",
  "bestand": "20261012-Officialbeurten-sept-dec-web.xlsx",
- "ingelezen": "2026-11-30T16:11:48Z",
+ "ingelezen": "2026-12-05T13:44:53Z",
  "terugval": false,
  "veelTegelijk": [
   {
@@ -371,6 +371,15 @@
    "uit": "Compaen DS 2",
    "taak": "teller",
    "team": "HS 6",
+   "opmerking": null
+  },
+  {
+   "dag": "2026-12-10",
+   "tijd": "21:00",
+   "thuis": "VOLEVO DS 3",
+   "uit": "Inter Rijswijk DS 2",
+   "taak": "teller",
+   "team": "DS 1",
    "opmerking": null
   },
   {
@@ -2193,13 +2202,6 @@
    {
     "taak": "teller",
     "team": "ouders",
-    "opmerking": null
-   }
-  ],
-  "2026-12-10T21:00:00+01:00|VOLEVO DS 3|Inter Rijswijk DS 2": [
-   {
-    "taak": "teller",
-    "team": "DS 1",
     "opmerking": null
    }
   ],
