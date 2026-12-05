@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T21:09:32+00:00",
+ "gegenereerd": "2026-12-05T08:13:20+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7653,7 +7653,7 @@
    "tijdstip": "2026-12-04T20:00:00+01:00",
    "thuis": "GGV HS 1",
    "uit": "VOLEVO HS 5",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Sportcomplex 1574",
    "plaats": "Leiden",
    "adres": "Telderskade 399",
@@ -7661,7 +7661,7 @@
    "lat": 52.15016,
    "lon": 4.47528,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/dc64e689-14c6-425c-9e42-b6c439a072b3"
+   "dwf": "https://dwf.nevobo.nl/results/dc64e689-14c6-425c-9e42-b6c439a072b3/scoresheets/bebaecd1-761b-41ad-b2f8-cd0ec181db01"
   },
   {
    "tijdstip": "2026-12-05T12:30:00+01:00",
