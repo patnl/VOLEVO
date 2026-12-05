@@ -4,15 +4,15 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Sat, 05 Dec 2026 05:21:59 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:37:50 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
-      <title><![CDATA[5 dec 12:30: Inter Rijswijk JC 2 - VOLEVO JC 1]]></title>
+      <title><![CDATA[Inter Rijswijk JC 2 - VOLEVO JC 1, Uitslag: 0-4]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2029769</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2029769</guid>
-      <description><![CDATA[Wedstrijd: 3000XC1H1 CE, Datum: zaterdag 5 december, 12:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <description><![CDATA[Wedstrijd: Inter Rijswijk JC 2 - VOLEVO JC 1, Uitslag: 0-4, Setstanden: 2-25, 12-25, 13-25, 23-25]]></description>
       <pubDate>Sat, 05 Dec 2026 12:30:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
+      <nevobo:status>gespeeld</nevobo:status>
     </item>
     <item>
       <title><![CDATA[10 dec 19:30: VSTS MA 1 - VOLEVO MA 3]]></title>
