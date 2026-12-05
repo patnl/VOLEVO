@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-05T08:13:20+00:00",
+ "gegenereerd": "2026-12-05T20:48:45+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7667,7 +7667,7 @@
    "tijdstip": "2026-12-05T12:30:00+01:00",
    "thuis": "Inter Rijswijk JC 2",
    "uit": "VOLEVO JC 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7675,7 +7675,7 @@
    "lat": 52.04474,
    "lon": 4.33363,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/69360c94-e190-4e65-aa65-033c801e2ccb"
+   "dwf": "https://dwf.nevobo.nl/results/69360c94-e190-4e65-aa65-033c801e2ccb/scoresheets/531415ba-a849-4c8f-9b56-e7ee8f76702e"
   },
   {
    "tijdstip": "2026-12-10T19:30:00+01:00",
