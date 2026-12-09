@@ -1,5 +1,5 @@
 {
-  "opgehaald": "2026-11-18T10:30:31.561877+00:00",
+  "opgehaald": "2026-12-09T21:47:11.570442+00:00",
   "teams": {
     "VOLEVO DS 1": {
       "stand": "1e in Dames Tweede divisie E",
@@ -12,7 +12,7 @@
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/dames/2"
     },
     "VOLEVO DS 3": {
-      "stand": "4e in Dames Derde Divisie C",
+      "stand": "6e in Dames Derde Divisie C",
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/dames/3"
     },
@@ -22,7 +22,7 @@
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/dames/4"
     },
     "VOLEVO DS 5": {
-      "stand": "7e in Dames 2e Klasse K",
+      "stand": "5e in Dames 2e Klasse K",
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/dames/5"
     },
@@ -32,7 +32,7 @@
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/dames/6"
     },
     "VOLEVO DS 7": {
-      "stand": "10e in Dames 2e Klasse L",
+      "stand": "9e in Dames 2e Klasse L",
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/dames/7"
     },
@@ -72,7 +72,7 @@
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/heren/2"
     },
     "VOLEVO HS 3": {
-      "stand": "2e in Heren 1e Klasse G",
+      "stand": "3e in Heren 1e Klasse G",
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/heren/3"
     },
@@ -87,7 +87,7 @@
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/heren/5"
     },
     "VOLEVO HS 6": {
-      "stand": "1e in Heren 4e Klasse B",
+      "stand": "2e in Heren 4e Klasse B",
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/heren/6"
     },
@@ -117,7 +117,7 @@
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/meiden-a/4"
     },
     "VOLEVO MA 5": {
-      "stand": "2e in Meiden A 2e Klasse L Eerste helft",
+      "stand": "1e in Meiden A 2e Klasse L Eerste helft",
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/meiden-a/5"
     },
@@ -197,7 +197,7 @@
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/meiden-c/6"
     },
     "VOLEVO JC 1": {
-      "stand": "4e in C Jeugd 1e Klasse H Eerste helft",
+      "stand": "3e in C Jeugd 1e Klasse H Eerste helft",
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/jongens-c/1"
     },
@@ -340,6 +340,41 @@
       "stand": null,
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/volley-stars-level-3/8"
+    },
+    "VOLEVO JA": {
+      "stand": null,
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/jongens-a/0"
+    },
+    "VOLEVO JB": {
+      "stand": null,
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/jongens-b/0"
+    },
+    "VOLEVO JC": {
+      "stand": null,
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/jongens-c/0"
+    },
+    "VOLEVO MB": {
+      "stand": null,
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/meiden-b/0"
+    },
+    "VOLEVO MC": {
+      "stand": "1e in HTJ Meiden C poule A",
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/meiden-c/0"
+    },
+    "VOLEVO JC 2": {
+      "stand": null,
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/jongens-c/2"
+    },
+    "VOLEVO MC 7": {
+      "stand": null,
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/meiden-c/7"
     }
   }
 }
