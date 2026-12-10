@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-08T02:29:15+00:00",
+ "gegenereerd": "2026-12-10T23:21:12+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7681,7 +7681,7 @@
    "tijdstip": "2026-12-10T19:30:00+01:00",
    "thuis": "VSTS MA 1",
    "uit": "VOLEVO MA 3",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Sporthoeve",
    "plaats": "Bodegraven",
    "adres": "Vromade 1",
@@ -7689,7 +7689,7 @@
    "lat": 52.07717,
    "lon": 4.75181,
    "veld": "5",
-   "dwf": "https://dwf.nevobo.nl/matches/1a0e0788-c434-464e-9919-f9695be63ae0"
+   "dwf": "https://dwf.nevobo.nl/results/1a0e0788-c434-464e-9919-f9695be63ae0/scoresheets/654eefe6-f792-44f4-9308-00e71330394a"
   },
   {
    "tijdstip": "2026-12-11T19:00:00+01:00",
