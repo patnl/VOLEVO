@@ -4,23 +4,23 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Fri, 11 Dec 2026 04:30:09 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:01:18 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
-      <title><![CDATA[11 dec 19:00: Kalinko DS 7 - VOLEVO DS 5]]></title>
+      <title><![CDATA[Kalinko DS 7 - VOLEVO DS 5, Uitslag: 1-3]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2041541</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2041541</guid>
-      <description><![CDATA[Wedstrijd: 3000D2K   HD, Datum: vrijdag 11 december, 19:00, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
+      <description><![CDATA[Wedstrijd: Kalinko DS 7 - VOLEVO DS 5, Uitslag: 1-3, Setstanden: 25-21, 16-25, 24-26, 17-25]]></description>
       <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
+      <nevobo:status>gespeeld</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[11 dec 19:15: Setumup HS 1 - VOLEVO HS 5]]></title>
+      <title><![CDATA[Setumup HS 1 - VOLEVO HS 5, Uitslag: 0-4]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2017961</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2017961</guid>
-      <description><![CDATA[Wedstrijd: 3000H2F   HD, Datum: vrijdag 11 december, 19:15, Speellocatie: Het Spant, Larikslaan 20, 2451BV  Leimuiden]]></description>
+      <description><![CDATA[Wedstrijd: Setumup HS 1 - VOLEVO HS 5, Uitslag: 0-4, Setstanden: 14-25, 15-25, 20-25, 14-25]]></description>
       <pubDate>Fri, 11 Dec 2026 19:15:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
+      <nevobo:status>gespeeld</nevobo:status>
     </item>
     <item>
       <title><![CDATA[11 dec 19:30: Inter Rijswijk MC 1 - VOLEVO MC 1]]></title>
