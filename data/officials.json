@@ -1,8 +1,8 @@
 {
- "bron": "https://volevo.nl/wp-content/uploads/2026/10/20261012-Officialbeurten-sept-dec-web.xlsx",
- "bestand": "20261012-Officialbeurten-sept-dec-web.xlsx",
- "ingelezen": "2026-12-05T13:44:53Z",
- "terugval": false,
+ "bron": "data/officialbeurten.xlsx",
+ "bestand": "officialbeurten.xlsx",
+ "ingelezen": "2026-12-11T21:24:44Z",
+ "terugval": true,
  "veelTegelijk": [
   {
    "team": "DS 1",
@@ -218,7 +218,7 @@
    ]
   }
  ],
- "aantal": 340,
+ "aantal": 331,
  "nietGekoppeld": [
   {
    "dag": "2026-10-03",
@@ -245,7 +245,7 @@
    "uit": "DEO DS 2",
    "taak": "scheidsrechter (vaardigheidstraining)",
    "team": "HS 4",
-   "opmerking": "Verplaatst naar maart"
+   "opmerking": null
   },
   {
    "dag": "2026-10-09",
@@ -254,25 +254,7 @@
    "uit": "DEO DS 2",
    "taak": "teller",
    "team": "DS 9",
-   "opmerking": "Verplaatst naar maart"
-  },
-  {
-   "dag": "2026-10-14",
-   "tijd": "18.00",
-   "thuis": "VOLEVO JC 1",
-   "uit": "Velo JC 1",
-   "taak": "scheidsrechter (spelregeltoets)",
-   "team": "HS 6",
-   "opmerking": "Nieuw ingepland: bekerwedstrijd"
-  },
-  {
-   "dag": "2026-10-14",
-   "tijd": "18.00",
-   "thuis": "VOLEVO JC 1",
-   "uit": "Velo JC 1",
-   "taak": "teller",
-   "team": "ouders",
-   "opmerking": "Nieuw ingepland: bekerwedstrijd"
+   "opmerking": null
   },
   {
    "dag": "2026-10-17",
@@ -281,7 +263,7 @@
    "uit": "Limes MA 1",
    "taak": "scheidsrechter (spelregeltoets)",
    "team": "DS 2",
-   "opmerking": "Verplaatst naar 18 november"
+   "opmerking": "Let op! Spelen hoofdklasse"
   },
   {
    "dag": "2026-10-17",
@@ -290,7 +272,7 @@
    "uit": "Limes MA 1",
    "taak": "teller",
    "team": "MA 6",
-   "opmerking": "Verplaatst naar 18 november"
+   "opmerking": null
   },
   {
    "dag": "2026-10-17",
@@ -299,7 +281,7 @@
    "uit": "Kratos '08 MC 1",
    "taak": "scheidsrechter (spelregeltoets)",
    "team": "MA 4",
-   "opmerking": "Verplaatst naar 12 november"
+   "opmerking": null
   },
   {
    "dag": "2026-10-17",
@@ -308,7 +290,7 @@
    "uit": "Kratos '08 MC 1",
    "taak": "teller",
    "team": "ouders",
-   "opmerking": "Verplaatst naar 12 november"
+   "opmerking": null
   },
   {
    "dag": "2026-10-17",
@@ -317,7 +299,7 @@
    "uit": "Ancora RVV MB 1",
    "taak": "scheidsrechter (spelregeltoets)",
    "team": "HS 4",
-   "opmerking": "Verplaatst naar 12 november"
+   "opmerking": "Let op! Spelen hoofdklasse"
   },
   {
    "dag": "2026-10-17",
@@ -326,7 +308,7 @@
    "uit": "Ancora RVV MB 1",
    "taak": "teller",
    "team": "ouders",
-   "opmerking": "Verplaatst naar 12 november"
+   "opmerking": null
   },
   {
    "dag": "2026-10-17",
@@ -420,6 +402,13 @@
   }
  ],
  "botsingen": [
+  {
+   "dag": "2026-10-15",
+   "tijd": "21:00",
+   "team": "DS 3",
+   "taak": "scheidsrechter (vaardigheidstraining)",
+   "wedstrijd": "VOLEVO DS 7 - Sovicos DS 5"
+  },
   {
    "dag": "2026-12-17",
    "tijd": "21:00",
@@ -655,7 +644,7 @@
    {
     "taak": "scheidsrechter (spelregeltoets)",
     "team": "MA 6",
-    "opmerking": "No show: overgenomen door DS 9"
+    "opmerking": null
    },
    {
     "taak": "teller",
@@ -1007,7 +996,7 @@
    {
     "taak": "scheidsrechter (spelregeltoets)",
     "team": "JA 1",
-    "opmerking": "No show: overgenomen door DS 7"
+    "opmerking": null
    },
    {
     "taak": "teller",
@@ -1190,13 +1179,6 @@
     "opmerking": null
    }
   ],
-  "2026-10-15T21:00:00+02:00|VOLEVO DS 3|Inter Rijswijk DS 3": [
-   {
-    "taak": "teller",
-    "team": "HS 2",
-    "opmerking": "Nieuw ingepland: bekerwedstrijd"
-   }
-  ],
   "2026-10-15T21:00:00+02:00|VOLEVO DS 5|Sovicos DS 2": [
    {
     "taak": "scheidsrechter (vaardigheidstraining)",
@@ -1212,13 +1194,13 @@
   "2026-10-15T21:00:00+02:00|VOLEVO DS 7|Sovicos DS 5": [
    {
     "taak": "scheidsrechter (vaardigheidstraining)",
-    "team": "HS 4",
-    "opmerking": "DS 3 heeft eigen bekerwedstrijd"
+    "team": "DS 3",
+    "opmerking": null
    },
    {
     "taak": "teller",
-    "team": "DS 8",
-    "opmerking": "DS 3 heeft eigen bekerwedstrijd"
+    "team": "DS 4",
+    "opmerking": null
    }
   ],
   "2026-10-15T21:00:00+02:00|VOLEVO DS 9|Sovicos DS 7": [
@@ -1762,30 +1744,6 @@
     "opmerking": null
    }
   ],
-  "2026-11-12T18:00:00+01:00|VOLEVO MC 3|Kratos '08 MC 1": [
-   {
-    "taak": "scheidsrechter (spelregeltoets)",
-    "team": "DS 7",
-    "opmerking": null
-   },
-   {
-    "taak": "teller",
-    "team": "ouders",
-    "opmerking": null
-   }
-  ],
-  "2026-11-12T19:30:00+01:00|VOLEVO MB 1|Ancora RVV MB 1": [
-   {
-    "taak": "scheidsrechter (spelregeltoets)",
-    "team": "HS 4",
-    "opmerking": "Let op! Spelen hoofdklasse"
-   },
-   {
-    "taak": "teller",
-    "team": "ouders",
-    "opmerking": null
-   }
-  ],
   "2026-11-13T19:00:00+01:00|VOLEVO DS 7|SKC DS 3": [
    {
     "taak": "scheidsrechter (vaardigheidstraining)",
@@ -1874,18 +1832,6 @@
    {
     "taak": "teller",
     "team": "DS 7",
-    "opmerking": null
-   }
-  ],
-  "2026-11-18T21:00:00+01:00|VOLEVO MA 1|Limes MA 1": [
-   {
-    "taak": "scheidsrechter (spelregeltoets)",
-    "team": "DS 2",
-    "opmerking": "Let op! Spelen hoofdklasse"
-   },
-   {
-    "taak": "teller",
-    "team": "DS 6",
     "opmerking": null
    }
   ],
