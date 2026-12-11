@@ -966,6 +966,12 @@
    "tekst": "VOLEVO L3 8 heeft thuis een mooie overwinning geboekt op VELO L3 5: het werd 2-0 in sets. Met 28-10 als setstand was het een fijne wedstrijd voor VOLEVO.",
    "tijd": "2026-11-21T11:10:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2099692": {
+   "gemaakt": "2026-12-11T15:47:26.468546+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO MA 3 speelde uit bij VSTS MA 1 en verloor met 3-1 in sets. De derde set werd knap gepakt met 22-25; op naar de volgende wedstrijd!",
+   "tijd": "2026-12-10T19:30:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2099843": {
    "gemaakt": "2026-11-23T15:19:59.623940+00:00",
    "model": "gpt-5.4-mini",
