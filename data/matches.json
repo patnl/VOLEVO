@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T23:21:12+00:00",
+ "gegenereerd": "2026-12-12T09:53:12+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7695,7 +7695,7 @@
    "tijdstip": "2026-12-11T19:00:00+01:00",
    "thuis": "Kalinko DS 7",
    "uit": "VOLEVO DS 5",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Houtrust sporthal",
    "plaats": "'s-Gravenhage",
    "adres": "Laan van Poot 22",
@@ -7703,13 +7703,13 @@
    "lat": 52.08632,
    "lon": 4.26821,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/ada304a5-47df-4662-a1ac-957210f27c20"
+   "dwf": "https://dwf.nevobo.nl/results/ada304a5-47df-4662-a1ac-957210f27c20/scoresheets/a501ec81-85e1-4143-9819-b0718b005a50"
   },
   {
    "tijdstip": "2026-12-11T19:15:00+01:00",
    "thuis": "Setumup HS 1",
    "uit": "VOLEVO HS 5",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Het Spant",
    "plaats": "Leimuiden",
    "adres": "Larikslaan 20",
@@ -7717,13 +7717,13 @@
    "lat": 52.22369,
    "lon": 4.66605,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/6f7b33fe-6395-40f1-b910-3eefb20ff429"
+   "dwf": "https://dwf.nevobo.nl/results/6f7b33fe-6395-40f1-b910-3eefb20ff429/scoresheets/d16ee1b7-bd57-4f9b-9bee-169b554237e9"
   },
   {
    "tijdstip": "2026-12-11T19:30:00+01:00",
    "thuis": "Inter Rijswijk MC 1",
    "uit": "VOLEVO MC 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7731,13 +7731,13 @@
    "lat": 52.04474,
    "lon": 4.33363,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/a29a567b-55e5-4133-a523-501b73bd759b"
+   "dwf": "https://dwf.nevobo.nl/results/a29a567b-55e5-4133-a523-501b73bd759b/scoresheets/69a6c1c8-a086-4da3-a79c-bcdc4e8bf13b"
   },
   {
    "tijdstip": "2026-12-11T20:00:00+01:00",
    "thuis": "GGV HS 4",
    "uit": "VOLEVO HS 6",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Sportcomplex 1574",
    "plaats": "Leiden",
    "adres": "Telderskade 399",
@@ -7745,13 +7745,13 @@
    "lat": 52.15016,
    "lon": 4.47528,
    "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/a93728c4-6f4f-41c6-8201-01d9d55ec763"
+   "dwf": "https://dwf.nevobo.nl/results/a93728c4-6f4f-41c6-8201-01d9d55ec763/scoresheets/776b20ab-a0eb-4a9c-b07c-a957ea2bc04d"
   },
   {
    "tijdstip": "2026-12-11T21:30:00+01:00",
    "thuis": "Monza DS 3",
    "uit": "VOLEVO DS 9",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Wielepet",
    "plaats": "Monster",
    "adres": "Heijdseweg 9",
@@ -7759,7 +7759,7 @@
    "lat": 52.02805,
    "lon": 4.16851,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/6821b965-a388-465d-9c64-7bcef3803338"
+   "dwf": "https://dwf.nevobo.nl/results/6821b965-a388-465d-9c64-7bcef3803338/scoresheets/c098a28a-8124-42e9-9dd6-f68461c19e60"
   },
   {
    "tijdstip": "2026-12-12T10:45:00+01:00",
