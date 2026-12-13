@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-12T09:53:12+00:00",
+ "gegenereerd": "2026-12-13T04:48:58+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7765,7 +7765,7 @@
    "tijdstip": "2026-12-12T10:45:00+01:00",
    "thuis": "Ancora RVV MC 1",
    "uit": "VOLEVO JC 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Boorsmazaal",
    "plaats": "Katwijk ZH",
    "adres": "Zwanenburgstraat 61",
@@ -7773,13 +7773,13 @@
    "lat": 52.20326,
    "lon": 4.40189,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/ced3eae5-1d8d-458b-b501-803ce482331b"
+   "dwf": "https://dwf.nevobo.nl/results/ced3eae5-1d8d-458b-b501-803ce482331b/scoresheets/a0addbb5-9525-4905-89d3-a0f52050ddfd"
   },
   {
    "tijdstip": "2026-12-12T12:00:00+01:00",
    "thuis": "Kratos '08 DS 4",
    "uit": "VOLEVO DS 7",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Tanthof",
    "plaats": "Delft",
    "adres": "Henk van Riessenlaan 5",
@@ -7787,13 +7787,13 @@
    "lat": 51.97869,
    "lon": 4.36797,
    "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/e4b12183-d687-40da-83bc-6d894b409f47"
+   "dwf": "https://dwf.nevobo.nl/results/e4b12183-d687-40da-83bc-6d894b409f47/scoresheets/e53ab935-6eae-49f1-94f0-86bbaf7354ac"
   },
   {
    "tijdstip": "2026-12-12T12:15:00+01:00",
    "thuis": "ZVH JB 1",
    "uit": "VOLEVO JB 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Swanla",
    "plaats": "Zevenhuizen ZH",
    "adres": "Burgemeester Klinkhamerweg 86",
@@ -7801,13 +7801,13 @@
    "lat": 52.01443,
    "lon": 4.583,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/5e6cc425-2bfa-4753-8ad9-3f9118be8a32"
+   "dwf": "https://dwf.nevobo.nl/results/5e6cc425-2bfa-4753-8ad9-3f9118be8a32/scoresheets/0f03f186-dcc0-494d-8175-3992b1e766ae"
   },
   {
    "tijdstip": "2026-12-12T12:30:00+01:00",
    "thuis": "VOLEVO DS 4",
    "uit": "Ancora RVV DS 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7815,13 +7815,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/77ade012-a219-4e1c-995f-c929e76f0de8"
+   "dwf": "https://dwf.nevobo.nl/results/77ade012-a219-4e1c-995f-c929e76f0de8/scoresheets/85e18cbd-91a8-4330-8085-80a7a2fbf743"
   },
   {
    "tijdstip": "2026-12-12T12:30:00+01:00",
    "thuis": "VOLEVO JA 2",
    "uit": "Scarabee JA 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7829,13 +7829,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "6",
-   "dwf": "https://dwf.nevobo.nl/matches/8a770f65-1500-460b-9ab2-443a489616c9"
+   "dwf": "https://dwf.nevobo.nl/results/8a770f65-1500-460b-9ab2-443a489616c9/scoresheets/070b63d2-cb80-4bbc-b829-fe7de9c462a7"
   },
   {
    "tijdstip": "2026-12-12T12:30:00+01:00",
    "thuis": "VOLEVO MA 1",
    "uit": "ZVH MA 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7843,13 +7843,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/12d3a8e6-8a85-4b63-9ae6-717d82c501b8"
+   "dwf": "https://dwf.nevobo.nl/results/12d3a8e6-8a85-4b63-9ae6-717d82c501b8/scoresheets/fcf2421d-c7b5-4e6f-aa7c-c17f8ec9166c"
   },
   {
    "tijdstip": "2026-12-12T12:30:00+01:00",
    "thuis": "VOLEVO MA 3",
    "uit": "VSTS MA 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7857,13 +7857,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/42d9c034-de8e-4782-95d1-a3302f1f3af6"
+   "dwf": "https://dwf.nevobo.nl/results/42d9c034-de8e-4782-95d1-a3302f1f3af6/scoresheets/2e44d56b-b0ab-4f00-bec5-de873863b455"
   },
   {
    "tijdstip": "2026-12-12T12:30:00+01:00",
    "thuis": "VOLEVO MA 5",
    "uit": "Inter Rijswijk MA 4",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7871,13 +7871,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "5",
-   "dwf": "https://dwf.nevobo.nl/matches/76740a5f-f18a-4153-8f62-8bd2cc796a86"
+   "dwf": "https://dwf.nevobo.nl/results/76740a5f-f18a-4153-8f62-8bd2cc796a86/scoresheets/dcd6401b-1a8a-4746-ab0b-c108b47981a8"
   },
   {
    "tijdstip": "2026-12-12T12:30:00+01:00",
    "thuis": "VOLEVO MB 2",
    "uit": "Inter Rijswijk MB 3",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7885,13 +7885,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/c5501dea-0340-494b-a06d-14a05a41126b"
+   "dwf": "https://dwf.nevobo.nl/results/c5501dea-0340-494b-a06d-14a05a41126b/scoresheets/d9a4e93b-c73e-464f-b669-a77f1547df65"
   },
   {
    "tijdstip": "2026-12-12T12:30:00+01:00",
    "thuis": "VOLEVO MC 3",
    "uit": "Monza MC 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -7899,13 +7899,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/cb70a09e-36ea-43dc-8d5c-4b495c2c6756"
+   "dwf": "https://dwf.nevobo.nl/results/cb70a09e-36ea-43dc-8d5c-4b495c2c6756/scoresheets/1e05e5c9-0d3d-4777-82b7-b18830bd6b4b"
   },
   {
    "tijdstip": "2026-12-12T13:30:00+01:00",
    "thuis": "Inter Rijswijk L5 3",
    "uit": "VOLEVO L5 7",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7918,7 +7918,7 @@
    "tijdstip": "2026-12-12T13:30:00+01:00",
    "thuis": "VOLEVO L5 6",
    "uit": "Inter Rijswijk L5 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7931,7 +7931,7 @@
    "tijdstip": "2026-12-12T13:30:00+01:00",
    "thuis": "VOLEVO L5 8",
    "uit": "Zovoc L5 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7944,7 +7944,7 @@
    "tijdstip": "2026-12-12T13:30:00+01:00",
    "thuis": "VOLEVO L5 9",
    "uit": "Inter Rijswijk L5 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7957,7 +7957,7 @@
    "tijdstip": "2026-12-12T13:30:00+01:00",
    "thuis": "VVV Delta JB 1",
    "uit": "VOLEVO JB 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Kerkpolder",
    "plaats": "Delft",
    "adres": "Kerkpolderweg 14",
@@ -7965,13 +7965,13 @@
    "lat": 51.98857,
    "lon": 4.32616,
    "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/9143da3f-2dd5-4a18-ad0f-050e156ca482"
+   "dwf": "https://dwf.nevobo.nl/results/9143da3f-2dd5-4a18-ad0f-050e156ca482/scoresheets/152115be-d90c-4526-a6b0-7cc2e2c06885"
   },
   {
    "tijdstip": "2026-12-12T13:50:00+01:00",
    "thuis": "Inter Rijswijk L5 4",
    "uit": "VOLEVO L5 6",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7984,7 +7984,7 @@
    "tijdstip": "2026-12-12T13:50:00+01:00",
    "thuis": "Zovoc L5 2",
    "uit": "VOLEVO L5 10",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -7997,7 +7997,7 @@
    "tijdstip": "2026-12-12T13:50:00+01:00",
    "thuis": "Zovoc L5 3",
    "uit": "VOLEVO L5 9",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8010,7 +8010,7 @@
    "tijdstip": "2026-12-12T13:50:00+01:00",
    "thuis": "Zovoc L5 4",
    "uit": "VOLEVO L5 8",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8023,7 +8023,7 @@
    "tijdstip": "2026-12-12T14:00:00+01:00",
    "thuis": "Zovoc MB 1",
    "uit": "VOLEVO MB 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Limiet",
    "plaats": "Zoetermeer",
    "adres": "Buytenparklaan 6",
@@ -8031,13 +8031,13 @@
    "lat": 52.06786,
    "lon": 4.46189,
    "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/31c82265-b4a8-4e06-aa1d-9a60ede1f994"
+   "dwf": "https://dwf.nevobo.nl/results/31c82265-b4a8-4e06-aa1d-9a60ede1f994/scoresheets/acd6405f-bf88-4600-8e61-ff65df273804"
   },
   {
    "tijdstip": "2026-12-12T14:10:00+01:00",
    "thuis": "VOLEVO L5 10",
    "uit": "Monza L5 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8050,7 +8050,7 @@
    "tijdstip": "2026-12-12T14:10:00+01:00",
    "thuis": "VOLEVO L5 7",
    "uit": "Zovoc L5 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8063,7 +8063,7 @@
    "tijdstip": "2026-12-12T14:15:00+01:00",
    "thuis": "ZVH JA 2",
    "uit": "VOLEVO JA 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Swanla",
    "plaats": "Zevenhuizen ZH",
    "adres": "Burgemeester Klinkhamerweg 86",
@@ -8071,13 +8071,13 @@
    "lat": 52.01443,
    "lon": 4.583,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/eeb3a3be-28df-4176-9b5e-f87b1e218aae"
+   "dwf": "https://dwf.nevobo.nl/results/eeb3a3be-28df-4176-9b5e-f87b1e218aae/scoresheets/c8ad30e5-ffad-469a-b2da-025ff8338598"
   },
   {
    "tijdstip": "2026-12-12T14:30:00+01:00",
    "thuis": "Kalinko JC 1",
    "uit": "VOLEVO MC 5",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Houtrust sporthal",
    "plaats": "'s-Gravenhage",
    "adres": "Laan van Poot 22",
@@ -8085,13 +8085,13 @@
    "lat": 52.08632,
    "lon": 4.26821,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/8cd64b2d-9047-4aa7-af00-2ad8504b87a3"
+   "dwf": "https://dwf.nevobo.nl/results/8cd64b2d-9047-4aa7-af00-2ad8504b87a3/scoresheets/0b524653-5ea4-4e9a-9256-056c4e57b705"
   },
   {
    "tijdstip": "2026-12-12T14:30:00+01:00",
    "thuis": "Kalinko MA 4",
    "uit": "VOLEVO MA 6",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Houtrust sporthal",
    "plaats": "'s-Gravenhage",
    "adres": "Laan van Poot 22",
@@ -8099,13 +8099,13 @@
    "lat": 52.08632,
    "lon": 4.26821,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/d2e13d38-2a67-4c8c-954e-0d09afebf5d5"
+   "dwf": "https://dwf.nevobo.nl/results/d2e13d38-2a67-4c8c-954e-0d09afebf5d5/scoresheets/692d0580-6ec7-4ccc-b323-30c5b85cca8d"
   },
   {
    "tijdstip": "2026-12-12T14:30:00+01:00",
    "thuis": "VOLEVO L5 6",
    "uit": "VOLEVO L5 8",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8118,7 +8118,7 @@
    "tijdstip": "2026-12-12T14:30:00+01:00",
    "thuis": "VOLEVO L5 7",
    "uit": "VOLEVO L5 9",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8131,7 +8131,7 @@
    "tijdstip": "2026-12-12T14:50:00+01:00",
    "thuis": "VOLEVO L5 10",
    "uit": "Zovoc L5 3",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8144,7 +8144,7 @@
    "tijdstip": "2026-12-12T14:50:00+01:00",
    "thuis": "Zovoc L5 4",
    "uit": "VOLEVO L5 6",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8157,7 +8157,7 @@
    "tijdstip": "2026-12-12T15:00:00+01:00",
    "thuis": "VOLEVO HS 1",
    "uit": "Vollido HS 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8165,13 +8165,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/63c718ff-24ea-41d9-b03f-7084521da4b3"
+   "dwf": "https://dwf.nevobo.nl/results/63c718ff-24ea-41d9-b03f-7084521da4b3/scoresheets/15086722-cfc5-4157-9410-87df98a00568"
   },
   {
    "tijdstip": "2026-12-12T15:00:00+01:00",
    "thuis": "VOLEVO MA 4",
    "uit": "Kalinko MA 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8179,13 +8179,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "5",
-   "dwf": "https://dwf.nevobo.nl/matches/9795b6dc-a9d6-45e0-acb2-f477d117126c"
+   "dwf": "https://dwf.nevobo.nl/results/9795b6dc-a9d6-45e0-acb2-f477d117126c/scoresheets/939c6fa9-51e2-4bf1-82a0-d0aad9cb3f1c"
   },
   {
    "tijdstip": "2026-12-12T15:00:00+01:00",
    "thuis": "VOLEVO MC 4",
    "uit": "VollinGo MC 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8193,13 +8193,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "6",
-   "dwf": "https://dwf.nevobo.nl/matches/e6098abf-de5b-4807-b21f-8ddcb212d27c"
+   "dwf": "https://dwf.nevobo.nl/results/e6098abf-de5b-4807-b21f-8ddcb212d27c/scoresheets/4072a142-6c9c-442c-92ae-911860c27df1"
   },
   {
    "tijdstip": "2026-12-12T15:10:00+01:00",
    "thuis": "Monza L5 1",
    "uit": "VOLEVO L5 7",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8212,7 +8212,7 @@
    "tijdstip": "2026-12-12T15:10:00+01:00",
    "thuis": "VOLEVO L5 8",
    "uit": "Inter Rijswijk L5 4",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8225,7 +8225,7 @@
    "tijdstip": "2026-12-12T15:10:00+01:00",
    "thuis": "VOLEVO L5 9",
    "uit": "VOLEVO L5 10",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
    "adres": "de Bruyn Kopsstraat 1",
@@ -8238,7 +8238,7 @@
    "tijdstip": "2026-12-12T16:00:00+01:00",
    "thuis": "Zovoc JC 1",
    "uit": "VOLEVO MC 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Limiet",
    "plaats": "Zoetermeer",
    "adres": "Buytenparklaan 6",
@@ -8246,13 +8246,13 @@
    "lat": 52.06786,
    "lon": 4.46189,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/65285fed-de21-4fa2-a0d0-1f88ece02685"
+   "dwf": "https://dwf.nevobo.nl/results/65285fed-de21-4fa2-a0d0-1f88ece02685/scoresheets/10ba0fa6-1b84-41f6-a4e0-9d8cf8d7702d"
   },
   {
    "tijdstip": "2026-12-12T16:15:00+01:00",
    "thuis": "ZVH HS 3",
    "uit": "VOLEVO HS 4",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Swanla",
    "plaats": "Zevenhuizen ZH",
    "adres": "Burgemeester Klinkhamerweg 86",
@@ -8260,13 +8260,13 @@
    "lat": 52.01443,
    "lon": 4.583,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/269b46ab-a24a-4e51-b7d6-f490cde23ed0"
+   "dwf": "https://dwf.nevobo.nl/results/269b46ab-a24a-4e51-b7d6-f490cde23ed0/scoresheets/3ea64972-abf8-4104-9083-0533c897cb56"
   },
   {
    "tijdstip": "2026-12-12T17:30:00+01:00",
    "thuis": "VOLEVO DS 1",
    "uit": "Inter Rijswijk DS 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8274,13 +8274,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/7ee00a7f-041d-4119-ab73-d374f1cce5ce"
+   "dwf": "https://dwf.nevobo.nl/results/7ee00a7f-041d-4119-ab73-d374f1cce5ce/scoresheets/b73030b8-6600-442d-ae27-23fe5190c517"
   },
   {
    "tijdstip": "2026-12-12T17:30:00+01:00",
    "thuis": "VOLEVO HS 2",
    "uit": "Leython DC HS 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8288,13 +8288,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "5",
-   "dwf": "https://dwf.nevobo.nl/matches/4f2cb9d2-6607-48fc-abaa-b661a9151cef"
+   "dwf": "https://dwf.nevobo.nl/results/4f2cb9d2-6607-48fc-abaa-b661a9151cef/scoresheets/ce8fd062-6e95-4a60-be7d-bf84101d9b1e"
   },
   {
    "tijdstip": "2026-12-12T18:00:00+01:00",
    "thuis": "Zovoc MB 5",
    "uit": "VOLEVO MB 4",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Limiet",
    "plaats": "Zoetermeer",
    "adres": "Buytenparklaan 6",
@@ -8302,13 +8302,13 @@
    "lat": 52.06786,
    "lon": 4.46189,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/e173c8f4-38be-4915-b66f-3d6fc80f3ac3"
+   "dwf": "https://dwf.nevobo.nl/results/e173c8f4-38be-4915-b66f-3d6fc80f3ac3/scoresheets/f1af1ccb-41c4-46d9-817f-1625de8f84bc"
   },
   {
    "tijdstip": "2026-12-12T20:00:00+01:00",
    "thuis": "Zovoc DS 5",
    "uit": "VOLEVO DS 6",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Limiet",
    "plaats": "Zoetermeer",
    "adres": "Buytenparklaan 6",
@@ -8316,7 +8316,7 @@
    "lat": 52.06786,
    "lon": 4.46189,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/829e9e52-29c3-4fd7-b840-95e3e003c21e"
+   "dwf": "https://dwf.nevobo.nl/results/829e9e52-29c3-4fd7-b840-95e3e003c21e/scoresheets/566dc8a1-c76d-48bf-8e45-cafcf7460a64"
   },
   {
    "tijdstip": "2026-12-17T20:00:00+01:00",
