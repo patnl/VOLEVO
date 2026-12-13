@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Sun, 13 Dec 2026 03:20:42 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:26:48 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[17 dec 20:00: Dosko MA 1 - VOLEVO MA 1]]></title>
@@ -671,11 +671,11 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[6 mrt 16:30: US DS 3 - VOLEVO DS 2]]></title>
+      <title><![CDATA[6 mrt 16:00: US DS 3 - VOLEVO DS 2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2009384</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2009384</guid>
-      <description><![CDATA[Wedstrijd: 30003BD   AI, Datum: zaterdag 6 maart, 16:30, Speellocatie: Amstelcampus, Tweede Boerhaavestraat 10, 1091AN  Amsterdam]]></description>
-      <pubDate>Sat, 06 Mar 2027 16:30:00 +0100</pubDate>
+      <description><![CDATA[Wedstrijd: 30003BD   AI, Datum: zaterdag 6 maart, 16:00, Speellocatie: Amstelcampus, Tweede Boerhaavestraat 10, 1091AN  Amsterdam]]></description>
+      <pubDate>Sat, 06 Mar 2027 16:00:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
