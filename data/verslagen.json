@@ -6,6 +6,12 @@
    "tekst": "VOLEVO DS 1 speelde een spannende uitwedstrijd tegen Van Rhijn Bouw Leython DC DS 2 en won met 2-3 in sets. Na een gelijkopgaande strijd met setstanden 25-23, 15-25, 25-22, 18-25 en 13-15, nam VOLEVO de overwinning mee naar Leidschendam.",
    "tijd": "2026-11-28T13:30:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/1963742": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO DS 1 speelde thuis tegen Inter Rijswijk DS 1 een spannende wedstrijd die pas in de vijfde set werd beslist. Ondanks de 2-3 nederlaag liet het team mooie veerkracht zien en kan het met trots terugkijken op de setzeges van 25-17 en 25-23.",
+   "tijd": "2026-12-12T17:30:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/1963744": {
    "gemaakt": "2026-11-22T21:14:15.888619+00:00",
    "model": "gpt-5.4-mini",
@@ -120,6 +126,12 @@
    "tekst": "VOLEVO HS 5 speelde uit tegen GGV HS 1 en verloor met 4-0. Vooral de tweede set was spannend met 38-36; kop op, volgende keer weer volle inzet!",
    "tijd": "2026-12-04T20:00:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2018085": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO HS 4 speelde uit bij ZVH HS 3 een sportieve wedstrijd en pakte knap een set. Ondanks de 3-1 nederlaag liet het team vechtlust zien en kan het met vertrouwen verder.",
+   "tijd": "2026-12-12T16:15:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2019461": {
    "gemaakt": "2026-11-27T11:23:48.392682+00:00",
    "model": "gpt-5.4-mini",
@@ -143,6 +155,12 @@
    "model": "gpt-5.4-mini",
    "tekst": "VOLEVO HS 2 speelde een spannende uitwedstrijd tegen VVV Delta HS 1, die na vijf sets met 3-2 werd beslist. Ondanks de nederlaag toonde VOLEVO veel strijdlust en kan het team met vertrouwen verder bouwen.",
    "tijd": "2026-11-13T21:30:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2020205": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO HS 2 speelde thuis tegen Leython DC HS 2 en verloor met 1-3 in sets. Ondanks het verlies liet het team in de vierde set zien wat het in huis heeft; op naar de volgende wedstrijd!",
+   "tijd": "2026-12-12T17:30:00+01:00"
   },
   "https://api.nevobo.nl/permalink/wedstrijd/2020211": {
    "gemaakt": "2026-11-24T12:55:27.207869+00:00",
@@ -318,6 +336,18 @@
    "tekst": "VOLEVO MB 4 en Inter Rijswijk MB 4 maakten er een spannende wedstrijd van, die pas in de vijfde set werd beslist. Na een mooie strijd trok VOLEVO met 3-2 aan het langste eind: 19-25, 25-23, 20-25, 26-24 en 15-13.",
    "tijd": "2026-11-21T17:30:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2030112": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO MB 4 speelde uit tegen Zovoc MB 5 en liet een sportieve wedstrijd zien. De thuisploeg won met 4-0 in sets: 25-20, 25-22, 25-19 en 25-16.",
+   "tijd": "2026-12-12T18:00:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2030146": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO MC 2 speelde uit tegen Zovoc JC 1 en verloor met 3-1 in sets. Ondanks de nederlaag waren de setstanden 25-22, 20-25, 25-21 en 25-20, dus er werden zeker mooie momenten meegenomen.",
+   "tijd": "2026-12-12T16:00:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2030157": {
    "gemaakt": "2026-11-27T02:23:54.193010+00:00",
    "model": "gpt-5.4-mini",
@@ -437,6 +467,12 @@
    "model": "gpt-5.4-mini",
    "tekst": "VOLEVO DS 5 heeft thuis een mooie overwinning geboekt op Zovoc DS 5 en won met 4-0. De setstanden waren 25-15, 28-26, 26-24 en 25-15.",
    "tijd": "2026-11-27T21:00:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2041546": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO DS 6 speelde een spannende uitwedstrijd tegen Zovoc DS 5, maar trok uiteindelijk aan het kortste eind met 3-1. Ondanks de nipte setstanden was het een mooie en sportieve wedstrijd, en er zijn genoeg aanknopingspunten om met vertrouwen verder te gaan.",
+   "tijd": "2026-12-12T20:00:00+01:00"
   },
   "https://api.nevobo.nl/permalink/wedstrijd/2041548": {
    "gemaakt": "2026-11-26T19:15:44.633691+00:00",
@@ -1043,6 +1079,24 @@
    "model": "gpt-5.4-mini",
    "tekst": "VOLEVO MC heeft uit bij vc De Where MC een mooie 0-2 overwinning behaald. Met setstanden van 20-25 en 9-25 werd het een sportieve wedstrijd waarin VOLEVO sterk de bovenhand had.",
    "tijd": "2026-11-29T10:50:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2105003": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO L5 7 speelde een wedstrijd tegen Monza L5 1 en moest de winst helaas aan de thuisploeg laten met 4-0 in sets. Ondanks de nederlaag blijven we positief en gaan we met goede moed verder.",
+   "tijd": "2026-12-12T15:10:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2105009": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO L5 9 won thuis met 4-0 van VOLEVO L5 10 en pakte daarmee een mooie overwinning. De setstanden waren 26-14 en 32-11.",
+   "tijd": "2026-12-12T15:10:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2105019": {
+   "gemaakt": "2026-12-13T13:50:43.868806+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO L5 8 heeft thuis met 4-0 gewonnen van Inter Rijswijk L5 4. De setstanden waren 24-8 en 21-12, een mooie en overtuigende overwinning!",
+   "tijd": "2026-12-12T15:10:00+01:00"
   }
  }
 }
