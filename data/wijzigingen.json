@@ -1,6 +1,27 @@
 {
-  "bijgewerkt": "2026-12-13T04:48:58+00:00",
+  "bijgewerkt": "2026-12-13T22:06:50+00:00",
   "wijzigingen": [
+    {
+      "id": "verplaatst|2027-03-06T16:30:00+01:00|US DS 3|VOLEVO DS 2|2027-03-06T16:00:00+01:00|US DS 3|VOLEVO DS 2",
+      "gezien": "2026-12-13T22:06:50+00:00",
+      "soort": "verplaatst",
+      "thuis": "US DS 3",
+      "uit": "VOLEVO DS 2",
+      "van": {
+        "tijdstip": "2027-03-06T16:30:00+01:00",
+        "hal": "Amstelcampus",
+        "plaats": "Amsterdam",
+        "status": "gepland"
+      },
+      "naar": {
+        "tijdstip": "2027-03-06T16:00:00+01:00",
+        "hal": "Amstelcampus",
+        "plaats": "Amsterdam",
+        "status": "gepland"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
     {
       "id": "verplaatst|2026-12-10T21:00:00+01:00|VOLEVO DS 3|Inter Rijswijk DS 2|2027-02-18T21:00:00+01:00|VOLEVO DS 3|Inter Rijswijk DS 2",
       "gezien": "2026-12-04T21:09:32+00:00",
@@ -2834,22 +2855,6 @@
         "plaats": "'s-Gravenhage",
         "status": "concept"
       },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T09:40:00+01:00|VOLEVO L2 1|Inter Rijswijk L2 1|None",
-      "gezien": "2026-11-12T20:17:36+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L2 1",
-      "uit": "Inter Rijswijk L2 1",
-      "van": {
-        "tijdstip": "2026-11-21T09:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
       "veldVoorheen": null,
       "officials": []
     }
