@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Tue, 15 Dec 2026 23:42:05 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:57:54 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[17 dec 20:00: Dosko MA 1 - VOLEVO MA 1]]></title>
@@ -85,6 +85,142 @@
       <description><![CDATA[Wedstrijd: 3000BX3C  06, Datum: zaterdag 19 december, 16:15, Speellocatie: Swanla, Burgemeester Klinkhamerweg 86, 2761BJ  Zevenhuizen ZH]]></description>
       <pubDate>Sat, 19 Dec 2026 16:15:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2113390</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2113390</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JB06AB, Datum: zaterdag 9 januari, 9:45, Speellocatie: Swanla, Burgemeester Klinkhamerweg 86, 2761BJ  Zevenhuizen ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:45:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:45: VOLEVO MB - Atak'55 MB]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112467</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112467</guid>
+      <description><![CDATA[Wedstrijd: 8000V-MB04AB, Datum: zaterdag 9 januari, 9:45, Speellocatie: Kees Boekehal, Kees Boekelaan 18, 3723BA  Bilthoven]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:45:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:45: VOLEVO MC - Volley2B MC]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112630</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112630</guid>
+      <description><![CDATA[Wedstrijd: 8000V-MC08AB, Datum: zaterdag 9 januari, 9:45, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:45:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:00: VOLEVO JA - Madjoe JA]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112202</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112202</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JA05CD, Datum: zaterdag 9 januari, 11:00, Speellocatie: Thijs van der Polshal, Jozef Israëlslaan 58, 3443CT  Woerden]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:00: VOLEVO JC - Zovoc JC]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2113439</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2113439</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JC02EA, Datum: zaterdag 9 januari, 11:00, Speellocatie: Yvonne van Gennip Sporthal, Sportweg 7, 2024CN  Haarlem]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:00: AVV Keistad JA - VOLEVO JA]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112199</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112199</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JA05BC, Datum: zaterdag 9 januari, 12:00, Speellocatie: Thijs van der Polshal, Jozef Israëlslaan 58, 3443CT  Woerden]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:00: Limes JC - VOLEVO JC]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2113436</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2113436</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JC02CE, Datum: zaterdag 9 januari, 12:00, Speellocatie: Yvonne van Gennip Sporthal, Sportweg 7, 2024CN  Haarlem]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:00: VOLEVO MB - VHZ MB]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112468</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112468</guid>
+      <description><![CDATA[Wedstrijd: 8000V-MB04AC, Datum: zaterdag 9 januari, 12:00, Speellocatie: Kees Boekehal, Kees Boekelaan 18, 3723BA  Bilthoven]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:00: VOLEVO MC - Spivo MC]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112631</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112631</guid>
+      <description><![CDATA[Wedstrijd: 8000V-MC08AC, Datum: zaterdag 9 januari, 12:00, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 13:00: VOLEVO JB - Volley2B JB]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2113393</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2113393</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JB06BD, Datum: zaterdag 9 januari, 13:00, Speellocatie: Swanla, Burgemeester Klinkhamerweg 86, 2761BJ  Zevenhuizen ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 13:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 14:00: VOLEVO JA - Zovoc JA]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112203</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112203</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JA05CE, Datum: zaterdag 9 januari, 14:00, Speellocatie: Thijs van der Polshal, Jozef Israëlslaan 58, 3443CT  Woerden]]></description>
+      <pubDate>Sat, 09 Jan 2027 14:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 14:00: V.V.Ouderkerk JC - VOLEVO JC]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2113438</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2113438</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JC02DE, Datum: zaterdag 9 januari, 14:00, Speellocatie: Yvonne van Gennip Sporthal, Sportweg 7, 2024CN  Haarlem]]></description>
+      <pubDate>Sat, 09 Jan 2027 14:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 14:00: Volley2B MB - VOLEVO MB]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112472</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112472</guid>
+      <description><![CDATA[Wedstrijd: 8000V-MB04DA, Datum: zaterdag 9 januari, 14:00, Speellocatie: Kees Boekehal, Kees Boekelaan 18, 3723BA  Bilthoven]]></description>
+      <pubDate>Sat, 09 Jan 2027 14:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 14:00: Sliedrecht Sport MC - VOLEVO MC]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112637</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112637</guid>
+      <description><![CDATA[Wedstrijd: 8000V-MC08DA, Datum: zaterdag 9 januari, 14:00, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
+      <pubDate>Sat, 09 Jan 2027 14:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:00: AMVJ-Martinus JA - VOLEVO JA]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2112198</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2112198</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JA05AC, Datum: zaterdag 9 januari, 15:00, Speellocatie: Thijs van der Polshal, Jozef Israëlslaan 58, 3443CT  Woerden]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:00: VOLEVO JB - Kalinko JB]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2113392</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2113392</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JB06BC, Datum: zaterdag 9 januari, 15:00, Speellocatie: Swanla, Burgemeester Klinkhamerweg 86, 2761BJ  Zevenhuizen ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:00: VOLEVO JC - Spaarnestad JC]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2113440</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2113440</guid>
+      <description><![CDATA[Wedstrijd: 8000V-JC02EB, Datum: zaterdag 9 januari, 16:00, Speellocatie: Yvonne van Gennip Sporthal, Sportweg 7, 2024CN  Haarlem]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[15 jan 19:00: VOLEVO DS 5 - DEO DS 2]]></title>
