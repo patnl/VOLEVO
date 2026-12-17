@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-16T08:51:07+00:00",
+ "gegenereerd": "2026-12-17T22:25:21+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -8322,7 +8322,7 @@
    "tijdstip": "2026-12-17T20:00:00+01:00",
    "thuis": "Dosko MA 1",
    "uit": "VOLEVO MA 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Stolp",
    "plaats": "Stolwijk",
    "adres": "Jan Steenlaan 16",
@@ -8330,13 +8330,13 @@
    "lat": 51.97357,
    "lon": 4.77239,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/8117bcff-e79a-4e43-8aaf-576047cf6b5c"
+   "dwf": "https://dwf.nevobo.nl/results/8117bcff-e79a-4e43-8aaf-576047cf6b5c/scoresheets/8ef774d8-2e2c-441b-b284-5f1023556793"
   },
   {
    "tijdstip": "2026-12-17T21:00:00+01:00",
    "thuis": "VOLEVO HS 3",
    "uit": "Kratos '08 HS 5",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8344,13 +8344,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/6d66493b-5c45-495a-ad67-f2d50fe04e57"
+   "dwf": "https://dwf.nevobo.nl/results/6d66493b-5c45-495a-ad67-f2d50fe04e57/scoresheets/85a6941f-ba5b-450b-923c-18cdba148442"
   },
   {
    "tijdstip": "2026-12-17T21:00:00+01:00",
    "thuis": "VOLEVO HS 4",
    "uit": "VCH HS 2",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8358,13 +8358,13 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "5",
-   "dwf": "https://dwf.nevobo.nl/matches/b37d6a03-a34c-40f1-af61-f41cbddb64e4"
+   "dwf": "https://dwf.nevobo.nl/results/b37d6a03-a34c-40f1-af61-f41cbddb64e4/scoresheets/bdcba761-2295-4175-af94-10f50d9047ec"
   },
   {
    "tijdstip": "2026-12-17T21:00:00+01:00",
    "thuis": "VOLEVO HS 6",
    "uit": "Punch HS 12",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
    "adres": "Fluitpolderplein 1",
@@ -8372,7 +8372,7 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/d0a35b38-4983-4b01-a132-2e1d04955ebc"
+   "dwf": "https://dwf.nevobo.nl/results/d0a35b38-4983-4b01-a132-2e1d04955ebc/scoresheets/6c7ee8f6-d4fe-44b8-a55c-9ce3b791e278"
   },
   {
    "tijdstip": "2026-12-18T19:00:00+01:00",
