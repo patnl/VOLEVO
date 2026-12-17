@@ -96,6 +96,12 @@
    "tekst": "VOLEVO HS 3 speelde uit tegen SKC HS 1 en verloor met 3-1. De ploeg liet in de vierde set nog mooi veerkracht zien en kan hierop verder bouwen.",
    "tijd": "2026-11-27T19:30:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2017070": {
+   "gemaakt": "2026-12-17T23:51:26.286931+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO HS 3 heeft thuis tegen Kratos '08 HS 5 een overtuigende 4-0 overwinning geboekt. Met setstanden van 25-13, 25-12, 25-10 en 25-21 werd het een duidelijke en verdiende zege.",
+   "tijd": "2026-12-17T21:00:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2017080": {
    "gemaakt": "2026-11-27T02:23:54.193010+00:00",
    "model": "gpt-5.4-mini",
@@ -126,6 +132,12 @@
    "tekst": "VOLEVO HS 5 streed sportief tegen GGV HS 1, maar moest de punten deze keer aan de gasten laten. De setstanden 17-25, 15-25, 13-25 en 20-25 laten zien dat er volop inzet was, en daar kan VOLEVO op verder bouwen.",
    "tijd": "2026-11-27T21:00:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2017939": {
+   "gemaakt": "2026-12-17T23:51:26.286931+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO HS 4 speelde een spannende thuiswedstrijd tegen VCH HS 2 en verloor nipt met 2-3 in sets. Na een sterke start en een goede strijd tot het einde kan het team met trots terugkijken en vol vertrouwen vooruit.",
+   "tijd": "2026-12-17T21:00:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2017961": {
    "gemaakt": "2026-12-12T08:25:52.110007+00:00",
    "model": "gpt-5.4-mini",
@@ -149,6 +161,12 @@
    "model": "gpt-5.4-mini",
    "tekst": "VOLEVO HS 6 heeft thuis in Leidschendam een overtuigende 4-0 zege geboekt op Punch HS 14. Met setstanden van 25-12, 25-11, 25-15 en 25-9 was het een mooie wedstrijd voor VOLEVO.",
    "tijd": "2026-11-13T21:00:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2019480": {
+   "gemaakt": "2026-12-17T23:51:26.286931+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO HS 6 heeft thuis een mooie 3-1 zege geboekt op Punch HS 12. Na winst in de eerste drie sets en een kleine misstap in de vierde kan het team tevreden terugkijken op een sterke wedstrijd.",
+   "tijd": "2026-12-17T21:00:00+01:00"
   },
   "https://api.nevobo.nl/permalink/wedstrijd/2019601": {
    "gemaakt": "2026-12-13T00:31:14.955592+00:00",
@@ -629,6 +647,12 @@
    "model": "gpt-5.4-mini",
    "tekst": "VOLEVO HS 6 moest in Leidschendam de winst aan SKC HS 7 laten, maar pakte wel knap een set mee: 3-1 (25-23, 17-25, 25-22, 25-23). Het was een sportieve wedstrijd waarin VOLEVO met opgeheven hoofd verder kan bouwen.",
    "tijd": "2026-11-28T14:00:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2080199": {
+   "gemaakt": "2026-12-17T23:51:26.286931+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO MA 1 heeft uit bij Dosko MA 1 een knappe 0-3 overwinning behaald. Met setstanden van 13-25, 10-25 en 15-25 werd er sterk en overtuigend gespeeld.",
+   "tijd": "2026-12-17T20:00:00+01:00"
   },
   "https://api.nevobo.nl/permalink/wedstrijd/2097508": {
    "gemaakt": "2026-11-24T23:15:34.614050+00:00",
