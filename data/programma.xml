@@ -4,32 +4,8 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Fri, 18 Dec 2026 20:11:04 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:05:44 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
-    <item>
-      <title><![CDATA[18 dec 19:00: Ancora RVV MC 1 - VOLEVO MC 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2080213</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2080213</guid>
-      <description><![CDATA[Wedstrijd: 3000BX3C  07, Datum: vrijdag 18 december, 19:00, Speellocatie: Boorsmazaal, Zwanenburgstraat 61, 2225DZ  Katwijk ZH]]></description>
-      <pubDate>Fri, 18 Dec 2026 19:00:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[18 dec 19:30: Sovicos DS 2 - VOLEVO DS 6]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2041534</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2041534</guid>
-      <description><![CDATA[Wedstrijd: 3000D2K   EC, Datum: vrijdag 18 december, 19:30, Speellocatie: Steenwijklaan, Steenwijklaan 16, 2541RL  's-Gravenhage]]></description>
-      <pubDate>Fri, 18 Dec 2026 19:30:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[18 dec 19:30: Castellum HS 2 - VOLEVO HS 5]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2017727</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2017727</guid>
-      <description><![CDATA[Wedstrijd: 3000H2F   BD, Datum: vrijdag 18 december, 19:30, Speellocatie: Sporthal de Meteoor, Henry Dunantweg 3, 2402NM  Alphen aan den Rijn]]></description>
-      <pubDate>Fri, 18 Dec 2026 19:30:00 +0100</pubDate>
-      <nevobo:status>gepland</nevobo:status>
-    </item>
     <item>
       <title><![CDATA[19 dec 9:00: Leython DC MC 3 - VOLEVO MC 5]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2031037</link>
