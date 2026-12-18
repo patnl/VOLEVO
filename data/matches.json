@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-17T22:25:21+00:00",
+ "gegenereerd": "2026-12-18T22:19:06+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -8378,7 +8378,7 @@
    "tijdstip": "2026-12-18T19:00:00+01:00",
    "thuis": "Ancora RVV MC 1",
    "uit": "VOLEVO MC 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Boorsmazaal",
    "plaats": "Katwijk ZH",
    "adres": "Zwanenburgstraat 61",
@@ -8386,13 +8386,13 @@
    "lat": 52.20326,
    "lon": 4.40189,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/d302707c-1dbf-47ea-a80d-99e2176bde34"
+   "dwf": "https://dwf.nevobo.nl/results/d302707c-1dbf-47ea-a80d-99e2176bde34/scoresheets/2cceb38f-4934-4d53-becf-10d9d19a6c9f"
   },
   {
    "tijdstip": "2026-12-18T19:30:00+01:00",
    "thuis": "Castellum HS 2",
    "uit": "VOLEVO HS 5",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Sporthal de Meteoor",
    "plaats": "Alphen aan den Rijn",
    "adres": "Henry Dunantweg 3",
@@ -8400,13 +8400,13 @@
    "lat": 52.14413,
    "lon": 4.6614,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/d4a67632-03e8-4b85-a915-992f5f814ed8"
+   "dwf": "https://dwf.nevobo.nl/results/d4a67632-03e8-4b85-a915-992f5f814ed8/scoresheets/f5200257-f6ff-4814-a068-5cb34ffa9347"
   },
   {
    "tijdstip": "2026-12-18T19:30:00+01:00",
    "thuis": "Sovicos DS 2",
    "uit": "VOLEVO DS 6",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Steenwijklaan",
    "plaats": "'s-Gravenhage",
    "adres": "Steenwijklaan 16",
@@ -8414,7 +8414,7 @@
    "lat": 52.04496,
    "lon": 4.28492,
    "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/80c9d910-6326-41e4-aacc-4dfe07913bc6"
+   "dwf": "https://dwf.nevobo.nl/results/80c9d910-6326-41e4-aacc-4dfe07913bc6/scoresheets/645f5b3e-3cc1-4cec-a235-7459314042c3"
   },
   {
    "tijdstip": "2026-12-19T09:00:00+01:00",
