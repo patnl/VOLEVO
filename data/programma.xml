@@ -4,40 +4,8 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Thu, 17 Dec 2026 23:32:06 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:00:12 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
-    <item>
-      <title><![CDATA[Dosko MA 1 - VOLEVO MA 1, Uitslag: 0-3]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2080199</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2080199</guid>
-      <description><![CDATA[Wedstrijd: Dosko MA 1 - VOLEVO MA 1, Uitslag: 0-3, Setstanden: 13-25, 10-25, 15-25]]></description>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 +0100</pubDate>
-      <nevobo:status>gespeeld</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[VOLEVO HS 3 - Kratos '08 HS 5, Uitslag: 4-0]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2017070</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2017070</guid>
-      <description><![CDATA[Wedstrijd: VOLEVO HS 3 - Kratos '08 HS 5, Uitslag: 4-0, Setstanden: 25-13, 25-12, 25-10, 25-21]]></description>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 +0100</pubDate>
-      <nevobo:status>gespeeld</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[VOLEVO HS 4 - VCH HS 2, Uitslag: 2-3]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2017939</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2017939</guid>
-      <description><![CDATA[Wedstrijd: VOLEVO HS 4 - VCH HS 2, Uitslag: 2-3, Setstanden: 25-16, 23-25, 20-25, 25-18, 5-15]]></description>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 +0100</pubDate>
-      <nevobo:status>gespeeld</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[VOLEVO HS 6 - Punch HS 12, Uitslag: 3-1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2019480</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2019480</guid>
-      <description><![CDATA[Wedstrijd: VOLEVO HS 6 - Punch HS 12, Uitslag: 3-1, Setstanden: 25-11, 25-23, 25-13, 18-25]]></description>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 +0100</pubDate>
-      <nevobo:status>gespeeld</nevobo:status>
-    </item>
     <item>
       <title><![CDATA[18 dec 19:00: Ancora RVV MC 1 - VOLEVO MC 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2080213</link>
