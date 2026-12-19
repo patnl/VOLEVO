@@ -4,8 +4,24 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Sat, 19 Dec 2026 08:28:11 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:52:07 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss" rel="self" type="text/xml"/>
+    <item>
+      <title><![CDATA[VSTS MB 1 - VOLEVO MB 1, Uitslag: 0-3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2080206</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2080206</guid>
+      <description><![CDATA[Wedstrijd: VSTS MB 1 - VOLEVO MB 1, Uitslag: 0-3, Setstanden: 24-26, 15-25, 16-25]]></description>
+      <pubDate>Sat, 19 Dec 2026 10:30:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[Leython DC MC 3 - VOLEVO MC 5, Uitslag: 3-1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2031037</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2031037</guid>
+      <description><![CDATA[Wedstrijd: Leython DC MC 3 - VOLEVO MC 5, Uitslag: 3-1, Setstanden: 14-25, 25-20, 25-19, 25-11]]></description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
     <item>
       <title><![CDATA[Castellum HS 2 - VOLEVO HS 5, Uitslag: 4-0]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2017727</link>
