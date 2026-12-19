@@ -504,6 +504,12 @@
    "tekst": "VOLEVO MC 4 speelde uit bij ZVH MC 2 een spannende vijfsetter en liet een sterke start zien door de eerste twee sets te winnen. Daarna trok ZVH MC 2 de wedstrijd alsnog naar zich toe, maar VOLEVO kan met een knappe 2-3 nederlaag trots terugkijken op deze sportieve wedstrijd.",
    "tijd": "2026-11-28T12:15:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2031037": {
+   "gemaakt": "2026-12-19T17:52:50.280920+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO MC 5 speelde uit bij Leython DC MC 3 en verloor met 3-1. Na de winst in de eerste set nam Leython DC MC 3 de overige drie sets en pakte daarmee de overwinning.",
+   "tijd": "2026-12-19T09:00:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2031047": {
    "gemaakt": "2026-11-22T21:15:35.069128+00:00",
    "model": "gpt-5.4-mini",
@@ -665,6 +671,12 @@
    "model": "gpt-5.4-mini",
    "tekst": "VOLEVO MA 1 heeft uit bij Dosko MA 1 een knappe 0-3 overwinning behaald. Met setstanden van 13-25, 10-25 en 15-25 werd er sterk en overtuigend gespeeld.",
    "tijd": "2026-12-17T20:00:00+01:00"
+  },
+  "https://api.nevobo.nl/permalink/wedstrijd/2080206": {
+   "gemaakt": "2026-12-19T17:52:50.280920+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO MB 1 heeft uit bij VSTS MB 1 knap met 3-0 gewonnen. De sets waren spannend en overtuigend tegelijk: 24-26, 15-25 en 16-25.",
+   "tijd": "2026-12-19T10:30:00+01:00"
   },
   "https://api.nevobo.nl/permalink/wedstrijd/2080213": {
    "gemaakt": "2026-12-19T01:39:29.769572+00:00",
