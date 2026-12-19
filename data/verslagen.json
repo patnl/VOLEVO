@@ -678,6 +678,12 @@
    "tekst": "VOLEVO MB 1 heeft uit bij VSTS MB 1 knap met 3-0 gewonnen. De sets waren spannend en overtuigend tegelijk: 24-26, 15-25 en 16-25.",
    "tijd": "2026-12-19T10:30:00+01:00"
   },
+  "https://api.nevobo.nl/permalink/wedstrijd/2080212": {
+   "gemaakt": "2026-12-19T21:39:40.600787+00:00",
+   "model": "gpt-5.4-mini",
+   "tekst": "VOLEVO JC 1 speelde uit een spannende wedstrijd tegen ZVH JC 1 en liet zien goed mee te kunnen doen. Ondanks de 3-2 nederlaag kan het team trots zijn op de twee gewonnen sets en met vertrouwen vooruitkijken.",
+   "tijd": "2026-12-19T16:15:00+01:00"
+  },
   "https://api.nevobo.nl/permalink/wedstrijd/2080213": {
    "gemaakt": "2026-12-19T01:39:29.769572+00:00",
    "model": "gpt-5.4-mini",
