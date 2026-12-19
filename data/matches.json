@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-18T22:19:06+00:00",
+ "gegenereerd": "2026-12-19T12:43:24+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -8420,7 +8420,7 @@
    "tijdstip": "2026-12-19T09:00:00+01:00",
    "thuis": "Leython DC MC 3",
    "uit": "VOLEVO MC 5",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Bloemerd",
    "plaats": "Leiderdorp",
    "adres": "Bloemerd 1",
@@ -8428,13 +8428,13 @@
    "lat": 52.16411,
    "lon": 4.54493,
    "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/1ed153aa-78f7-4084-a208-0ebe5ae9aa60"
+   "dwf": "https://dwf.nevobo.nl/results/1ed153aa-78f7-4084-a208-0ebe5ae9aa60/scoresheets/161a799e-f8d0-423e-9a5d-39a3b4404c8f"
   },
   {
    "tijdstip": "2026-12-19T10:30:00+01:00",
    "thuis": "VSTS MB 1",
    "uit": "VOLEVO MB 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "De Sporthoeve",
    "plaats": "Bodegraven",
    "adres": "Vromade 1",
@@ -8442,7 +8442,7 @@
    "lat": 52.07717,
    "lon": 4.75181,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/6853e033-6d4c-4336-ba38-35cc2d402a01"
+   "dwf": "https://dwf.nevobo.nl/results/6853e033-6d4c-4336-ba38-35cc2d402a01/scoresheets/a3fdca2b-c4f7-4cf5-9074-8f96745ad57d"
   },
   {
    "tijdstip": "2026-12-19T16:15:00+01:00",
