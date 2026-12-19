@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-19T12:43:24+00:00",
+ "gegenereerd": "2026-12-19T21:36:28+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -8448,7 +8448,7 @@
    "tijdstip": "2026-12-19T16:15:00+01:00",
    "thuis": "ZVH JC 1",
    "uit": "VOLEVO JC 1",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Swanla",
    "plaats": "Zevenhuizen ZH",
    "adres": "Burgemeester Klinkhamerweg 86",
@@ -8456,7 +8456,7 @@
    "lat": 52.01443,
    "lon": 4.583,
    "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/3ff102e2-d336-4245-ba97-4b0047cdc2c9"
+   "dwf": "https://dwf.nevobo.nl/results/3ff102e2-d336-4245-ba97-4b0047cdc2c9/scoresheets/c6fe1320-c490-4d70-965f-423d4bf844c4"
   },
   {
    "tijdstip": "2027-01-09T09:45:00+01:00",
