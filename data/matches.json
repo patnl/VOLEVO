@@ -1,6 +1,27 @@
 {
- "gegenereerd": "2026-12-19T21:36:28+00:00",
+ "gegenereerd": "2026-12-21T15:58:23+00:00",
  "wedstrijden": [
+  {
+   "tijdstip": null,
+   "thuis": "VOLEVO MA 1",
+   "uit": "Inter Rijswijk MA 1",
+   "status": "gepland",
+   "dwf": "https://dwf.nevobo.nl/matches/b231f69e-d917-462d-a513-caa8410fb916"
+  },
+  {
+   "tijdstip": null,
+   "thuis": "VOLEVO MB 1",
+   "uit": "Ancora RVV MB 1",
+   "status": "gepland",
+   "dwf": "https://dwf.nevobo.nl/matches/d8e843d3-f3f0-44d1-aa79-64ccb8c7f68a"
+  },
+  {
+   "tijdstip": null,
+   "thuis": "VOLEVO MC 1",
+   "uit": "Leython DC MC 1",
+   "status": "gepland",
+   "dwf": "https://dwf.nevobo.nl/matches/11f2ce2e-f494-4eca-844a-005b333bc400"
+  },
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
    "thuis": "VOLEVO DS 3",

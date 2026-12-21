@@ -1,6 +1,54 @@
 {
-  "bijgewerkt": "2026-12-19T21:36:28+00:00",
+  "bijgewerkt": "2026-12-21T15:58:23+00:00",
   "wijzigingen": [
+    {
+      "id": "nieuw|None|None|VOLEVO MA 1|Inter Rijswijk MA 1",
+      "gezien": "2026-12-21T15:58:23+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 1",
+      "uit": "Inter Rijswijk MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": null,
+        "hal": null,
+        "plaats": null,
+        "status": "gepland"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|None|VOLEVO MB 1|Ancora RVV MB 1",
+      "gezien": "2026-12-21T15:58:23+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 1",
+      "uit": "Ancora RVV MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": null,
+        "hal": null,
+        "plaats": null,
+        "status": "gepland"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|None|VOLEVO MC 1|Leython DC MC 1",
+      "gezien": "2026-12-21T15:58:23+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 1",
+      "uit": "Leython DC MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": null,
+        "hal": null,
+        "plaats": null,
+        "status": "gepland"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
     {
       "id": "nieuw|None|2027-01-09T09:45:00+01:00|VOLEVO MB|Atak'55 MB",
       "gezien": "2026-12-16T08:51:07+00:00",
@@ -2749,69 +2797,6 @@
       "soort": "verplaatst",
       "thuis": "VOLEVO L5 2",
       "uit": "Kalinko L5 3",
-      "van": {
-        "tijdstip": "2026-11-21T16:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:40:00+01:00|VOLEVO L5 4|VELO L5 2|2026-11-21T16:00:00+01:00|VOLEVO L5 4|VELO L5 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 4",
-      "uit": "VELO L5 2",
-      "van": {
-        "tijdstip": "2026-11-21T16:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:40:00+01:00|VOLEVO L5 6|Kalinko L5 2|2026-11-21T16:00:00+01:00|VOLEVO L5 6|Kalinko L5 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 6",
-      "uit": "Kalinko L5 2",
-      "van": {
-        "tijdstip": "2026-11-21T16:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:40:00+01:00|VOLEVO L5 9|Kalinko L5 1|2026-11-21T16:00:00+01:00|VOLEVO L5 9|Kalinko L5 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 9",
-      "uit": "Kalinko L5 1",
       "van": {
         "tijdstip": "2026-11-21T16:40:00+01:00",
         "hal": "Houtrust sporthal",
