@@ -1,5 +1,5 @@
 {
-  "opgehaald": "2026-12-21T08:54:04.490111+00:00",
+  "opgehaald": "2026-12-21T18:39:33.661543+00:00",
   "teams": {
     "VOLEVO DS 1": {
       "stand": "1e in Dames Tweede divisie E",
@@ -375,6 +375,11 @@
       "stand": null,
       "seizoen": "2026-2027",
       "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/meiden-c/7"
+    },
+    "VOLEVO L2 3": {
+      "stand": null,
+      "seizoen": "2026-2027",
+      "bron": "https://www.volleybal.nl/competitie/vereniging/cnz6b97/volley-stars-level-2/3"
     }
   }
 }

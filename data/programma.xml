@@ -4,8 +4,32 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Mon, 21 Dec 2026 09:54:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:39:31 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
+    <item>
+      <title><![CDATA[: VOLEVO MA 1 - Inter Rijswijk MA 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2124984</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2124984</guid>
+      <description><![CDATA[Wedstrijd: 3000BM4A  04, Datum: , Speellocatie: ?]]></description>
+      <pubDate/>
+      <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[: VOLEVO MB 1 - Ancora RVV MB 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2124988</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2124988</guid>
+      <description><![CDATA[Wedstrijd: 3000BM4B  04, Datum: , Speellocatie: ?]]></description>
+      <pubDate/>
+      <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[: VOLEVO MC 1 - Leython DC MC 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2124992</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2124992</guid>
+      <description><![CDATA[Wedstrijd: 3000BX4C  04, Datum: , Speellocatie: ?]]></description>
+      <pubDate/>
+      <nevobo:status>gepland</nevobo:status>
+    </item>
     <item>
       <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2113390</link>
@@ -247,11 +271,11 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[19 jan 21:00: VOLEVO DS 6 - VOLEVO DS 5]]></title>
+      <title><![CDATA[20 jan 19:30: VOLEVO DS 6 - VOLEVO DS 5]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2041520</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2041520</guid>
-      <description><![CDATA[Wedstrijd: 3000D2K   CD, Datum: dinsdag 19 januari, 21:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
-      <pubDate>Tue, 19 Jan 2027 21:00:00 +0100</pubDate>
+      <description><![CDATA[Wedstrijd: 3000D2K   CD, Datum: woensdag 20 januari, 19:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
+      <pubDate>Wed, 20 Jan 2027 19:30:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
