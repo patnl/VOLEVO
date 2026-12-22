@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Tue, 22 Dec 2026 16:18:36 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:32:06 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[: Inter Rijswijk MA 4 - VOLEVO MA 3]]></title>
@@ -871,6 +871,14 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[30 jan 14:30: Kalinko MA 4 - VOLEVO MA 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2120696</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120696</guid>
+      <description><![CDATA[Wedstrijd: 3000MA2L2 BE, Datum: zaterdag 30 januari, 14:30, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
+      <pubDate>Sat, 30 Jan 2027 14:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[30 jan 15:00: VOLEVO HS 1 - Volley Zuid HS 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/1963920</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/1963920</guid>
@@ -899,14 +907,6 @@
       <link>https://api.nevobo.nl/permalink/wedstrijd/2120458</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2120458</guid>
       <description><![CDATA[Wedstrijd: 3000MA1K2 DE, Datum: zaterdag 30 januari, 16:30, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
-      <pubDate>Sat, 30 Jan 2027 16:30:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[30 jan 16:30: Kalinko MA 4 - VOLEVO MA 5]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2120696</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120696</guid>
-      <description><![CDATA[Wedstrijd: 3000MA2L2 BE, Datum: zaterdag 30 januari, 16:30, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
       <pubDate>Sat, 30 Jan 2027 16:30:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
@@ -1491,6 +1491,14 @@
       <link>https://api.nevobo.nl/permalink/wedstrijd/2120473</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2120473</guid>
       <description><![CDATA[Wedstrijd: 3000MA1K2 ED, Datum: zaterdag 6 maart, 12:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
+      <pubDate>Sat, 06 Mar 2027 12:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[6 mrt 12:30: VOLEVO MA 3 - Inter Rijswijk MA 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2120736</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120736</guid>
+      <description><![CDATA[Wedstrijd: 3000MA2K2 FB, Datum: zaterdag 6 maart, 12:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
       <pubDate>Sat, 06 Mar 2027 12:30:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
@@ -2407,14 +2415,6 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[9 apr 19:00: VOLEVO MA 3 - Monza MA 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2120740</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120740</guid>
-      <description><![CDATA[Wedstrijd: 3000MA2K2 FD, Datum: vrijdag 9 april, 19:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
-      <pubDate>Fri, 09 Apr 2027 19:00:00 +0200</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[9 apr 19:00: VOLEVO MC 2 - ZVH MC 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2121545</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2121545</guid>
@@ -2487,6 +2487,14 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[10 apr 12:15: ZVH JA 1 - VOLEVO JA 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2119257</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119257</guid>
+      <description><![CDATA[Wedstrijd: 3000JAHB2 ED, Datum: zaterdag 10 april, 12:15, Speellocatie: Swanla, Burgemeester Klinkhamerweg 86, 2761BJ  Zevenhuizen ZH]]></description>
+      <pubDate>Sat, 10 Apr 2027 12:15:00 +0200</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[10 apr 12:30: Gemini-Kangeroes XC 1 - VOLEVO JC 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2121497</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2121497</guid>
@@ -2549,14 +2557,6 @@
       <description><![CDATA[Wedstrijd: 30003CD   DH, Datum: zaterdag 10 april, 14:15, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
       <pubDate>Sat, 10 Apr 2027 14:15:00 +0200</pubDate>
       <nevobo:status>gepland</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[10 apr 14:15: ZVH JA 1 - VOLEVO JA 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2119257</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119257</guid>
-      <description><![CDATA[Wedstrijd: 3000JAHB2 ED, Datum: zaterdag 10 april, 14:15, Speellocatie: Swanla, Burgemeester Klinkhamerweg 86, 2761BJ  Zevenhuizen ZH]]></description>
-      <pubDate>Sat, 10 Apr 2027 14:15:00 +0200</pubDate>
-      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[10 apr 14:15: ZVH MB 1 - VOLEVO MB 1]]></title>
@@ -2623,14 +2623,6 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[16 apr 19:30: Netwerk MA 1 - VOLEVO MA 3]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2120733</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120733</guid>
-      <description><![CDATA[Wedstrijd: 3000MA2K2 EF, Datum: vrijdag 16 april, 19:30, Speellocatie: Viergang, Sportlaan 1 a, 2641AZ  Pijnacker]]></description>
-      <pubDate>Fri, 16 Apr 2027 19:30:00 +0200</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[16 apr 19:30: DEO MC 1 - VOLEVO MC 7]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2114197</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2114197</guid>
@@ -2653,6 +2645,14 @@
       <description><![CDATA[Wedstrijd: 3000D3J   HC, Datum: vrijdag 16 april, 21:00, Speellocatie: Sporthal de Meteoor, Henry Dunantweg 3, 2402NM  Alphen aan den Rijn]]></description>
       <pubDate>Fri, 16 Apr 2027 21:00:00 +0200</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[16 apr 21:15: Netwerk MA 1 - VOLEVO MA 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2120733</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120733</guid>
+      <description><![CDATA[Wedstrijd: 3000MA2K2 EF, Datum: vrijdag 16 april, 21:15, Speellocatie: Viergang, Sportlaan 1 a, 2641AZ  Pijnacker]]></description>
+      <pubDate>Fri, 16 Apr 2027 21:15:00 +0200</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[16 apr 21:30: VVV Delta DS 3 - VOLEVO DS 7]]></title>
@@ -2911,10 +2911,10 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[24 apr 12:30: VOLEVO MA 3 - Inter Rijswijk MA 4]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2120736</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120736</guid>
-      <description><![CDATA[Wedstrijd: 3000MA2K2 FB, Datum: zaterdag 24 april, 12:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
+      <title><![CDATA[24 apr 12:30: VOLEVO MA 3 - Monza MA 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2120740</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120740</guid>
+      <description><![CDATA[Wedstrijd: 3000MA2K2 FD, Datum: zaterdag 24 april, 12:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
       <pubDate>Sat, 24 Apr 2027 12:30:00 +0200</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
