@@ -1,946 +1,2270 @@
 {
-  "bijgewerkt": "2026-12-22T00:59:26+00:00",
+  "bijgewerkt": "2026-12-22T14:33:26+00:00",
   "wijzigingen": [
     {
-      "id": "verplaatst|2027-01-19T21:00:00+01:00|VOLEVO DS 6|VOLEVO DS 5|2027-01-20T19:30:00+01:00|VOLEVO DS 6|VOLEVO DS 5",
-      "gezien": "2026-12-22T00:59:26+00:00",
+      "id": "verplaatst|None|VOLEVO MA 1|Inter Rijswijk MA 1|2027-01-22T19:00:00+01:00|VOLEVO MA 1|Inter Rijswijk MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "verplaatst",
-      "thuis": "VOLEVO DS 6",
-      "uit": "VOLEVO DS 5",
+      "thuis": "VOLEVO MA 1",
+      "uit": "Inter Rijswijk MA 1",
       "van": {
-        "tijdstip": "2027-01-19T21:00:00+01:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
+        "tijdstip": null,
+        "hal": null,
+        "plaats": null,
         "status": "gepland"
       },
       "naar": {
-        "tijdstip": "2027-01-20T19:30:00+01:00",
+        "tijdstip": "2027-01-22T19:00:00+01:00",
         "hal": "De Fluit",
         "plaats": "Leidschendam",
         "status": "gepland"
       },
-      "veldVoorheen": "7",
+      "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|None|VOLEVO MA 1|Inter Rijswijk MA 1",
-      "gezien": "2026-12-21T15:58:23+00:00",
+      "id": "verplaatst|None|VOLEVO MB 1|Ancora RVV MB 1|2027-01-22T19:00:00+01:00|VOLEVO MB 1|Ancora RVV MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "verplaatst",
+      "thuis": "VOLEVO MB 1",
+      "uit": "Ancora RVV MB 1",
+      "van": {
+        "tijdstip": null,
+        "hal": null,
+        "plaats": null,
+        "status": "gepland"
+      },
+      "naar": {
+        "tijdstip": "2027-01-22T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "gepland"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "verplaatst|None|VOLEVO MC 1|Leython DC MC 1|2027-01-22T19:00:00+01:00|VOLEVO MC 1|Leython DC MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "verplaatst",
+      "thuis": "VOLEVO MC 1",
+      "uit": "Leython DC MC 1",
+      "van": {
+        "tijdstip": null,
+        "hal": null,
+        "plaats": null,
+        "status": "gepland"
+      },
+      "naar": {
+        "tijdstip": "2027-01-22T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "gepland"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|None|Inter Rijswijk MA 4|VOLEVO MA 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Inter Rijswijk MA 4",
+      "uit": "VOLEVO MA 3",
+      "van": null,
+      "naar": {
+        "tijdstip": null,
+        "hal": "De Altis",
+        "plaats": "Rijswijk ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|None|Kratos '08 MA 1|VOLEVO MA 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kratos '08 MA 1",
+      "uit": "VOLEVO MA 5",
+      "van": null,
+      "naar": {
+        "tijdstip": null,
+        "hal": "Tanthof",
+        "plaats": "Delft",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|None|NOVO MA 2|VOLEVO MA 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "NOVO MA 2",
+      "uit": "VOLEVO MA 5",
+      "van": null,
+      "naar": {
+        "tijdstip": null,
+        "hal": "Sportpark Duinwetering",
+        "plaats": "Noordwijk ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|None|Zovoc MC 6|VOLEVO MC 7",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Zovoc MC 6",
+      "uit": "VOLEVO MC 7",
+      "van": null,
+      "naar": {
+        "tijdstip": null,
+        "hal": "De Limiet",
+        "plaats": "Zoetermeer",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-15T19:30:00+01:00|Netwerk MA 2|VOLEVO MA 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Netwerk MA 2",
+      "uit": "VOLEVO MA 5",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-15T19:30:00+01:00",
+        "hal": "Viergang",
+        "plaats": "Pijnacker",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T10:30:00+01:00|Taurus MB 1|VOLEVO MB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Taurus MB 1",
+      "uit": "VOLEVO MB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T10:30:00+01:00",
+        "hal": "Kruisboog",
+        "plaats": "Houten",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T11:00:00+01:00|Leython DC JB 1|VOLEVO JB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC JB 1",
+      "uit": "VOLEVO JB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T11:00:00+01:00|Leython DC MB 1|VOLEVO MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC MB 1",
+      "uit": "VOLEVO MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T11:00:00+01:00|Leython DC MC 4|VOLEVO JC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC MC 4",
+      "uit": "VOLEVO JC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T12:30:00+01:00|Kalinko MA 1|VOLEVO MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MA 1",
+      "uit": "VOLEVO MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T12:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T13:00:00+01:00|Thor MB 1|VOLEVO MB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Thor MB 1",
+      "uit": "VOLEVO MB 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T13:00:00+01:00",
+        "hal": "De Waard",
+        "plaats": "Bergambacht",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T13:00:00+01:00|VELO MC 1|VOLEVO JC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VELO MC 1",
+      "uit": "VOLEVO JC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T13:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T13:00:00+01:00|VELO MC 2|VOLEVO MC 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VELO MC 2",
+      "uit": "VOLEVO MC 5",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T13:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T14:30:00+01:00|Kalinko MA 5|VOLEVO MA 6",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MA 5",
+      "uit": "VOLEVO MA 6",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T14:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-16T20:00:00+01:00|VV Utrecht JA 2|VOLEVO JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VV Utrecht JA 2",
+      "uit": "VOLEVO JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-16T20:00:00+01:00",
+        "hal": "Galgenwaard Sportcentrum",
+        "plaats": "Utrecht",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO JA 1|ZVH JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 1",
+      "uit": "ZVH JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO JA 2|VTC Woerden JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 2",
+      "uit": "VTC Woerden JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO JB 2|Zovoc JB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JB 2",
+      "uit": "Zovoc JB 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO JC 1|Zovoc JC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JC 1",
+      "uit": "Zovoc JC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO JC 2|Zovoc MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JC 2",
+      "uit": "Zovoc MC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MA 1|VTC Woerden MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 1",
+      "uit": "VTC Woerden MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MA 3|Netwerk MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 3",
+      "uit": "Netwerk MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MA 4|VVV Delta MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 4",
+      "uit": "VVV Delta MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MA 5|NOVO MA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 5",
+      "uit": "NOVO MA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MB 1|ZVH MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 1",
+      "uit": "ZVH MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MB 2|Leython DC MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 2",
+      "uit": "Leython DC MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MB 3|VSTS MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 3",
+      "uit": "VSTS MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MB 4|VELO MB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 4",
+      "uit": "VELO MB 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MC 1|Sliedrecht Sport XC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 1",
+      "uit": "Sliedrecht Sport XC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MC 2|VVV Delta JC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 2",
+      "uit": "VVV Delta JC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MC 4|Kalinko MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 4",
+      "uit": "Kalinko MC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-23T12:30:00+01:00|VOLEVO MC 7|DEO MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 7",
+      "uit": "DEO MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-23T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-29T19:30:00+01:00|Netwerk JC 1|VOLEVO MC 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Netwerk JC 1",
+      "uit": "VOLEVO MC 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-29T19:30:00+01:00",
+        "hal": "Viergang",
+        "plaats": "Pijnacker",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-29T19:30:00+01:00|Netwerk MC 1|VOLEVO MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Netwerk MC 1",
+      "uit": "VOLEVO MC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-29T19:30:00+01:00",
+        "hal": "Viergang",
+        "plaats": "Pijnacker",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-29T19:30:00+01:00|VHZ MB 1|VOLEVO MB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VHZ MB 1",
+      "uit": "VOLEVO MB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-29T19:30:00+01:00",
+        "hal": "Estafette",
+        "plaats": "Nieuw-Vennep",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-29T20:45:00+01:00|Ancora RVV MA 1|VOLEVO MA 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Ancora RVV MA 1",
+      "uit": "VOLEVO MA 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-29T20:45:00+01:00",
+        "hal": "Boorsmazaal",
+        "plaats": "Katwijk ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T00:00:00+01:00|Kratos '08 MC 3|VOLEVO MC 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kratos '08 MC 3",
+      "uit": "VOLEVO MC 5",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T00:00:00+01:00",
+        "hal": "Tanthof",
+        "plaats": "Delft",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T10:30:00+01:00|Taurus MB 1|VOLEVO MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Taurus MB 1",
+      "uit": "VOLEVO MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T10:30:00+01:00",
+        "hal": "Kruisboog",
+        "plaats": "Houten",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:15:00+01:00|ZVH MB 2|VOLEVO MB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "ZVH MB 2",
+      "uit": "VOLEVO MB 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:15:00+01:00",
+        "hal": "Swanla",
+        "plaats": "Zevenhuizen ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|Taurus MA 1|VOLEVO MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Taurus MA 1",
+      "uit": "VOLEVO MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "Kruisboog",
+        "plaats": "Houten",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO JA 1|Leython DC JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 1",
+      "uit": "Leython DC JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO JA 2|Kalinko JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 2",
+      "uit": "Kalinko JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO JB 1|VollinGo JB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JB 1",
+      "uit": "VollinGo JB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO JB 2|Kalinko JB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JB 2",
+      "uit": "Kalinko JB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO JC 1|Inter Rijswijk MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JC 1",
+      "uit": "Inter Rijswijk MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO JC 2|Kalinko JC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JC 2",
+      "uit": "Kalinko JC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO MA 6|VollinGo MA 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 6",
+      "uit": "VollinGo MA 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T12:30:00+01:00|VOLEVO MC 3|Zovoc MC 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 3",
+      "uit": "Zovoc MC 5",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T13:00:00+01:00|VELO JC 1|VOLEVO MC 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VELO JC 1",
+      "uit": "VOLEVO MC 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T13:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T13:00:00+01:00|VELO MC 4|VOLEVO MC 7",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VELO MC 4",
+      "uit": "VOLEVO MC 7",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T13:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T14:00:00+01:00|Monza MB 1|VOLEVO MB 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Monza MB 1",
+      "uit": "VOLEVO MB 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T14:00:00+01:00",
+        "hal": "De Wielepet",
+        "plaats": "Monster",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T15:00:00+01:00|VELO MC 3|VOLEVO MC 6",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VELO MC 3",
+      "uit": "VOLEVO MC 6",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T15:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T16:30:00+01:00|Inter Rijswijk MA 2|VOLEVO MA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Inter Rijswijk MA 2",
+      "uit": "VOLEVO MA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T16:30:00+01:00",
+        "hal": "De Altis",
+        "plaats": "Rijswijk ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T16:30:00+01:00|Kalinko MA 4|VOLEVO MA 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MA 4",
+      "uit": "VOLEVO MA 5",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T16:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T16:30:00+01:00|VELO MA 1|VOLEVO MA 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VELO MA 1",
+      "uit": "VOLEVO MA 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T16:30:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-01-30T17:00:00+01:00|Next Volley Dordrecht JC 1|VOLEVO MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Next Volley Dordrecht JC 1",
+      "uit": "VOLEVO MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-01-30T17:00:00+01:00",
+        "hal": "De Dijk",
+        "plaats": "Dordrecht",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MA 1|Liusna MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 1",
+      "uit": "Liusna MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MA 2|WVV MA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 2",
+      "uit": "WVV MA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MA 4|Kalinko MA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 4",
+      "uit": "Kalinko MA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MA 5|DEO MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 5",
+      "uit": "DEO MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MA 6|ZVH MA 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 6",
+      "uit": "ZVH MA 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MB 1|VHZ MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 1",
+      "uit": "VHZ MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MB 3|Leython DC MB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 3",
+      "uit": "Leython DC MB 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MC 1|Next Volley Dordrecht JC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 1",
+      "uit": "Next Volley Dordrecht JC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MC 3|Kalinko MC 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 3",
+      "uit": "Kalinko MC 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MC 4|Inter Rijswijk JC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 4",
+      "uit": "Inter Rijswijk JC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T19:00:00+01:00|VOLEVO MC 5|VVV Delta MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 5",
+      "uit": "VVV Delta MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-05T21:30:00+01:00|Monza MA 1|VOLEVO MA 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Monza MA 1",
+      "uit": "VOLEVO MA 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-05T21:30:00+01:00",
+        "hal": "De Wielepet",
+        "plaats": "Monster",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-06T00:00:00+01:00|Kratos '08 JB 1|VOLEVO JB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kratos '08 JB 1",
+      "uit": "VOLEVO JB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-06T00:00:00+01:00",
+        "hal": "Tanthof",
+        "plaats": "Delft",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-06T12:30:00+01:00|Kalinko MB 3|VOLEVO MB 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MB 3",
+      "uit": "VOLEVO MB 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-06T12:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-06T14:15:00+01:00|ZVH MB 1|VOLEVO MB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "ZVH MB 1",
+      "uit": "VOLEVO MB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-06T14:15:00+01:00",
+        "hal": "Swanla",
+        "plaats": "Zevenhuizen ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-06T16:30:00+01:00|Kalinko JA 2|VOLEVO JA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko JA 2",
+      "uit": "VOLEVO JA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-06T16:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-06T16:30:00+01:00|Kalinko JC 1|VOLEVO MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko JC 1",
+      "uit": "VOLEVO MC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-06T16:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-06T18:00:00+01:00|Zovoc JB 1|VOLEVO JB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Zovoc JB 1",
+      "uit": "VOLEVO JB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-06T18:00:00+01:00",
+        "hal": "De Limiet",
+        "plaats": "Zoetermeer",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|Castellum MC 3|VOLEVO JC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Castellum MC 3",
+      "uit": "VOLEVO JC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "Sporthal de Meteoor",
+        "plaats": "Alphen aan den Rijn",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|Gemini S JA 1|VOLEVO JA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Gemini S JA 1",
+      "uit": "VOLEVO JA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "Kerkelanden",
+        "plaats": "Hilversum",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO JA 1|Inter Rijswijk JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 1",
+      "uit": "Inter Rijswijk JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO JB 1|Inter Rijswijk JB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JB 1",
+      "uit": "Inter Rijswijk JB 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MA 1|Inter Rijswijk MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
       "thuis": "VOLEVO MA 1",
       "uit": "Inter Rijswijk MA 1",
       "van": null,
       "naar": {
-        "tijdstip": null,
-        "hal": null,
-        "plaats": null,
-        "status": "gepland"
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|None|VOLEVO MB 1|Ancora RVV MB 1",
-      "gezien": "2026-12-21T15:58:23+00:00",
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MA 2|Leython DC MA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 2",
+      "uit": "Leython DC MA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MA 3|Inter Rijswijk MA 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 3",
+      "uit": "Inter Rijswijk MA 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MA 5|Kratos '08 MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 5",
+      "uit": "Kratos '08 MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MB 2|VOLEVO MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 2",
+      "uit": "VOLEVO MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MB 3|Zovoc MB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 3",
+      "uit": "Zovoc MB 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MC 2|Zovoc MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 2",
+      "uit": "Zovoc MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:00:00+01:00|VOLEVO MC 5|Inter Rijswijk MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 5",
+      "uit": "Inter Rijswijk MC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:30:00+01:00|DEO XC 1|VOLEVO MC 6",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "DEO XC 1",
+      "uit": "VOLEVO MC 6",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:30:00+01:00",
+        "hal": "Jan Janssenhal",
+        "plaats": "Nootdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:30:00+01:00|Netwerk JB 1|VOLEVO JB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Netwerk JB 1",
+      "uit": "VOLEVO JB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:30:00+01:00",
+        "hal": "Viergang",
+        "plaats": "Pijnacker",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:30:00+01:00|PQV Westland - Data Giants MB 1|VOLEVO MB 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "PQV Westland - Data Giants MB 1",
+      "uit": "VOLEVO MB 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:30:00+01:00",
+        "hal": "SC Vreeloo",
+        "plaats": "De Lier",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-12T19:30:00+01:00|Sovicos MC 3|VOLEVO MC 7",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Sovicos MC 3",
+      "uit": "VOLEVO MC 7",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-12T19:30:00+01:00",
+        "hal": "Steenwijklaan",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-13T09:15:00+01:00|Sliedrecht Sport XC 1|VOLEVO MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Sliedrecht Sport XC 1",
+      "uit": "VOLEVO MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-13T09:15:00+01:00",
+        "hal": "De Basis",
+        "plaats": "Sliedrecht",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-13T12:15:00+01:00|ZVH MA 1|VOLEVO MA 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "ZVH MA 1",
+      "uit": "VOLEVO MA 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-13T12:15:00+01:00",
+        "hal": "Swanla",
+        "plaats": "Zevenhuizen ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-13T12:15:00+01:00|ZVH MA 3|VOLEVO MA 6",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "ZVH MA 3",
+      "uit": "VOLEVO MA 6",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-13T12:15:00+01:00",
+        "hal": "Swanla",
+        "plaats": "Zevenhuizen ZH",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-13T14:00:00+01:00|Monza MC 1|VOLEVO MC 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Monza MC 1",
+      "uit": "VOLEVO MC 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-13T14:00:00+01:00",
+        "hal": "De Wielepet",
+        "plaats": "Monster",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-13T14:30:00+01:00|Kalinko MC 1|VOLEVO JC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MC 1",
+      "uit": "VOLEVO JC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-13T14:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-13T16:00:00+01:00|Kratos '08 MC 2|VOLEVO MC 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kratos '08 MC 2",
+      "uit": "VOLEVO MC 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-13T16:00:00+01:00",
+        "hal": "Tanthof",
+        "plaats": "Delft",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-20T11:00:00+01:00|Leython DC JA 1|VOLEVO JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC JA 1",
+      "uit": "VOLEVO JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-20T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-20T11:00:00+01:00|Leython DC MB 1|VOLEVO MB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC MB 1",
+      "uit": "VOLEVO MB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-20T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-20T11:00:00+01:00|Leython DC MC 1|VOLEVO MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC MC 1",
+      "uit": "VOLEVO MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-20T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-02-20T16:00:00+01:00|Zovoc MC 2|VOLEVO JC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Zovoc MC 2",
+      "uit": "VOLEVO JC 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-02-20T16:00:00+01:00",
+        "hal": "De Limiet",
+        "plaats": "Zoetermeer",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-05T19:30:00+01:00|Sovicos MA 2|VOLEVO MA 6",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Sovicos MA 2",
+      "uit": "VOLEVO MA 6",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-05T19:30:00+01:00",
+        "hal": "Steenwijklaan",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T11:00:00+01:00|Leython DC MA 1|VOLEVO MA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC MA 1",
+      "uit": "VOLEVO MA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO JA 1|VV Utrecht JA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 1",
+      "uit": "VV Utrecht JA 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO JA 2|Sovoco JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 2",
+      "uit": "Sovoco JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO JB 1|Zovoc JB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JB 1",
+      "uit": "Zovoc JB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO JB 2|Kratos '08 JB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JB 2",
+      "uit": "Kratos '08 JB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO JC 1|Gemini-Kangeroes XC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JC 1",
+      "uit": "Gemini-Kangeroes XC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO JC 2|Leython DC MC 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JC 2",
+      "uit": "Leython DC MC 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MA 1|Taurus MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 1",
+      "uit": "Taurus MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MA 4|VELO MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 4",
+      "uit": "VELO MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MA 5|Kalinko MA 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 5",
+      "uit": "Kalinko MA 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MB 1|Leython DC MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
       "thuis": "VOLEVO MB 1",
-      "uit": "Ancora RVV MB 1",
+      "uit": "Leython DC MB 1",
       "van": null,
       "naar": {
-        "tijdstip": null,
-        "hal": null,
-        "plaats": null,
-        "status": "gepland"
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|None|VOLEVO MC 1|Leython DC MC 1",
-      "gezien": "2026-12-21T15:58:23+00:00",
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MB 2|Taurus MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 2",
+      "uit": "Taurus MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MB 3|ZVH MB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 3",
+      "uit": "ZVH MB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MB 4|Monza MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 4",
+      "uit": "Monza MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MC 1|VV Utrecht JC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
       "thuis": "VOLEVO MC 1",
-      "uit": "Leython DC MC 1",
+      "uit": "VV Utrecht JC 1",
       "van": null,
       "naar": {
-        "tijdstip": null,
-        "hal": null,
-        "plaats": null,
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T09:45:00+01:00|VOLEVO MB|Atak'55 MB",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MB",
-      "uit": "Atak'55 MB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T09:45:00+01:00",
-        "hal": "Kees Boekehal",
-        "plaats": "Bilthoven",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T09:45:00+01:00|VOLEVO MC|Volley2B MC",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MC",
-      "uit": "Volley2B MC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T09:45:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T09:45:00+01:00|Zovoc JB|VOLEVO JB",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "Zovoc JB",
-      "uit": "VOLEVO JB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T09:45:00+01:00",
-        "hal": "Swanla",
-        "plaats": "Zevenhuizen ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T11:00:00+01:00|VOLEVO JA|Madjoe JA",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO JA",
-      "uit": "Madjoe JA",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T11:00:00+01:00",
-        "hal": "Thijs van der Polshal",
-        "plaats": "Woerden",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T11:00:00+01:00|VOLEVO JC|Zovoc JC",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO JC",
-      "uit": "Zovoc JC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T11:00:00+01:00",
-        "hal": "Yvonne van Gennip Sporthal",
-        "plaats": "Haarlem",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T12:00:00+01:00|AVV Keistad JA|VOLEVO JA",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "AVV Keistad JA",
-      "uit": "VOLEVO JA",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T12:00:00+01:00",
-        "hal": "Thijs van der Polshal",
-        "plaats": "Woerden",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T12:00:00+01:00|Limes JC|VOLEVO JC",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "Limes JC",
-      "uit": "VOLEVO JC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T12:00:00+01:00",
-        "hal": "Yvonne van Gennip Sporthal",
-        "plaats": "Haarlem",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T12:00:00+01:00|VOLEVO MB|VHZ MB",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MB",
-      "uit": "VHZ MB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T12:00:00+01:00",
-        "hal": "Kees Boekehal",
-        "plaats": "Bilthoven",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T12:00:00+01:00|VOLEVO MC|Spivo MC",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MC",
-      "uit": "Spivo MC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T13:00:00+01:00|VOLEVO JB|Volley2B JB",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO JB",
-      "uit": "Volley2B JB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T13:00:00+01:00",
-        "hal": "Swanla",
-        "plaats": "Zevenhuizen ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T14:00:00+01:00|Sliedrecht Sport MC|VOLEVO MC",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "Sliedrecht Sport MC",
-      "uit": "VOLEVO MC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T14:00:00+01:00|V.V.Ouderkerk JC|VOLEVO JC",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "V.V.Ouderkerk JC",
-      "uit": "VOLEVO JC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T14:00:00+01:00",
-        "hal": "Yvonne van Gennip Sporthal",
-        "plaats": "Haarlem",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T14:00:00+01:00|VOLEVO JA|Zovoc JA",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO JA",
-      "uit": "Zovoc JA",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T14:00:00+01:00",
-        "hal": "Thijs van der Polshal",
-        "plaats": "Woerden",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T14:00:00+01:00|Volley2B MB|VOLEVO MB",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "Volley2B MB",
-      "uit": "VOLEVO MB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T14:00:00+01:00",
-        "hal": "Kees Boekehal",
-        "plaats": "Bilthoven",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T15:00:00+01:00|AMVJ-Martinus JA|VOLEVO JA",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "AMVJ-Martinus JA",
-      "uit": "VOLEVO JA",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T15:00:00+01:00",
-        "hal": "Thijs van der Polshal",
-        "plaats": "Woerden",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T15:00:00+01:00|VOLEVO JB|Kalinko JB",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO JB",
-      "uit": "Kalinko JB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T15:00:00+01:00",
-        "hal": "Swanla",
-        "plaats": "Zevenhuizen ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T16:00:00+01:00|VOLEVO JC|Spaarnestad JC",
-      "gezien": "2026-12-16T08:51:07+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO JC",
-      "uit": "Spaarnestad JC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T16:00:00+01:00",
-        "hal": "Yvonne van Gennip Sporthal",
-        "plaats": "Haarlem",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-03-06T16:30:00+01:00|US DS 3|VOLEVO DS 2|2027-03-06T16:00:00+01:00|US DS 3|VOLEVO DS 2",
-      "gezien": "2026-12-13T22:06:50+00:00",
-      "soort": "verplaatst",
-      "thuis": "US DS 3",
-      "uit": "VOLEVO DS 2",
-      "van": {
-        "tijdstip": "2027-03-06T16:30:00+01:00",
-        "hal": "Amstelcampus",
-        "plaats": "Amsterdam",
-        "status": "gepland"
-      },
-      "naar": {
-        "tijdstip": "2027-03-06T16:00:00+01:00",
-        "hal": "Amstelcampus",
-        "plaats": "Amsterdam",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-12-10T21:00:00+01:00|VOLEVO DS 3|Inter Rijswijk DS 2|2027-02-18T21:00:00+01:00|VOLEVO DS 3|Inter Rijswijk DS 2",
-      "gezien": "2026-12-04T21:09:32+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO DS 3",
-      "uit": "Inter Rijswijk DS 2",
-      "van": {
-        "tijdstip": "2026-12-10T21:00:00+01:00",
+        "tijdstip": "2027-03-06T12:30:00+01:00",
         "hal": "De Fluit",
         "plaats": "Leidschendam",
-        "status": "gepland"
+        "status": "concept"
       },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MC 2|Kalinko JC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 2",
+      "uit": "Kalinko JC 1",
+      "van": null,
       "naar": {
-        "tijdstip": "2027-02-18T21:00:00+01:00",
+        "tijdstip": "2027-03-06T12:30:00+01:00",
         "hal": "De Fluit",
         "plaats": "Leidschendam",
-        "status": "gepland"
-      },
-      "veldVoorheen": "4G",
-      "officials": [
-        {
-          "taak": "teller",
-          "team": "DS 1",
-          "opmerking": null
-        }
-      ]
-    },
-    {
-      "id": "nieuw|None|2026-12-12T13:30:00+01:00|Inter Rijswijk L5 3|VOLEVO L5 7",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "Inter Rijswijk L5 3",
-      "uit": "VOLEVO L5 7",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T13:30:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-12-12T13:30:00+01:00|VOLEVO L5 6|Inter Rijswijk L5 2",
-      "gezien": "2026-12-04T08:09:19+00:00",
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MC 3|Monza MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "VOLEVO L5 6",
-      "uit": "Inter Rijswijk L5 2",
+      "thuis": "VOLEVO MC 3",
+      "uit": "Monza MC 1",
       "van": null,
       "naar": {
-        "tijdstip": "2026-12-12T13:30:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-12-12T13:30:00+01:00|VOLEVO L5 8|Zovoc L5 1",
-      "gezien": "2026-12-04T08:09:19+00:00",
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MC 5|VELO MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "VOLEVO L5 8",
-      "uit": "Zovoc L5 1",
+      "thuis": "VOLEVO MC 5",
+      "uit": "VELO MC 2",
       "van": null,
       "naar": {
-        "tijdstip": "2026-12-12T13:30:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-12-12T13:30:00+01:00|VOLEVO L5 9|Inter Rijswijk L5 1",
-      "gezien": "2026-12-04T08:09:19+00:00",
+      "id": "nieuw|None|2027-03-06T12:30:00+01:00|VOLEVO MC 6|Zovoc JC 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "VOLEVO L5 9",
-      "uit": "Inter Rijswijk L5 1",
+      "thuis": "VOLEVO MC 6",
+      "uit": "Zovoc JC 3",
       "van": null,
       "naar": {
-        "tijdstip": "2026-12-12T13:30:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
+        "tijdstip": "2027-03-06T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-12-12T13:50:00+01:00|Inter Rijswijk L5 4|VOLEVO L5 6",
-      "gezien": "2026-12-04T08:09:19+00:00",
+      "id": "nieuw|None|2027-03-12T21:00:00+01:00|DEO MA 1|VOLEVO MA 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "Inter Rijswijk L5 4",
-      "uit": "VOLEVO L5 6",
+      "thuis": "DEO MA 1",
+      "uit": "VOLEVO MA 5",
       "van": null,
       "naar": {
-        "tijdstip": "2026-12-12T13:50:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
+        "tijdstip": "2027-03-12T21:00:00+01:00",
+        "hal": "Jan Janssenhal",
+        "plaats": "Nootdorp",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-12-12T13:50:00+01:00|Zovoc L5 2|VOLEVO L5 10",
-      "gezien": "2026-12-04T08:09:19+00:00",
+      "id": "nieuw|None|2027-03-13T10:00:00+01:00|Inter Rijswijk MA 1|VOLEVO MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "Zovoc L5 2",
-      "uit": "VOLEVO L5 10",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T13:50:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T13:50:00+01:00|Zovoc L5 3|VOLEVO L5 9",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "Zovoc L5 3",
-      "uit": "VOLEVO L5 9",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T13:50:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T13:50:00+01:00|Zovoc L5 4|VOLEVO L5 8",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "Zovoc L5 4",
-      "uit": "VOLEVO L5 8",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T13:50:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T14:10:00+01:00|VOLEVO L5 10|Monza L5 1",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 10",
-      "uit": "Monza L5 1",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T14:10:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T14:10:00+01:00|VOLEVO L5 7|Zovoc L5 2",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 7",
-      "uit": "Zovoc L5 2",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T14:10:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T14:30:00+01:00|VOLEVO L5 6|VOLEVO L5 8",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 6",
-      "uit": "VOLEVO L5 8",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T14:30:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T14:30:00+01:00|VOLEVO L5 7|VOLEVO L5 9",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 7",
-      "uit": "VOLEVO L5 9",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T14:30:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T14:50:00+01:00|VOLEVO L5 10|Zovoc L5 3",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 10",
-      "uit": "Zovoc L5 3",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T14:50:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T14:50:00+01:00|Zovoc L5 4|VOLEVO L5 6",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "Zovoc L5 4",
-      "uit": "VOLEVO L5 6",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T14:50:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T15:10:00+01:00|Monza L5 1|VOLEVO L5 7",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "Monza L5 1",
-      "uit": "VOLEVO L5 7",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T15:10:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T15:10:00+01:00|VOLEVO L5 8|Inter Rijswijk L5 4",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 8",
-      "uit": "Inter Rijswijk L5 4",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T15:10:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-12-12T15:10:00+01:00|VOLEVO L5 9|VOLEVO L5 10",
-      "gezien": "2026-12-04T08:09:19+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 9",
-      "uit": "VOLEVO L5 10",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-12-12T15:10:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|None|VSTS MA 1|VOLEVO MA 3|2026-12-10T19:30:00+01:00|VSTS MA 1|VOLEVO MA 3",
-      "gezien": "2026-11-30T08:52:55+00:00",
-      "soort": "verplaatst",
-      "thuis": "VSTS MA 1",
-      "uit": "VOLEVO MA 3",
-      "van": {
-        "tijdstip": null,
-        "hal": "De Sporthoeve",
-        "plaats": "Bodegraven",
-        "status": "gepland"
-      },
-      "naar": {
-        "tijdstip": "2026-12-10T19:30:00+01:00",
-        "hal": "De Sporthoeve",
-        "plaats": "Bodegraven",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|None|Dosko MA 1|VOLEVO MA 1|2026-12-17T20:00:00+01:00|Dosko MA 1|VOLEVO MA 1",
-      "gezien": "2026-11-27T21:34:16+00:00",
-      "soort": "verplaatst",
-      "thuis": "Dosko MA 1",
+      "thuis": "Inter Rijswijk MA 1",
       "uit": "VOLEVO MA 1",
-      "van": {
-        "tijdstip": null,
-        "hal": "De Stolp",
-        "plaats": "Stolwijk",
-        "status": "gepland"
-      },
+      "van": null,
       "naar": {
-        "tijdstip": "2026-12-17T20:00:00+01:00",
-        "hal": "De Stolp",
-        "plaats": "Stolwijk",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|None|ZVH JC 1|VOLEVO JC 1|2026-12-19T16:15:00+01:00|ZVH JC 1|VOLEVO JC 1",
-      "gezien": "2026-11-27T21:34:16+00:00",
-      "soort": "verplaatst",
-      "thuis": "ZVH JC 1",
-      "uit": "VOLEVO JC 1",
-      "van": {
-        "tijdstip": null,
-        "hal": "Swanla",
-        "plaats": "Zevenhuizen ZH",
-        "status": "gepland"
-      },
-      "naar": {
-        "tijdstip": "2026-12-19T16:15:00+01:00",
-        "hal": "Swanla",
-        "plaats": "Zevenhuizen ZH",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-12-19T14:15:00+01:00|Inter Rijswijk JC 2|VOLEVO JC 1|2026-12-05T12:30:00+01:00|Inter Rijswijk JC 2|VOLEVO JC 1",
-      "gezien": "2026-11-27T21:34:16+00:00",
-      "soort": "verplaatst",
-      "thuis": "Inter Rijswijk JC 2",
-      "uit": "VOLEVO JC 1",
-      "van": {
-        "tijdstip": "2026-12-19T14:15:00+01:00",
+        "tijdstip": "2027-03-13T10:00:00+01:00",
         "hal": "De Altis",
         "plaats": "Rijswijk ZH",
-        "status": "gepland"
+        "status": "concept"
       },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T11:00:00+01:00|Leython DC MB 3|VOLEVO MB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Leython DC MB 3",
+      "uit": "VOLEVO MB 3",
+      "van": null,
       "naar": {
-        "tijdstip": "2026-12-05T12:30:00+01:00",
+        "tijdstip": "2027-03-13T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T11:00:00+01:00|VOLEVO MA 2|VCO MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MA 2",
+      "uit": "VCO MA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T11:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|Kalinko MC 3|VOLEVO MC 5",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MC 3",
+      "uit": "VOLEVO MC 5",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO JA 2|Gemini S JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JA 2",
+      "uit": "Gemini S JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO JB 2|Zovoc JB 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JB 2",
+      "uit": "Zovoc JB 2",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO JC 1|Kratos '08 MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO JC 1",
+      "uit": "Kratos '08 MC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO MB 1|Taurus MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 1",
+      "uit": "Taurus MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO MB 2|ZVH MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 2",
+      "uit": "ZVH MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO MB 4|PQV Westland - Data Giants MB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MB 4",
+      "uit": "PQV Westland - Data Giants MB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO MC 3|Netwerk JC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 3",
+      "uit": "Netwerk JC 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO MC 6|VELO MC 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 6",
+      "uit": "VELO MC 3",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T12:30:00+01:00|VOLEVO MC 7|Inter Rijswijk MC 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 7",
+      "uit": "Inter Rijswijk MC 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T12:30:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T13:30:00+01:00|VVV Delta JB 1|VOLEVO JB 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VVV Delta JB 1",
+      "uit": "VOLEVO JB 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T13:30:00+01:00",
+        "hal": "Kerkpolder",
+        "plaats": "Delft",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T14:00:00+01:00|Inter Rijswijk JA 1|VOLEVO JA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Inter Rijswijk JA 1",
+      "uit": "VOLEVO JA 1",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T14:00:00+01:00",
         "hal": "De Altis",
         "plaats": "Rijswijk ZH",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-27T19:30:00+01:00|‘t Leidsche Tuynhuis Leython DC DS 3|VOLEVO DS 4|2027-02-26T19:30:00+01:00|‘t Leidsche Tuynhuis Leython DC DS 3|VOLEVO DS 4",
-      "gezien": "2026-11-27T08:56:19+00:00",
-      "soort": "verplaatst",
-      "thuis": "‘t Leidsche Tuynhuis Leython DC DS 3",
-      "uit": "VOLEVO DS 4",
-      "van": {
-        "tijdstip": "2026-11-27T19:30:00+01:00",
-        "hal": "De Bloemerd",
-        "plaats": "Leiderdorp",
-        "status": "gepland"
-      },
-      "naar": {
-        "tijdstip": "2027-02-26T19:30:00+01:00",
-        "hal": "De Bloemerd",
-        "plaats": "Leiderdorp",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-29T09:50:00+01:00|AMSTMB 0|VOLEVO MB|None",
-      "gezien": "2026-11-20T07:38:55+00:00",
-      "soort": "verwijderd",
-      "thuis": "AMSTMB 0",
-      "uit": "VOLEVO MB",
-      "van": {
-        "tijdstip": "2026-11-29T09:50:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-29T12:30:00+01:00|VOLEVO MB|WHERMB 0|None",
-      "gezien": "2026-11-20T07:38:55+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO MB",
-      "uit": "WHERMB 0",
-      "van": {
-        "tijdstip": "2026-11-29T12:30:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-11-29T09:50:00+01:00|VV Amsterdam MB|VOLEVO MB",
-      "gezien": "2026-11-20T07:38:55+00:00",
-      "soort": "nieuw",
-      "thuis": "VV Amsterdam MB",
-      "uit": "VOLEVO MB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-11-29T09:50:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-11-29T12:30:00+01:00|VOLEVO MB|vc De Where MB",
-      "gezien": "2026-11-20T07:38:55+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MB",
-      "uit": "vc De Where MB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-11-29T12:30:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "gepland"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-11-29T09:00:00+01:00|VOLEVO MC|Albatros MC",
-      "gezien": "2026-11-19T20:54:54+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MC",
-      "uit": "Albatros MC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-11-29T09:00:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-11-29T09:50:00+01:00|AMSTMB 0|VOLEVO MB",
-      "gezien": "2026-11-19T20:54:54+00:00",
+      "id": "nieuw|None|2027-03-13T14:15:00+01:00|ZVH MC 1|VOLEVO MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "AMSTMB 0",
-      "uit": "VOLEVO MB",
+      "thuis": "ZVH MC 1",
+      "uit": "VOLEVO MC 2",
       "van": null,
       "naar": {
-        "tijdstip": "2026-11-29T09:50:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
+        "tijdstip": "2027-03-13T14:15:00+01:00",
+        "hal": "Swanla",
+        "plaats": "Zevenhuizen ZH",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-11-29T10:50:00+01:00|vc De Where MC|VOLEVO MC",
-      "gezien": "2026-11-19T20:54:54+00:00",
+      "id": "nieuw|None|2027-03-13T14:30:00+01:00|Kalinko JC 2|VOLEVO JC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "vc De Where MC",
-      "uit": "VOLEVO MC",
+      "thuis": "Kalinko JC 2",
+      "uit": "VOLEVO JC 2",
       "van": null,
       "naar": {
-        "tijdstip": "2026-11-29T10:50:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-11-29T11:40:00+01:00|VOLEVO MB|VV Utrecht MB",
-      "gezien": "2026-11-19T20:54:54+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MB",
-      "uit": "VV Utrecht MB",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-11-29T11:40:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-11-29T11:45:00+01:00|Ardea MC|VOLEVO MC",
-      "gezien": "2026-11-19T20:54:54+00:00",
-      "soort": "nieuw",
-      "thuis": "Ardea MC",
-      "uit": "VOLEVO MC",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-11-29T11:45:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2026-11-29T12:30:00+01:00|VOLEVO MB|WHERMB 0",
-      "gezien": "2026-11-19T20:54:54+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO MB",
-      "uit": "WHERMB 0",
-      "van": null,
-      "naar": {
-        "tijdstip": "2026-11-29T12:30:00+01:00",
-        "hal": "Topsportcentrum Almere",
-        "plaats": "Almere",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:00:00+01:00|Kalinko L5 4|VOLEVO L5 7|2026-11-21T14:40:00+01:00|Kalinko L5 4|VOLEVO L5 7",
-      "gezien": "2026-11-16T22:27:34+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kalinko L5 4",
-      "uit": "VOLEVO L5 7",
-      "van": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "gepland"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
+        "tijdstip": "2027-03-13T14:30:00+01:00",
         "hal": "Houtrust sporthal",
         "plaats": "'s-Gravenhage",
         "status": "concept"
@@ -949,1864 +2273,144 @@
       "officials": []
     },
     {
-      "id": "verwijderd|2026-11-21T14:00:00+01:00|VOLEVO L5 1|Zovoc L5 6|None",
-      "gezien": "2026-11-16T22:27:34+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L5 1",
-      "uit": "Zovoc L5 6",
-      "van": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "gepland"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T15:00:00+01:00|VOLEVO L5 7|Zovoc L5 6|None",
-      "gezien": "2026-11-16T22:27:34+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L5 7",
-      "uit": "Zovoc L5 6",
-      "van": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "gepland"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T15:20:00+01:00|VOLEVO L5 1|Monza L5 2|None",
-      "gezien": "2026-11-16T22:27:34+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L5 1",
-      "uit": "Monza L5 2",
-      "van": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "gepland"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|None|VSTS MA 1|VOLEVO MA 3",
-      "gezien": "2026-11-16T22:27:34+00:00",
+      "id": "nieuw|None|2027-03-13T14:30:00+01:00|Kalinko MC 2|VOLEVO MC 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "VSTS MA 1",
+      "thuis": "Kalinko MC 2",
+      "uit": "VOLEVO MC 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T14:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T16:30:00+01:00|Kalinko MA 2|VOLEVO MA 4",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MA 2",
+      "uit": "VOLEVO MA 4",
+      "van": null,
+      "naar": {
+        "tijdstip": "2027-03-13T16:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "nieuw|None|2027-03-13T16:30:00+01:00|Kalinko MA 3|VOLEVO MA 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "Kalinko MA 3",
       "uit": "VOLEVO MA 3",
       "van": null,
       "naar": {
-        "tijdstip": null,
-        "hal": "De Sporthoeve",
-        "plaats": "Bodegraven",
-        "status": "gepland"
+        "tijdstip": "2027-03-13T16:30:00+01:00",
+        "hal": "Houtrust sporthal",
+        "plaats": "'s-Gravenhage",
+        "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-11-21T14:00:00+01:00|VOLEVO L5 1|Kalinko L5 4",
-      "gezien": "2026-11-16T22:27:34+00:00",
+      "id": "nieuw|None|2027-03-19T19:00:00+01:00|VOLEVO JC 1|Kalinko MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "VOLEVO L5 1",
-      "uit": "Kalinko L5 4",
+      "thuis": "VOLEVO JC 1",
+      "uit": "Kalinko MC 1",
       "van": null,
       "naar": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
+        "tijdstip": "2027-03-19T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-11-21T15:00:00+01:00|VOLEVO L5 1|PQV Westland - Data Giants L5 1",
-      "gezien": "2026-11-16T22:27:34+00:00",
+      "id": "nieuw|None|2027-03-19T19:00:00+01:00|VOLEVO MA 3|Ancora RVV MA 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "VOLEVO L5 1",
-      "uit": "PQV Westland - Data Giants L5 1",
+      "thuis": "VOLEVO MA 3",
+      "uit": "Ancora RVV MA 1",
       "van": null,
       "naar": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
+        "tijdstip": "2027-03-19T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-11-21T15:20:00+01:00|VOLEVO L5 7|Monza L5 2",
-      "gezien": "2026-11-16T22:27:34+00:00",
+      "id": "nieuw|None|2027-03-19T19:00:00+01:00|VOLEVO MA 6|Sovicos MA 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "VOLEVO L5 7",
-      "uit": "Monza L5 2",
+      "thuis": "VOLEVO MA 6",
+      "uit": "Sovicos MA 2",
       "van": null,
       "naar": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
+        "tijdstip": "2027-03-19T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-11-21T15:20:00+01:00|Zovoc L5 6|VOLEVO L5 1",
-      "gezien": "2026-11-16T22:27:34+00:00",
+      "id": "nieuw|None|2027-03-19T19:00:00+01:00|VOLEVO MB 4|Kalinko MB 3",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "Zovoc L5 6",
-      "uit": "VOLEVO L5 1",
+      "thuis": "VOLEVO MB 4",
+      "uit": "Kalinko MB 3",
       "van": null,
       "naar": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
+        "tijdstip": "2027-03-19T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "nieuw|None|2026-11-21T16:00:00+01:00|PQV Westland - Data Giants L5 1|VOLEVO L5 7",
-      "gezien": "2026-11-16T22:27:34+00:00",
+      "id": "nieuw|None|2027-03-19T19:00:00+01:00|VOLEVO MC 2|Netwerk MC 1",
+      "gezien": "2026-12-22T14:33:26+00:00",
       "soort": "nieuw",
-      "thuis": "PQV Westland - Data Giants L5 1",
-      "uit": "VOLEVO L5 7",
+      "thuis": "VOLEVO MC 2",
+      "uit": "Netwerk MC 1",
       "van": null,
       "naar": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
+        "tijdstip": "2027-03-19T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
       "officials": []
     },
     {
-      "id": "verplaatst|2026-11-21T09:30:00+01:00|Inter Rijswijk L2 1|VOLEVO L2 2|2026-11-21T10:10:00+01:00|Inter Rijswijk L2 1|VOLEVO L2 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Inter Rijswijk L2 1",
-      "uit": "VOLEVO L2 2",
-      "van": {
-        "tijdstip": "2026-11-21T09:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T09:40:00+01:00|Inter Rijswijk L2 2|VOLEVO L2 1|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "Inter Rijswijk L2 2",
-      "uit": "VOLEVO L2 1",
-      "van": {
-        "tijdstip": "2026-11-21T09:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T09:50:00+01:00|Kalinko L2 1|VOLEVO L2 2|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "Kalinko L2 1",
-      "uit": "VOLEVO L2 2",
-      "van": {
-        "tijdstip": "2026-11-21T09:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T09:50:00+01:00|VOLEVO L2 1|Zovoc L2 1|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L2 1",
-      "uit": "Zovoc L2 1",
-      "van": {
-        "tijdstip": "2026-11-21T09:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T10:10:00+01:00|VOLEVO L2 1|Zovoc L2 2|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L2 1",
-      "uit": "Zovoc L2 2",
-      "van": {
-        "tijdstip": "2026-11-21T10:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T10:10:00+01:00|VOLEVO L2 2|Inter Rijswijk L2 2|2026-11-21T09:40:00+01:00|VOLEVO L2 2|Inter Rijswijk L2 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L2 2",
-      "uit": "Inter Rijswijk L2 2",
-      "van": {
-        "tijdstip": "2026-11-21T10:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T10:20:00+01:00|VOLEVO L2 2|VOLEVO L2 1|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L2 2",
-      "uit": "VOLEVO L2 1",
-      "van": {
-        "tijdstip": "2026-11-21T10:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:00:00+01:00|VOLEVO L3 2|Netwerk L3 3|2026-11-21T09:50:00+01:00|VOLEVO L3 2|Netwerk L3 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 2",
-      "uit": "Netwerk L3 3",
-      "van": {
-        "tijdstip": "2026-11-21T11:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T11:00:00+01:00|VOLEVO L3 3|Netwerk L3 2|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L3 3",
-      "uit": "Netwerk L3 2",
-      "van": {
-        "tijdstip": "2026-11-21T11:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T11:00:00+01:00|VOLEVO L3 4|Inter Rijswijk L3 4|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L3 4",
-      "uit": "Inter Rijswijk L3 4",
-      "van": {
-        "tijdstip": "2026-11-21T11:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T11:10:00+01:00|VOLEVO L3 2|Inter Rijswijk L3 3|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L3 2",
-      "uit": "Inter Rijswijk L3 3",
-      "van": {
-        "tijdstip": "2026-11-21T11:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:10:00+01:00|VOLEVO L3 3|Netwerk L3 1|2026-11-21T10:10:00+01:00|VOLEVO L3 3|Netwerk L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 3",
-      "uit": "Netwerk L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T11:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:10:00+01:00|VOLEVO L3 4|Inter Rijswijk L3 1|2026-11-21T10:20:00+01:00|VOLEVO L3 4|Inter Rijswijk L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 4",
-      "uit": "Inter Rijswijk L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T11:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:20:00+01:00|VOLEVO L3 5|VOLEVO L3 1|2026-11-21T10:50:00+01:00|VOLEVO L3 5|VOLEVO L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 5",
-      "uit": "VOLEVO L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T11:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:20:00+01:00|VOLEVO L3 6|DEO L3 1|2026-11-21T09:30:00+01:00|VOLEVO L3 6|DEO L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 6",
-      "uit": "DEO L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T11:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:20:00+01:00|Zovoc L3 3|VOLEVO L3 8|2026-11-21T11:40:00+01:00|Zovoc L3 3|VOLEVO L3 8",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L3 3",
-      "uit": "VOLEVO L3 8",
-      "van": {
-        "tijdstip": "2026-11-21T11:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:30:00+01:00|Inter Rijswijk L3 1|VOLEVO L3 3|2026-11-21T09:30:00+01:00|Inter Rijswijk L3 1|VOLEVO L3 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Inter Rijswijk L3 1",
-      "uit": "VOLEVO L3 3",
-      "van": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:30:00+01:00|Kalinko L3 1|VOLEVO L3 2|2026-11-21T09:30:00+01:00|Kalinko L3 1|VOLEVO L3 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kalinko L3 1",
-      "uit": "VOLEVO L3 2",
-      "van": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T11:30:00+01:00|Netwerk L3 2|VOLEVO L3 4|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "Netwerk L3 2",
-      "uit": "VOLEVO L3 4",
-      "van": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:30:00+01:00|VOLEVO L3 7|Zovoc L3 2|2026-11-21T09:40:00+01:00|VOLEVO L3 7|Zovoc L3 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 7",
-      "uit": "Zovoc L3 2",
-      "van": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:30:00+01:00|Zovoc L3 4|VOLEVO L3 6|2026-11-21T09:40:00+01:00|Zovoc L3 4|VOLEVO L3 6",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L3 4",
-      "uit": "VOLEVO L3 6",
-      "van": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:40:00+01:00|Netwerk L3 5|VOLEVO L3 5|2026-11-21T11:00:00+01:00|Netwerk L3 5|VOLEVO L3 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Netwerk L3 5",
-      "uit": "VOLEVO L3 5",
-      "van": {
-        "tijdstip": "2026-11-21T11:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:40:00+01:00|VOLEVO L3 1|Netwerk L3 4|2026-11-21T10:30:00+01:00|VOLEVO L3 1|Netwerk L3 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 1",
-      "uit": "Netwerk L3 4",
-      "van": {
-        "tijdstip": "2026-11-21T11:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:40:00+01:00|VOLEVO L3 7|DEO L3 1|2026-11-21T09:50:00+01:00|VOLEVO L3 7|DEO L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 7",
-      "uit": "DEO L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T11:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T09:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:40:00+01:00|VOLEVO L3 8|VELO L3 5|2026-11-21T11:10:00+01:00|VOLEVO L3 8|VELO L3 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 8",
-      "uit": "VELO L3 5",
-      "van": {
-        "tijdstip": "2026-11-21T11:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:50:00+01:00|Inter Rijswijk L3 4|VOLEVO L3 3|2026-11-21T10:40:00+01:00|Inter Rijswijk L3 4|VOLEVO L3 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Inter Rijswijk L3 4",
-      "uit": "VOLEVO L3 3",
-      "van": {
-        "tijdstip": "2026-11-21T11:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T11:50:00+01:00|Netwerk L3 1|VOLEVO L3 4|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "Netwerk L3 1",
-      "uit": "VOLEVO L3 4",
-      "van": {
-        "tijdstip": "2026-11-21T11:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T11:50:00+01:00|Netwerk L3 3|VOLEVO L3 2|2026-11-21T10:50:00+01:00|Netwerk L3 3|VOLEVO L3 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Netwerk L3 3",
-      "uit": "VOLEVO L3 2",
-      "van": {
-        "tijdstip": "2026-11-21T11:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:50:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:00:00+01:00|Inter Rijswijk L3 2|VOLEVO L3 1|2026-11-21T11:20:00+01:00|Inter Rijswijk L3 2|VOLEVO L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Inter Rijswijk L3 2",
-      "uit": "VOLEVO L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:00:00+01:00|VELO L3 1|VOLEVO L3 6|2026-11-21T10:10:00+01:00|VELO L3 1|VOLEVO L3 6",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VELO L3 1",
-      "uit": "VOLEVO L3 6",
-      "van": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T12:00:00+01:00|VELO L3 2|VOLEVO L3 8|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VELO L3 2",
-      "uit": "VOLEVO L3 8",
-      "van": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:00:00+01:00|VELO L3 4|VOLEVO L3 7|2026-11-21T10:10:00+01:00|VELO L3 4|VOLEVO L3 7",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VELO L3 4",
-      "uit": "VOLEVO L3 7",
-      "van": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:00:00+01:00|VOLEVO L3 5|Zovoc L3 1|2026-11-21T11:20:00+01:00|VOLEVO L3 5|Zovoc L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 5",
-      "uit": "Zovoc L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:10:00+01:00|Kalinko L3 3|VOLEVO L3 7|2026-11-21T10:20:00+01:00|Kalinko L3 3|VOLEVO L3 7",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kalinko L3 3",
-      "uit": "VOLEVO L3 7",
-      "van": {
-        "tijdstip": "2026-11-21T12:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T12:10:00+01:00|VOLEVO L3 2|Inter Rijswijk L3 3|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L3 2",
-      "uit": "Inter Rijswijk L3 3",
-      "van": {
-        "tijdstip": "2026-11-21T12:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verwijderd|2026-11-21T12:10:00+01:00|VOLEVO L3 4|VOLEVO L3 3|None",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verwijderd",
-      "thuis": "VOLEVO L3 4",
-      "uit": "VOLEVO L3 3",
-      "van": {
-        "tijdstip": "2026-11-21T12:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": null,
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:10:00+01:00|VOLEVO L3 6|VELO L3 4|2026-11-21T10:20:00+01:00|VOLEVO L3 6|VELO L3 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 6",
-      "uit": "VELO L3 4",
-      "van": {
-        "tijdstip": "2026-11-21T12:10:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:20:00+01:00|VOLEVO L3 5|Netwerk L3 4|2026-11-21T11:30:00+01:00|VOLEVO L3 5|Netwerk L3 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 5",
-      "uit": "Netwerk L3 4",
-      "van": {
-        "tijdstip": "2026-11-21T12:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:20:00+01:00|VOLEVO L3 8|Kalinko L3 2|2026-11-21T11:00:00+01:00|VOLEVO L3 8|Kalinko L3 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 8",
-      "uit": "Kalinko L3 2",
-      "van": {
-        "tijdstip": "2026-11-21T12:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:20:00+01:00|Zovoc L3 1|VOLEVO L3 1|2026-11-21T11:30:00+01:00|Zovoc L3 1|VOLEVO L3 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L3 1",
-      "uit": "VOLEVO L3 1",
-      "van": {
-        "tijdstip": "2026-11-21T12:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:30:00+01:00|Inter Rijswijk L3 2|VOLEVO L3 5|2026-11-21T11:40:00+01:00|Inter Rijswijk L3 2|VOLEVO L3 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Inter Rijswijk L3 2",
-      "uit": "VOLEVO L3 5",
-      "van": {
-        "tijdstip": "2026-11-21T12:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:30:00+01:00|VELO L3 3|VOLEVO L3 8|2026-11-21T11:30:00+01:00|VELO L3 3|VOLEVO L3 8",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VELO L3 3",
-      "uit": "VOLEVO L3 8",
-      "van": {
-        "tijdstip": "2026-11-21T12:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:30:00+01:00|VOLEVO L3 1|Netwerk L3 5|2026-11-21T11:40:00+01:00|VOLEVO L3 1|Netwerk L3 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 1",
-      "uit": "Netwerk L3 5",
-      "van": {
-        "tijdstip": "2026-11-21T12:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T11:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:30:00+01:00|VOLEVO L3 7|VOLEVO L3 6|2026-11-21T10:40:00+01:00|VOLEVO L3 7|VOLEVO L3 6",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L3 7",
-      "uit": "VOLEVO L3 6",
-      "van": {
-        "tijdstip": "2026-11-21T12:30:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T10:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:40:00+01:00|VOLEVO L4 5|Kalinko L4 4|2026-11-21T12:00:00+01:00|VOLEVO L4 5|Kalinko L4 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 5",
-      "uit": "Kalinko L4 4",
-      "van": {
-        "tijdstip": "2026-11-21T12:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:40:00+01:00|Zovoc L4 8|VOLEVO L4 1|2026-11-21T12:00:00+01:00|Zovoc L4 8|VOLEVO L4 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L4 8",
-      "uit": "VOLEVO L4 1",
-      "van": {
-        "tijdstip": "2026-11-21T12:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T12:40:00+01:00|Zovoc L4 9|VOLEVO L4 4|2026-11-21T12:00:00+01:00|Zovoc L4 9|VOLEVO L4 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L4 9",
-      "uit": "VOLEVO L4 4",
-      "van": {
-        "tijdstip": "2026-11-21T12:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:00:00+01:00|DEO L4 3|VOLEVO L4 3|2026-11-21T12:20:00+01:00|DEO L4 3|VOLEVO L4 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "DEO L4 3",
-      "uit": "VOLEVO L4 3",
-      "van": {
-        "tijdstip": "2026-11-21T13:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:00:00+01:00|VOLEVO L4 1|Sovicos L4 2|2026-11-21T12:20:00+01:00|VOLEVO L4 1|Sovicos L4 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 1",
-      "uit": "Sovicos L4 2",
-      "van": {
-        "tijdstip": "2026-11-21T13:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:20:00+01:00|VOLEVO L4 3|Zovoc L4 7|2026-11-21T12:40:00+01:00|VOLEVO L4 3|Zovoc L4 7",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 3",
-      "uit": "Zovoc L4 7",
-      "van": {
-        "tijdstip": "2026-11-21T13:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:20:00+01:00|VOLEVO L4 4|Zovoc L4 6|2026-11-21T12:40:00+01:00|VOLEVO L4 4|Zovoc L4 6",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 4",
-      "uit": "Zovoc L4 6",
-      "van": {
-        "tijdstip": "2026-11-21T13:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:20:00+01:00|VOLEVO L4 5|Kratos '08 L4 3|2026-11-21T12:40:00+01:00|VOLEVO L4 5|Kratos '08 L4 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 5",
-      "uit": "Kratos '08 L4 3",
-      "van": {
-        "tijdstip": "2026-11-21T13:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T12:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:40:00+01:00|Kratos '08 L4 1|VOLEVO L4 4|2026-11-21T13:00:00+01:00|Kratos '08 L4 1|VOLEVO L4 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kratos '08 L4 1",
-      "uit": "VOLEVO L4 4",
-      "van": {
-        "tijdstip": "2026-11-21T13:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T13:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:40:00+01:00|Monza L4 1|VOLEVO L4 1|2026-11-21T13:00:00+01:00|Monza L4 1|VOLEVO L4 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Monza L4 1",
-      "uit": "VOLEVO L4 1",
-      "van": {
-        "tijdstip": "2026-11-21T13:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T13:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T13:40:00+01:00|Zovoc L4 11|VOLEVO L4 5|2026-11-21T13:00:00+01:00|Zovoc L4 11|VOLEVO L4 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L4 11",
-      "uit": "VOLEVO L4 5",
-      "van": {
-        "tijdstip": "2026-11-21T13:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T13:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:00:00+01:00|VOLEVO L4 3|Zovoc L4 11|2026-11-21T13:20:00+01:00|VOLEVO L4 3|Zovoc L4 11",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 3",
-      "uit": "Zovoc L4 11",
-      "van": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T13:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:20:00+01:00|DEO L4 3|VOLEVO L4 5|2026-11-21T13:40:00+01:00|DEO L4 3|VOLEVO L4 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "DEO L4 3",
-      "uit": "VOLEVO L4 5",
-      "van": {
-        "tijdstip": "2026-11-21T14:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T13:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:20:00+01:00|Sovicos L4 1|VOLEVO L4 3|2026-11-21T13:40:00+01:00|Sovicos L4 1|VOLEVO L4 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Sovicos L4 1",
-      "uit": "VOLEVO L4 3",
-      "van": {
-        "tijdstip": "2026-11-21T14:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T13:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:20:00+01:00|VOLEVO L4 2|DEO L4 1|2026-11-21T13:40:00+01:00|VOLEVO L4 2|DEO L4 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 2",
-      "uit": "DEO L4 1",
-      "van": {
-        "tijdstip": "2026-11-21T14:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T13:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:40:00+01:00|Kalinko L5 4|VOLEVO L5 7|2026-11-21T14:00:00+01:00|Kalinko L5 4|VOLEVO L5 7",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kalinko L5 4",
-      "uit": "VOLEVO L5 7",
-      "van": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:40:00+01:00|Kalinko L5 5|VOLEVO L5 3|2026-11-21T14:00:00+01:00|Kalinko L5 5|VOLEVO L5 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kalinko L5 5",
-      "uit": "VOLEVO L5 3",
-      "van": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:40:00+01:00|VELO L4 1|VOLEVO L4 2|2026-11-21T14:00:00+01:00|VELO L4 1|VOLEVO L4 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VELO L4 1",
-      "uit": "VOLEVO L4 2",
-      "van": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:40:00+01:00|VOLEVO L5 1|Zovoc L5 6|2026-11-21T14:00:00+01:00|VOLEVO L5 1|Zovoc L5 6",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 1",
-      "uit": "Zovoc L5 6",
-      "van": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T14:40:00+01:00|VOLEVO L5 5|Zovoc L5 5|2026-11-21T14:00:00+01:00|VOLEVO L5 5|Zovoc L5 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 5",
-      "uit": "Zovoc L5 5",
-      "van": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:00:00+01:00|VELO L5 1|VOLEVO L5 3|2026-11-21T14:20:00+01:00|VELO L5 1|VOLEVO L5 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VELO L5 1",
-      "uit": "VOLEVO L5 3",
-      "van": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:00:00+01:00|VOLEVO L4 2|Zovoc L4 10|2026-11-21T14:20:00+01:00|VOLEVO L4 2|Zovoc L4 10",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L4 2",
-      "uit": "Zovoc L4 10",
-      "van": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:00:00+01:00|VOLEVO L5 7|VOLEVO L5 1|2026-11-21T14:20:00+01:00|VOLEVO L5 7|VOLEVO L5 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 7",
-      "uit": "VOLEVO L5 1",
-      "van": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:00:00+01:00|Zovoc L5 3|VOLEVO L5 10|2026-11-21T14:20:00+01:00|Zovoc L5 3|VOLEVO L5 10",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L5 3",
-      "uit": "VOLEVO L5 10",
-      "van": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:20:00+01:00|Inter Rijswijk L5 1|VOLEVO L5 8|2026-11-21T14:40:00+01:00|Inter Rijswijk L5 1|VOLEVO L5 8",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Inter Rijswijk L5 1",
-      "uit": "VOLEVO L5 8",
-      "van": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:20:00+01:00|VOLEVO L5 5|Kalinko L5 5|2026-11-21T14:40:00+01:00|VOLEVO L5 5|Kalinko L5 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 5",
-      "uit": "Kalinko L5 5",
-      "van": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:20:00+01:00|VOLEVO L5 6|Monza L5 1|2026-11-21T14:40:00+01:00|VOLEVO L5 6|Monza L5 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 6",
-      "uit": "Monza L5 1",
-      "van": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:20:00+01:00|VOLEVO L5 9|Inter Rijswijk L5 2|2026-11-21T14:40:00+01:00|VOLEVO L5 9|Inter Rijswijk L5 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 9",
-      "uit": "Inter Rijswijk L5 2",
-      "van": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T14:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:40:00+01:00|VOLEVO L5 10|Inter Rijswijk L5 3|2026-11-21T15:00:00+01:00|VOLEVO L5 10|Inter Rijswijk L5 3",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 10",
-      "uit": "Inter Rijswijk L5 3",
-      "van": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:40:00+01:00|VOLEVO L5 3|VOLEVO L5 5|2026-11-21T15:00:00+01:00|VOLEVO L5 3|VOLEVO L5 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 3",
-      "uit": "VOLEVO L5 5",
-      "van": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:40:00+01:00|VOLEVO L5 4|VOLEVO L5 2|2026-11-21T15:00:00+01:00|VOLEVO L5 4|VOLEVO L5 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 4",
-      "uit": "VOLEVO L5 2",
-      "van": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:40:00+01:00|VOLEVO L5 7|Zovoc L5 6|2026-11-21T15:00:00+01:00|VOLEVO L5 7|Zovoc L5 6",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 7",
-      "uit": "Zovoc L5 6",
-      "van": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T15:40:00+01:00|VOLEVO L5 8|VOLEVO L5 6|2026-11-21T15:00:00+01:00|VOLEVO L5 8|VOLEVO L5 6",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 8",
-      "uit": "VOLEVO L5 6",
-      "van": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:00:00+01:00|VOLEVO L5 1|Monza L5 2|2026-11-21T15:20:00+01:00|VOLEVO L5 1|Monza L5 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 1",
-      "uit": "Monza L5 2",
-      "van": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:00:00+01:00|VOLEVO L5 10|Inter Rijswijk L5 4|2026-11-21T15:20:00+01:00|VOLEVO L5 10|Inter Rijswijk L5 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 10",
-      "uit": "Inter Rijswijk L5 4",
-      "van": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:00:00+01:00|VOLEVO L5 3|Zovoc L5 5|2026-11-21T15:20:00+01:00|VOLEVO L5 3|Zovoc L5 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 3",
-      "uit": "Zovoc L5 5",
-      "van": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:00:00+01:00|Zovoc L5 4|VOLEVO L5 9|2026-11-21T15:20:00+01:00|Zovoc L5 4|VOLEVO L5 9",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Zovoc L5 4",
-      "uit": "VOLEVO L5 9",
-      "van": {
-        "tijdstip": "2026-11-21T16:00:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:20:00+01:00|Kalinko L5 3|VOLEVO L5 4|2026-11-21T15:40:00+01:00|Kalinko L5 3|VOLEVO L5 4",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kalinko L5 3",
-      "uit": "VOLEVO L5 4",
-      "van": {
-        "tijdstip": "2026-11-21T16:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:20:00+01:00|VELO L5 1|VOLEVO L5 5|2026-11-21T15:40:00+01:00|VELO L5 1|VOLEVO L5 5",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VELO L5 1",
-      "uit": "VOLEVO L5 5",
-      "van": {
-        "tijdstip": "2026-11-21T16:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:20:00+01:00|VELO L5 2|VOLEVO L5 2|2026-11-21T15:40:00+01:00|VELO L5 2|VOLEVO L5 2",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VELO L5 2",
-      "uit": "VOLEVO L5 2",
-      "van": {
-        "tijdstip": "2026-11-21T16:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2026-11-21T16:20:00+01:00|VOLEVO L5 8|Monza L5 1|2026-11-21T15:40:00+01:00|VOLEVO L5 8|Monza L5 1",
-      "gezien": "2026-11-13T19:59:07+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO L5 8",
-      "uit": "Monza L5 1",
-      "van": {
-        "tijdstip": "2026-11-21T16:20:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
+      "id": "nieuw|None|2027-03-19T19:00:00+01:00|VOLEVO MC 4|Kratos '08 MC 2",
+      "gezien": "2026-12-22T14:33:26+00:00",
+      "soort": "nieuw",
+      "thuis": "VOLEVO MC 4",
+      "uit": "Kratos '08 MC 2",
+      "van": null,
       "naar": {
-        "tijdstip": "2026-11-21T15:40:00+01:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
+        "tijdstip": "2027-03-19T19:00:00+01:00",
+        "hal": "De Fluit",
+        "plaats": "Leidschendam",
         "status": "concept"
       },
       "veldVoorheen": null,
