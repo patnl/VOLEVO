@@ -1,6 +1,13 @@
 {
- "gegenereerd": "2026-12-23T14:15:06+00:00",
+ "gegenereerd": "2026-12-23T23:25:28+00:00",
  "wedstrijden": [
+  {
+   "tijdstip": null,
+   "thuis": "Gemini-Kangeroes XC 1",
+   "uit": "VOLEVO JC 1",
+   "status": "concept",
+   "dwf": "https://dwf.nevobo.nl/matches/6f364d22-0d33-4276-be61-b04bc2c16d0c"
+  },
   {
    "tijdstip": null,
    "thuis": "Inter Rijswijk JA 2",
@@ -24,17 +31,10 @@
   },
   {
    "tijdstip": null,
-   "thuis": "Kratos '08 MA 1",
+   "thuis": "NOVO MA 2",
    "uit": "VOLEVO MA 5",
    "status": "concept",
-   "hal": "Tanthof",
-   "plaats": "Delft",
-   "adres": "Henk van Riessenlaan 5",
-   "postcode": "2626AB",
-   "lat": 51.97869,
-   "lon": 4.36797,
-   "veld": "H1",
-   "dwf": "https://dwf.nevobo.nl/matches/39f45439-0b24-4833-9021-ce98ead2dc2f"
+   "dwf": "https://dwf.nevobo.nl/matches/2f48dee7-1072-4523-b99b-139bd38bde51"
   },
   {
    "tijdstip": null,
@@ -8943,8 +8943,8 @@
   },
   {
    "tijdstip": "2027-01-16T12:30:00+01:00",
-   "thuis": "Kalinko MA 1",
-   "uit": "VOLEVO MA 1",
+   "thuis": "Kalinko MA 5",
+   "uit": "VOLEVO MA 6",
    "status": "concept",
    "hal": "Houtrust sporthal",
    "plaats": "'s-Gravenhage",
@@ -8953,7 +8953,7 @@
    "lat": 52.08632,
    "lon": 4.26821,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/0623b86c-e95a-41c5-9f80-731714f660e4"
+   "dwf": "https://dwf.nevobo.nl/matches/70e910fd-a790-402a-8182-7e3f8331faa3"
   },
   {
    "tijdstip": "2027-01-16T13:00:00+01:00",
@@ -8971,6 +8971,20 @@
   },
   {
    "tijdstip": "2027-01-16T13:00:00+01:00",
+   "thuis": "VELO JC 1",
+   "uit": "VOLEVO MC 4",
+   "status": "concept",
+   "hal": "Velo-hal",
+   "plaats": "Wateringen",
+   "adres": "Noordweg 26",
+   "postcode": "2291EE",
+   "lat": 52.03117,
+   "lon": 4.27459,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/59d91105-b12d-4575-ac29-d36ccb5c8744"
+  },
+  {
+   "tijdstip": "2027-01-16T13:00:00+01:00",
    "thuis": "VELO MC 1",
    "uit": "VOLEVO JC 1",
    "status": "concept",
@@ -8980,7 +8994,7 @@
    "postcode": "2291EE",
    "lat": 52.03117,
    "lon": 4.27459,
-   "veld": "2",
+   "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/c7938b06-6c12-46eb-9449-9f18318a2791"
   },
   {
@@ -8994,7 +9008,7 @@
    "postcode": "2291EE",
    "lat": 52.03117,
    "lon": 4.27459,
-   "veld": "3",
+   "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/a1b92b5b-8d54-4f19-a0bf-eed2f3c7990d"
   },
   {
@@ -9013,8 +9027,8 @@
   },
   {
    "tijdstip": "2027-01-16T14:30:00+01:00",
-   "thuis": "Kalinko MA 5",
-   "uit": "VOLEVO MA 6",
+   "thuis": "Kalinko MA 1",
+   "uit": "VOLEVO MA 1",
    "status": "concept",
    "hal": "Houtrust sporthal",
    "plaats": "'s-Gravenhage",
@@ -9023,7 +9037,7 @@
    "lat": 52.08632,
    "lon": 4.26821,
    "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/70e910fd-a790-402a-8182-7e3f8331faa3"
+   "dwf": "https://dwf.nevobo.nl/matches/0623b86c-e95a-41c5-9f80-731714f660e4"
   },
   {
    "tijdstip": "2027-01-16T15:00:00+01:00",
@@ -9194,6 +9208,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/23cf144b-972a-4795-9d0d-ab9d1ad187bd"
   },
   {
+   "tijdstip": "2027-01-23T00:00:00+01:00",
+   "thuis": "Kratos '08 MA 1",
+   "uit": "VOLEVO MA 5",
+   "status": "concept",
+   "hal": "Tanthof",
+   "plaats": "Delft",
+   "adres": "Henk van Riessenlaan 5",
+   "postcode": "2626AB",
+   "lat": 51.97869,
+   "lon": 4.36797,
+   "veld": "H1",
+   "dwf": "https://dwf.nevobo.nl/matches/39f45439-0b24-4833-9021-ce98ead2dc2f"
+  },
+  {
    "tijdstip": "2027-01-23T11:00:00+01:00",
    "thuis": "Leython DC JB 1",
    "uit": "VOLEVO JB 1",
@@ -9321,20 +9349,6 @@
   },
   {
    "tijdstip": "2027-01-23T12:30:00+01:00",
-   "thuis": "VOLEVO MA 5",
-   "uit": "NOVO MA 2",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/8b498fe7-f7a7-4940-a29c-41701f5b557d"
-  },
-  {
-   "tijdstip": "2027-01-23T12:30:00+01:00",
    "thuis": "VOLEVO MA 6",
    "uit": "ZVH MA 3",
    "status": "concept",
@@ -9448,7 +9462,7 @@
   {
    "tijdstip": "2027-01-23T12:30:00+01:00",
    "thuis": "VOLEVO MC 4",
-   "uit": "Kalinko MC 2",
+   "uit": "Inter Rijswijk JC 2",
    "status": "concept",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
@@ -9457,12 +9471,12 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/2ebaf49b-9fed-4932-b3c1-2555a6c7be5f"
+   "dwf": "https://dwf.nevobo.nl/matches/1c88949a-0875-47e2-85c5-49c2009afb65"
   },
   {
    "tijdstip": "2027-01-23T12:30:00+01:00",
    "thuis": "VOLEVO MC 5",
-   "uit": "VVV Delta MC 1",
+   "uit": "Inter Rijswijk MC 2",
    "status": "concept",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
@@ -9471,7 +9485,7 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/74c84fc1-8339-4bd8-a5cd-52818c30c6e6"
+   "dwf": "https://dwf.nevobo.nl/matches/39fcf44e-e9e8-453d-8942-bc7cb84fa9f0"
   },
   {
    "tijdstip": "2027-01-23T12:30:00+01:00",
@@ -9698,20 +9712,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/267a771a-d5ad-45b7-8ee3-15f36becdf04"
   },
   {
-   "tijdstip": "2027-01-30T00:00:00+01:00",
-   "thuis": "Kratos '08 MC 3",
-   "uit": "VOLEVO MC 5",
-   "status": "concept",
-   "hal": "Tanthof",
-   "plaats": "Delft",
-   "adres": "Henk van Riessenlaan 5",
-   "postcode": "2626AB",
-   "lat": 51.97869,
-   "lon": 4.36797,
-   "veld": "H1",
-   "dwf": "https://dwf.nevobo.nl/matches/574cdbc8-41f8-4107-bb2f-b57b0a6d5c47"
-  },
-  {
    "tijdstip": "2027-01-30T10:30:00+01:00",
    "thuis": "Taurus MB 1",
    "uit": "VOLEVO MB 1",
@@ -9738,6 +9738,20 @@
    "lon": 4.583,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/fbb8c331-0876-4df0-83a5-7f7ad8fbc733"
+  },
+  {
+   "tijdstip": "2027-01-30T12:30:00+01:00",
+   "thuis": "Kalinko MC 3",
+   "uit": "VOLEVO MC 5",
+   "status": "concept",
+   "hal": "Houtrust sporthal",
+   "plaats": "'s-Gravenhage",
+   "adres": "Laan van Poot 22",
+   "postcode": "2566EC",
+   "lat": 52.08632,
+   "lon": 4.26821,
+   "veld": "4",
+   "dwf": "https://dwf.nevobo.nl/matches/0cd388e2-693f-44c2-b255-39f85fc869b0"
   },
   {
    "tijdstip": "2027-01-30T12:30:00+01:00",
@@ -9853,6 +9867,20 @@
   },
   {
    "tijdstip": "2027-01-30T12:30:00+01:00",
+   "thuis": "VOLEVO MA 5",
+   "uit": "NOVO MA 2",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "7",
+   "dwf": "https://dwf.nevobo.nl/matches/8b498fe7-f7a7-4940-a29c-41701f5b557d"
+  },
+  {
+   "tijdstip": "2027-01-30T12:30:00+01:00",
    "thuis": "VOLEVO MA 6",
    "uit": "VollinGo MA 3",
    "status": "concept",
@@ -9909,20 +9937,6 @@
   },
   {
    "tijdstip": "2027-01-30T13:00:00+01:00",
-   "thuis": "VELO JC 1",
-   "uit": "VOLEVO MC 4",
-   "status": "concept",
-   "hal": "Velo-hal",
-   "plaats": "Wateringen",
-   "adres": "Noordweg 26",
-   "postcode": "2291EE",
-   "lat": 52.03117,
-   "lon": 4.27459,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/59d91105-b12d-4575-ac29-d36ccb5c8744"
-  },
-  {
-   "tijdstip": "2027-01-30T13:00:00+01:00",
    "thuis": "VELO MC 4",
    "uit": "VOLEVO MC 7",
    "status": "concept",
@@ -9948,20 +9962,6 @@
    "lon": 4.16851,
    "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/70d3b2ca-167b-4e20-b548-a2effa041bb1"
-  },
-  {
-   "tijdstip": "2027-01-30T14:30:00+01:00",
-   "thuis": "Kalinko MA 4",
-   "uit": "VOLEVO MA 5",
-   "status": "concept",
-   "hal": "Houtrust sporthal",
-   "plaats": "'s-Gravenhage",
-   "adres": "Laan van Poot 22",
-   "postcode": "2566EC",
-   "lat": 52.08632,
-   "lon": 4.26821,
-   "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/ebdf8598-bddf-4eea-b3fe-c0237f48b2b8"
   },
   {
    "tijdstip": "2027-01-30T15:00:00+01:00",
@@ -10132,6 +10132,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/78f7e3c9-35f6-402c-81e6-910386e649ca"
   },
   {
+   "tijdstip": "2027-02-05T19:30:00+01:00",
+   "thuis": "VHZ MB 1",
+   "uit": "VOLEVO MB 1",
+   "status": "concept",
+   "hal": "Estafette",
+   "plaats": "Nieuw-Vennep",
+   "adres": "Helsinkilaan 1",
+   "postcode": "2152KG",
+   "lat": 52.27522,
+   "lon": 4.63235,
+   "veld": "1",
+   "dwf": "https://dwf.nevobo.nl/matches/74304f2f-9977-4517-8239-b64cac9ffc7b"
+  },
+  {
    "tijdstip": "2027-02-05T21:00:00+01:00",
    "thuis": "VOLEVO DS 6",
    "uit": "Sovicos DS 2",
@@ -10230,9 +10244,23 @@
    "dwf": "https://dwf.nevobo.nl/matches/7047d57f-6c85-4c96-9b0c-2f5e114959dc"
   },
   {
+   "tijdstip": "2027-02-06T12:00:00+01:00",
+   "thuis": "Inter Rijswijk MC 2",
+   "uit": "VOLEVO MC 5",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/d5ead00a-2709-4822-8d53-32ded8fbcdb4"
+  },
+  {
    "tijdstip": "2027-02-06T12:30:00+01:00",
-   "thuis": "Kalinko MB 3",
-   "uit": "VOLEVO MB 4",
+   "thuis": "Kalinko MA 4",
+   "uit": "VOLEVO MA 5",
    "status": "concept",
    "hal": "Houtrust sporthal",
    "plaats": "'s-Gravenhage",
@@ -10240,8 +10268,8 @@
    "postcode": "2566EC",
    "lat": 52.08632,
    "lon": 4.26821,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/2570d1a9-f3a8-4171-bc94-92256ed6d796"
+   "veld": "1",
+   "dwf": "https://dwf.nevobo.nl/matches/ebdf8598-bddf-4eea-b3fe-c0237f48b2b8"
   },
   {
    "tijdstip": "2027-02-06T14:00:00+01:00",
@@ -10272,6 +10300,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/5bd46248-bb07-41b9-b543-9d81390985b3"
   },
   {
+   "tijdstip": "2027-02-06T14:30:00+01:00",
+   "thuis": "Kalinko MB 3",
+   "uit": "VOLEVO MB 4",
+   "status": "concept",
+   "hal": "Houtrust sporthal",
+   "plaats": "'s-Gravenhage",
+   "adres": "Laan van Poot 22",
+   "postcode": "2566EC",
+   "lat": 52.08632,
+   "lon": 4.26821,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/2570d1a9-f3a8-4171-bc94-92256ed6d796"
+  },
+  {
    "tijdstip": "2027-02-06T15:45:00+01:00",
    "thuis": "VC WIK Groot-Ammers DS 1",
    "uit": "VOLEVO DS 1",
@@ -10284,6 +10326,20 @@
    "lon": 4.83264,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/43c14c6e-5ed6-478a-b489-b3d717d9b1e1"
+  },
+  {
+   "tijdstip": "2027-02-06T16:00:00+01:00",
+   "thuis": "Kratos '08 MC 2",
+   "uit": "VOLEVO MC 4",
+   "status": "concept",
+   "hal": "Tanthof",
+   "plaats": "Delft",
+   "adres": "Henk van Riessenlaan 5",
+   "postcode": "2626AB",
+   "lat": 51.97869,
+   "lon": 4.36797,
+   "veld": "H1",
+   "dwf": "https://dwf.nevobo.nl/matches/f11de659-f28a-4026-8089-25a0e7b3ecdb"
   },
   {
    "tijdstip": "2027-02-06T16:30:00+01:00",
@@ -10524,7 +10580,7 @@
    "dwf": "https://dwf.nevobo.nl/matches/86d70b00-4eea-4498-a509-8bc21967e1a5"
   },
   {
-   "tijdstip": "2027-02-13T09:15:00+01:00",
+   "tijdstip": "2027-02-13T09:00:00+01:00",
    "thuis": "Sliedrecht Sport XC 1",
    "uit": "VOLEVO MC 1",
    "status": "concept",
@@ -10580,6 +10636,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/e3804d3c-d031-4a01-95f8-cf83b35023d3"
   },
   {
+   "tijdstip": "2027-02-13T13:30:00+01:00",
+   "thuis": "VVV Delta MC 1",
+   "uit": "VOLEVO MC 5",
+   "status": "concept",
+   "hal": "Kerkpolder",
+   "plaats": "Delft",
+   "adres": "Kerkpolderweg 14",
+   "postcode": "2625EB",
+   "lat": 51.98857,
+   "lon": 4.32616,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/b03cb695-32b5-49ea-9dcd-abefda441d90"
+  },
+  {
    "tijdstip": "2027-02-13T14:00:00+01:00",
    "thuis": "Monza MC 1",
    "uit": "VOLEVO MC 3",
@@ -10592,20 +10662,6 @@
    "lon": 4.16851,
    "veld": "2",
    "dwf": "https://dwf.nevobo.nl/matches/c1c0b1c5-6587-40c3-8f42-af1749ac1f18"
-  },
-  {
-   "tijdstip": "2027-02-13T14:30:00+01:00",
-   "thuis": "Kalinko MC 1",
-   "uit": "VOLEVO JC 1",
-   "status": "concept",
-   "hal": "Houtrust sporthal",
-   "plaats": "'s-Gravenhage",
-   "adres": "Laan van Poot 22",
-   "postcode": "2566EC",
-   "lat": 52.08632,
-   "lon": 4.26821,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/3e2b6145-221e-4b45-8f9d-e17ba0bdc74c"
   },
   {
    "tijdstip": "2027-02-13T14:30:00+01:00",
@@ -10636,34 +10692,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/608fb1d4-2f4c-4d7f-905c-084af92f6399"
   },
   {
-   "tijdstip": "2027-02-13T16:00:00+01:00",
-   "thuis": "Kratos '08 MC 2",
-   "uit": "VOLEVO MC 4",
-   "status": "concept",
-   "hal": "Tanthof",
-   "plaats": "Delft",
-   "adres": "Henk van Riessenlaan 5",
-   "postcode": "2626AB",
-   "lat": 51.97869,
-   "lon": 4.36797,
-   "veld": "H1",
-   "dwf": "https://dwf.nevobo.nl/matches/f11de659-f28a-4026-8089-25a0e7b3ecdb"
-  },
-  {
-   "tijdstip": "2027-02-13T16:30:00+01:00",
-   "thuis": "Kalinko JA 2",
-   "uit": "VOLEVO JA 2",
-   "status": "concept",
-   "hal": "Houtrust sporthal",
-   "plaats": "'s-Gravenhage",
-   "adres": "Laan van Poot 22",
-   "postcode": "2566EC",
-   "lat": 52.08632,
-   "lon": 4.26821,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/474dfe3d-4a53-4e6d-b700-96453b393c1a"
-  },
-  {
    "tijdstip": "2027-02-13T16:45:00+01:00",
    "thuis": "VollinGo DS 1",
    "uit": "VOLEVO DS 1",
@@ -10676,6 +10704,20 @@
    "lon": 4.74464,
    "veld": "H1",
    "dwf": "https://dwf.nevobo.nl/matches/5c4c39f8-25cf-45b2-a5dd-7ab56ff5a523"
+  },
+  {
+   "tijdstip": "2027-02-13T17:00:00+01:00",
+   "thuis": "Kalinko MC 1",
+   "uit": "VOLEVO JC 1",
+   "status": "concept",
+   "hal": "Houtrust sporthal",
+   "plaats": "'s-Gravenhage",
+   "adres": "Laan van Poot 22",
+   "postcode": "2566EC",
+   "lat": 52.08632,
+   "lon": 4.26821,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/3e2b6145-221e-4b45-8f9d-e17ba0bdc74c"
   },
   {
    "tijdstip": "2027-02-13T17:30:00+01:00",
@@ -10718,20 +10760,6 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/4773457e-e605-4ff7-92f8-53db08fa3147"
-  },
-  {
-   "tijdstip": "2027-02-17T19:00:00+01:00",
-   "thuis": "NOVO MA 2",
-   "uit": "VOLEVO MA 5",
-   "status": "concept",
-   "hal": "Sportpark Duinwetering",
-   "plaats": "Noordwijk ZH",
-   "adres": "Duinwetering 105",
-   "postcode": "2203HM",
-   "lat": 52.24332,
-   "lon": 4.44556,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/2f48dee7-1072-4523-b99b-139bd38bde51"
   },
   {
    "tijdstip": "2027-02-18T21:00:00+01:00",
@@ -10788,20 +10816,6 @@
    "lon": 4.54493,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/65982603-159c-4bb2-8e3d-eb5ea7984281"
-  },
-  {
-   "tijdstip": "2027-02-20T12:00:00+01:00",
-   "thuis": "Inter Rijswijk MA 1",
-   "uit": "VOLEVO MA 1",
-   "status": "concept",
-   "hal": "De Altis",
-   "plaats": "Rijswijk ZH",
-   "adres": "de Bruyn Kopsstraat 1",
-   "postcode": "2288EC",
-   "lat": 52.04474,
-   "lon": 4.33363,
-   "veld": "CC",
-   "dwf": "https://dwf.nevobo.nl/matches/89d9d29b-25c7-47fb-84e7-00ae1033c5e7"
   },
   {
    "tijdstip": "2027-02-20T15:30:00+01:00",
@@ -11240,7 +11254,7 @@
   {
    "tijdstip": "2027-03-06T12:30:00+01:00",
    "thuis": "VOLEVO MC 4",
-   "uit": "Inter Rijswijk JC 2",
+   "uit": "Kalinko MC 2",
    "status": "concept",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
@@ -11249,12 +11263,12 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/1c88949a-0875-47e2-85c5-49c2009afb65"
+   "dwf": "https://dwf.nevobo.nl/matches/2ebaf49b-9fed-4932-b3c1-2555a6c7be5f"
   },
   {
    "tijdstip": "2027-03-06T12:30:00+01:00",
    "thuis": "VOLEVO MC 5",
-   "uit": "VELO MC 2",
+   "uit": "VVV Delta MC 1",
    "status": "concept",
    "hal": "De Fluit",
    "plaats": "Leidschendam",
@@ -11263,7 +11277,7 @@
    "lat": 52.09332,
    "lon": 4.39517,
    "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/e85d8a3f-d4db-4dbb-b537-9c4acd94f520"
+   "dwf": "https://dwf.nevobo.nl/matches/74c84fc1-8339-4bd8-a5cd-52818c30c6e6"
   },
   {
    "tijdstip": "2027-03-06T12:30:00+01:00",
@@ -11365,20 +11379,6 @@
   },
   {
    "tijdstip": "2027-03-12T21:00:00+01:00",
-   "thuis": "DEO MA 1",
-   "uit": "VOLEVO MA 5",
-   "status": "concept",
-   "hal": "Jan Janssenhal",
-   "plaats": "Nootdorp",
-   "adres": "Sportparkweg 34",
-   "postcode": "2631GA",
-   "lat": 52.04728,
-   "lon": 4.39145,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/c757a1b0-e6d4-4e58-aef4-ec07905a67c4"
-  },
-  {
-   "tijdstip": "2027-03-12T21:00:00+01:00",
    "thuis": "Kalinko DS 5",
    "uit": "VOLEVO DS 5",
    "status": "gepland",
@@ -11448,18 +11448,18 @@
    "dwf": "https://dwf.nevobo.nl/matches/efbb663b-3913-4798-b1df-3884e686accc"
   },
   {
-   "tijdstip": "2027-03-13T12:30:00+01:00",
-   "thuis": "Kalinko MC 3",
-   "uit": "VOLEVO MC 5",
+   "tijdstip": "2027-03-13T12:00:00+01:00",
+   "thuis": "Kratos '08 MC 1",
+   "uit": "VOLEVO JC 1",
    "status": "concept",
-   "hal": "Houtrust sporthal",
-   "plaats": "'s-Gravenhage",
-   "adres": "Laan van Poot 22",
-   "postcode": "2566EC",
-   "lat": 52.08632,
-   "lon": 4.26821,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/0cd388e2-693f-44c2-b255-39f85fc869b0"
+   "hal": "Tanthof",
+   "plaats": "Delft",
+   "adres": "Henk van Riessenlaan 5",
+   "postcode": "2626AB",
+   "lat": 51.97869,
+   "lon": 4.36797,
+   "veld": "1",
+   "dwf": "https://dwf.nevobo.nl/matches/5ac395f7-8e07-47d2-a8cb-591be5acfc7c"
   },
   {
    "tijdstip": "2027-03-13T12:30:00+01:00",
@@ -11505,20 +11505,6 @@
   },
   {
    "tijdstip": "2027-03-13T12:30:00+01:00",
-   "thuis": "VOLEVO JC 1",
-   "uit": "Kratos '08 MC 1",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/0cfd68aa-9fc9-427f-bc09-933f00be0797"
-  },
-  {
-   "tijdstip": "2027-03-13T12:30:00+01:00",
    "thuis": "VOLEVO MA 1",
    "uit": "Liusna MA 1",
    "status": "concept",
@@ -11530,6 +11516,20 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/cb400dce-c895-492b-baec-b153a3e5c697"
+  },
+  {
+   "tijdstip": "2027-03-13T12:30:00+01:00",
+   "thuis": "VOLEVO MA 5",
+   "uit": "Netwerk MA 2",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "7",
+   "dwf": "https://dwf.nevobo.nl/matches/a7f433b3-20f4-4701-9dc0-ca11ddb7d56a"
   },
   {
    "tijdstip": "2027-03-13T12:30:00+01:00",
@@ -11644,6 +11644,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/d6d7829a-bca6-4104-b167-f3f15442df92"
   },
   {
+   "tijdstip": "2027-03-13T14:00:00+01:00",
+   "thuis": "Kratos '08 MC 3",
+   "uit": "VOLEVO MC 5",
+   "status": "concept",
+   "hal": "Tanthof",
+   "plaats": "Delft",
+   "adres": "Henk van Riessenlaan 5",
+   "postcode": "2626AB",
+   "lat": 51.97869,
+   "lon": 4.36797,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/574cdbc8-41f8-4107-bb2f-b57b0a6d5c47"
+  },
+  {
    "tijdstip": "2027-03-13T14:15:00+01:00",
    "thuis": "ZVH MC 1",
    "uit": "VOLEVO MC 2",
@@ -11670,6 +11684,20 @@
    "lon": 4.26821,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/6af4ffd1-3152-468e-aa6e-c6c95efafc24"
+  },
+  {
+   "tijdstip": "2027-03-13T14:30:00+01:00",
+   "thuis": "Kalinko MA 2",
+   "uit": "VOLEVO MA 3",
+   "status": "concept",
+   "hal": "Houtrust sporthal",
+   "plaats": "'s-Gravenhage",
+   "adres": "Laan van Poot 22",
+   "postcode": "2566EC",
+   "lat": 52.08632,
+   "lon": 4.26821,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/374dd63d-17f8-4b17-8d44-c626c072bdbf"
   },
   {
    "tijdstip": "2027-03-13T14:30:00+01:00",
@@ -11712,20 +11740,6 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/ec0db9a3-c4da-4cfa-9d6d-479c0ab48828"
-  },
-  {
-   "tijdstip": "2027-03-13T16:30:00+01:00",
-   "thuis": "Kalinko MA 2",
-   "uit": "VOLEVO MA 3",
-   "status": "concept",
-   "hal": "Houtrust sporthal",
-   "plaats": "'s-Gravenhage",
-   "adres": "Laan van Poot 22",
-   "postcode": "2566EC",
-   "lat": 52.08632,
-   "lon": 4.26821,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/374dd63d-17f8-4b17-8d44-c626c072bdbf"
   },
   {
    "tijdstip": "2027-03-13T16:30:00+01:00",
@@ -11841,20 +11855,6 @@
   },
   {
    "tijdstip": "2027-03-19T19:00:00+01:00",
-   "thuis": "VOLEVO MC 5",
-   "uit": "Kratos '08 MC 3",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/a10125f4-964a-47cc-a4fa-c34e111c5256"
-  },
-  {
-   "tijdstip": "2027-03-19T19:00:00+01:00",
    "thuis": "Zovoc JC 3",
    "uit": "VOLEVO MC 6",
    "status": "concept",
@@ -11868,18 +11868,18 @@
    "dwf": "https://dwf.nevobo.nl/matches/ae649038-2f04-405b-ac5e-d6efeb791d26"
   },
   {
-   "tijdstip": "2027-03-19T19:30:00+01:00",
-   "thuis": "VHZ MB 1",
-   "uit": "VOLEVO MB 1",
+   "tijdstip": "2027-03-19T21:00:00+01:00",
+   "thuis": "DEO MA 1",
+   "uit": "VOLEVO MA 5",
    "status": "concept",
-   "hal": "Estafette",
-   "plaats": "Nieuw-Vennep",
-   "adres": "Helsinkilaan 1",
-   "postcode": "2152KG",
-   "lat": 52.27522,
-   "lon": 4.63235,
-   "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/74304f2f-9977-4517-8239-b64cac9ffc7b"
+   "hal": "Jan Janssenhal",
+   "plaats": "Nootdorp",
+   "adres": "Sportparkweg 34",
+   "postcode": "2631GA",
+   "lat": 52.04728,
+   "lon": 4.39145,
+   "veld": "1",
+   "dwf": "https://dwf.nevobo.nl/matches/c757a1b0-e6d4-4e58-aef4-ec07905a67c4"
   },
   {
    "tijdstip": "2027-03-19T21:00:00+01:00",
@@ -11991,6 +11991,20 @@
    "lon": 4.54493,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/5eec22fe-e2f3-49a6-90ff-d15c796ee94e"
+  },
+  {
+   "tijdstip": "2027-03-20T12:00:00+01:00",
+   "thuis": "Inter Rijswijk MA 1",
+   "uit": "VOLEVO MA 1",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "1",
+   "dwf": "https://dwf.nevobo.nl/matches/89d9d29b-25c7-47fb-84e7-00ae1033c5e7"
   },
   {
    "tijdstip": "2027-03-20T12:30:00+01:00",
@@ -12204,20 +12218,6 @@
   },
   {
    "tijdstip": "2027-04-03T11:00:00+02:00",
-   "thuis": "Kratos '08 MC 1",
-   "uit": "VOLEVO JC 1",
-   "status": "concept",
-   "hal": "Tanthof",
-   "plaats": "Delft",
-   "adres": "Henk van Riessenlaan 5",
-   "postcode": "2626AB",
-   "lat": 51.97869,
-   "lon": 4.36797,
-   "veld": "H1",
-   "dwf": "https://dwf.nevobo.nl/matches/5ac395f7-8e07-47d2-a8cb-591be5acfc7c"
-  },
-  {
-   "tijdstip": "2027-04-03T11:00:00+02:00",
    "thuis": "Leython DC MC 4",
    "uit": "VOLEVO JC 2",
    "status": "concept",
@@ -12231,9 +12231,9 @@
    "dwf": "https://dwf.nevobo.nl/matches/8acaf481-1fb3-4791-993f-08aa5117a8c7"
   },
   {
-   "tijdstip": "2027-04-03T12:00:00+02:00",
-   "thuis": "Inter Rijswijk MC 2",
-   "uit": "VOLEVO MC 5",
+   "tijdstip": "2027-04-03T12:15:00+02:00",
+   "thuis": "Inter Rijswijk MC 1",
+   "uit": "VOLEVO JC 1",
    "status": "concept",
    "hal": "De Altis",
    "plaats": "Rijswijk ZH",
@@ -12242,7 +12242,7 @@
    "lat": 52.04474,
    "lon": 4.33363,
    "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/d5ead00a-2709-4822-8d53-32ded8fbcdb4"
+   "dwf": "https://dwf.nevobo.nl/matches/b86cb5d3-a68b-412b-b98d-1f314667b745"
   },
   {
    "tijdstip": "2027-04-03T12:30:00+02:00",
@@ -12386,6 +12386,20 @@
   },
   {
    "tijdstip": "2027-04-03T12:30:00+02:00",
+   "thuis": "VOLEVO MC 5",
+   "uit": "VELO MC 2",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "7",
+   "dwf": "https://dwf.nevobo.nl/matches/e85d8a3f-d4db-4dbb-b537-9c4acd94f520"
+  },
+  {
+   "tijdstip": "2027-04-03T12:30:00+02:00",
    "thuis": "VOLEVO MC 7",
    "uit": "VELO MC 4",
    "status": "concept",
@@ -12523,6 +12537,20 @@
    "lon": 4.33363,
    "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/3c25d22a-fb32-4f23-8590-30c75489c265"
+  },
+  {
+   "tijdstip": "2027-04-03T16:30:00+02:00",
+   "thuis": "Kalinko JA 2",
+   "uit": "VOLEVO JA 2",
+   "status": "concept",
+   "hal": "Houtrust sporthal",
+   "plaats": "'s-Gravenhage",
+   "adres": "Laan van Poot 22",
+   "postcode": "2566EC",
+   "lat": 52.08632,
+   "lon": 4.26821,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/474dfe3d-4a53-4e6d-b700-96453b393c1a"
   },
   {
    "tijdstip": "2027-04-03T16:30:00+02:00",
@@ -12792,20 +12820,6 @@
   },
   {
    "tijdstip": "2027-04-10T12:30:00+02:00",
-   "thuis": "Gemini-Kangeroes XC 1",
-   "uit": "VOLEVO JC 1",
-   "status": "concept",
-   "hal": "De Vliethorst",
-   "plaats": "Voorschoten",
-   "adres": "Burgemeester Van der Haarplein 9",
-   "postcode": "2251CT",
-   "lat": 52.12202,
-   "lon": 4.44616,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/6f364d22-0d33-4276-be61-b04bc2c16d0c"
-  },
-  {
-   "tijdstip": "2027-04-10T12:30:00+02:00",
    "thuis": "Kalinko MC 4",
    "uit": "VOLEVO MC 3",
    "status": "concept",
@@ -12834,6 +12848,20 @@
   },
   {
    "tijdstip": "2027-04-10T12:30:00+02:00",
+   "thuis": "VOLEVO JC 1",
+   "uit": "Kratos '08 MC 1",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "5",
+   "dwf": "https://dwf.nevobo.nl/matches/0cfd68aa-9fc9-427f-bc09-933f00be0797"
+  },
+  {
+   "tijdstip": "2027-04-10T12:30:00+02:00",
    "thuis": "VOLEVO MA 1",
    "uit": "Inter Rijswijk MA 1",
    "status": "concept",
@@ -12845,6 +12873,34 @@
    "lon": 4.39517,
    "veld": "5",
    "dwf": "https://dwf.nevobo.nl/matches/7d7b9ef7-72c6-4695-a012-92e7f0e1dba8"
+  },
+  {
+   "tijdstip": "2027-04-10T12:30:00+02:00",
+   "thuis": "VOLEVO MA 5",
+   "uit": "Kratos '08 MA 1",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "5",
+   "dwf": "https://dwf.nevobo.nl/matches/ec23b447-012d-4dea-9fd0-5890af512dbe"
+  },
+  {
+   "tijdstip": "2027-04-10T12:30:00+02:00",
+   "thuis": "VOLEVO MC 5",
+   "uit": "Kratos '08 MC 3",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "5",
+   "dwf": "https://dwf.nevobo.nl/matches/a10125f4-964a-47cc-a4fa-c34e111c5256"
   },
   {
    "tijdstip": "2027-04-10T13:00:00+02:00",
@@ -12859,20 +12915,6 @@
    "lon": 5.2608,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/71a69e72-8be1-4ccf-bde0-136a777ba0dd"
-  },
-  {
-   "tijdstip": "2027-04-10T13:30:00+02:00",
-   "thuis": "VVV Delta MC 1",
-   "uit": "VOLEVO MC 5",
-   "status": "concept",
-   "hal": "Kerkpolder",
-   "plaats": "Delft",
-   "adres": "Kerkpolderweg 14",
-   "postcode": "2625EB",
-   "lat": 51.98857,
-   "lon": 4.32616,
-   "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/b03cb695-32b5-49ea-9dcd-abefda441d90"
   },
   {
    "tijdstip": "2027-04-10T14:00:00+02:00",
@@ -13013,6 +13055,20 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/c4009e3d-95c3-4f0b-8bda-a127a3b0d1af"
+  },
+  {
+   "tijdstip": "2027-04-16T19:00:00+02:00",
+   "thuis": "Kalinko JA 1",
+   "uit": "VOLEVO JA 2",
+   "status": "concept",
+   "hal": "Houtrust sporthal",
+   "plaats": "'s-Gravenhage",
+   "adres": "Laan van Poot 22",
+   "postcode": "2566EC",
+   "lat": 52.08632,
+   "lon": 4.26821,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/3ac989ad-6a16-42ea-9928-52f14373241a"
   },
   {
    "tijdstip": "2027-04-16T19:15:00+02:00",
@@ -13170,6 +13226,20 @@
   },
   {
    "tijdstip": "2027-04-17T12:30:00+02:00",
+   "thuis": "VOLEVO JC 1",
+   "uit": "Kalinko MC 1",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "7",
+   "dwf": "https://dwf.nevobo.nl/matches/1a286e51-4556-46c5-9fc3-f8fc442e9625"
+  },
+  {
+   "tijdstip": "2027-04-17T12:30:00+02:00",
    "thuis": "VOLEVO MA 3",
    "uit": "Zovoc MA 2",
    "status": "concept",
@@ -13181,20 +13251,6 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/4c7ffcb7-4718-4565-9ea1-4afd1c0e885e"
-  },
-  {
-   "tijdstip": "2027-04-17T12:30:00+02:00",
-   "thuis": "VOLEVO MA 5",
-   "uit": "Netwerk MA 2",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/a7f433b3-20f4-4701-9dc0-ca11ddb7d56a"
   },
   {
    "tijdstip": "2027-04-17T12:30:00+02:00",
@@ -13337,20 +13393,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/2b011ae2-47aa-4cf6-b1ef-d8f0d4b377eb"
   },
   {
-   "tijdstip": "2027-04-17T14:15:00+02:00",
-   "thuis": "Inter Rijswijk MC 1",
-   "uit": "VOLEVO JC 1",
-   "status": "concept",
-   "hal": "De Altis",
-   "plaats": "Rijswijk ZH",
-   "adres": "de Bruyn Kopsstraat 1",
-   "postcode": "2288EC",
-   "lat": 52.04474,
-   "lon": 4.33363,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/b86cb5d3-a68b-412b-b98d-1f314667b745"
-  },
-  {
    "tijdstip": "2027-04-17T15:00:00+02:00",
    "thuis": "VELO JB 1",
    "uit": "VOLEVO JB 2",
@@ -13421,20 +13463,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/b3b5e853-18ab-4c72-8e76-d1d1175eae5a"
   },
   {
-   "tijdstip": "2027-04-17T17:00:00+02:00",
-   "thuis": "Kalinko JA 1",
-   "uit": "VOLEVO JA 2",
-   "status": "concept",
-   "hal": "Houtrust sporthal",
-   "plaats": "'s-Gravenhage",
-   "adres": "Laan van Poot 22",
-   "postcode": "2566EC",
-   "lat": 52.08632,
-   "lon": 4.26821,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/3ac989ad-6a16-42ea-9928-52f14373241a"
-  },
-  {
    "tijdstip": "2027-04-17T17:30:00+02:00",
    "thuis": "VOLEVO DS 1",
    "uit": "Sliedrecht Sport DS 3",
@@ -13492,20 +13520,6 @@
   },
   {
    "tijdstip": "2027-04-24T12:30:00+02:00",
-   "thuis": "VOLEVO JC 1",
-   "uit": "Kalinko MC 1",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/1a286e51-4556-46c5-9fc3-f8fc442e9625"
-  },
-  {
-   "tijdstip": "2027-04-24T12:30:00+02:00",
    "thuis": "VOLEVO JC 2",
    "uit": "Castellum MC 3",
    "status": "concept",
@@ -13559,20 +13573,6 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/77cd6682-fe5f-4e29-a54e-232e91e29c8c"
-  },
-  {
-   "tijdstip": "2027-04-24T12:30:00+02:00",
-   "thuis": "VOLEVO MA 5",
-   "uit": "Kratos '08 MA 1",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/ec23b447-012d-4dea-9fd0-5890af512dbe"
   },
   {
    "tijdstip": "2027-04-24T12:30:00+02:00",
@@ -13671,20 +13671,6 @@
    "lon": 4.39517,
    "veld": "7",
    "dwf": "https://dwf.nevobo.nl/matches/41a74636-0400-4314-a3c3-4c6471756d6f"
-  },
-  {
-   "tijdstip": "2027-04-24T12:30:00+02:00",
-   "thuis": "VOLEVO MC 5",
-   "uit": "Inter Rijswijk MC 2",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/39fcf44e-e9e8-453d-8942-bc7cb84fa9f0"
   },
   {
    "tijdstip": "2027-04-24T12:30:00+02:00",
