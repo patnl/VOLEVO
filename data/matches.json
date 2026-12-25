@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T19:06:30+00:00",
+ "gegenereerd": "2026-12-25T19:01:33+00:00",
  "wedstrijden": [
   {
    "tijdstip": null,
@@ -9033,6 +9033,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/d7baa43c-a6b7-4767-bee8-4e7967fb5e6b"
   },
   {
+   "tijdstip": "2027-01-16T16:30:00+01:00",
+   "thuis": "Inter Rijswijk MA 2",
+   "uit": "VOLEVO MA 2",
+   "status": "concept",
+   "hal": "De Altis",
+   "plaats": "Rijswijk ZH",
+   "adres": "de Bruyn Kopsstraat 1",
+   "postcode": "2288EC",
+   "lat": 52.04474,
+   "lon": 4.33363,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/9805a8f9-d7f2-4d27-b91a-e6a2209f38be"
+  },
+  {
    "tijdstip": "2027-01-16T17:00:00+01:00",
    "thuis": "Volley2B HS 4",
    "uit": "VOLEVO HS 3",
@@ -9944,20 +9958,6 @@
   },
   {
    "tijdstip": "2027-01-30T16:30:00+01:00",
-   "thuis": "Inter Rijswijk MA 2",
-   "uit": "VOLEVO MA 2",
-   "status": "concept",
-   "hal": "De Altis",
-   "plaats": "Rijswijk ZH",
-   "adres": "de Bruyn Kopsstraat 1",
-   "postcode": "2288EC",
-   "lat": 52.04474,
-   "lon": 4.33363,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/9805a8f9-d7f2-4d27-b91a-e6a2209f38be"
-  },
-  {
-   "tijdstip": "2027-01-30T16:30:00+01:00",
    "thuis": "VELO MA 1",
    "uit": "VOLEVO MA 3",
    "status": "concept",
@@ -10181,7 +10181,7 @@
    "dwf": "https://dwf.nevobo.nl/matches/7047d57f-6c85-4c96-9b0c-2f5e114959dc"
   },
   {
-   "tijdstip": "2027-02-06T12:00:00+01:00",
+   "tijdstip": "2027-02-06T10:00:00+01:00",
    "thuis": "Inter Rijswijk MC 2",
    "uit": "VOLEVO MC 5",
    "status": "concept",
@@ -10191,7 +10191,7 @@
    "postcode": "2288EC",
    "lat": 52.04474,
    "lon": 4.33363,
-   "veld": "3",
+   "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/d5ead00a-2709-4822-8d53-32ded8fbcdb4"
   },
   {
@@ -10585,6 +10585,20 @@
    "lon": 4.16851,
    "veld": "2",
    "dwf": "https://dwf.nevobo.nl/matches/c1c0b1c5-6587-40c3-8f42-af1749ac1f18"
+  },
+  {
+   "tijdstip": "2027-02-13T14:30:00+01:00",
+   "thuis": "Kalinko MC 2",
+   "uit": "VOLEVO MC 4",
+   "status": "concept",
+   "hal": "Houtrust sporthal",
+   "plaats": "'s-Gravenhage",
+   "adres": "Laan van Poot 22",
+   "postcode": "2566EC",
+   "lat": 52.08632,
+   "lon": 4.26821,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/950b2f57-c69e-4443-8fd9-0a4e458818b9"
   },
   {
    "tijdstip": "2027-02-13T14:30:00+01:00",
@@ -11677,20 +11691,6 @@
    "lon": 4.26821,
    "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/374dd63d-17f8-4b17-8d44-c626c072bdbf"
-  },
-  {
-   "tijdstip": "2027-03-13T14:30:00+01:00",
-   "thuis": "Kalinko MC 2",
-   "uit": "VOLEVO MC 4",
-   "status": "concept",
-   "hal": "Houtrust sporthal",
-   "plaats": "'s-Gravenhage",
-   "adres": "Laan van Poot 22",
-   "postcode": "2566EC",
-   "lat": 52.08632,
-   "lon": 4.26821,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/950b2f57-c69e-4443-8fd9-0a4e458818b9"
   },
   {
    "tijdstip": "2027-03-13T15:00:00+01:00",
