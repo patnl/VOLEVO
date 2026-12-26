@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T19:01:33+00:00",
+ "gegenereerd": "2026-12-26T13:38:53+00:00",
  "wedstrijden": [
   {
    "tijdstip": null,
@@ -8879,20 +8879,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/e6ff4766-468f-4b20-b5ff-5716b8f094f7"
   },
   {
-   "tijdstip": "2027-01-16T10:30:00+01:00",
-   "thuis": "Taurus MB 1",
-   "uit": "VOLEVO MB 2",
-   "status": "concept",
-   "hal": "Kruisboog",
-   "plaats": "Houten",
-   "adres": "Kruisboog 17",
-   "postcode": "3994AE",
-   "lat": 52.02956,
-   "lon": 5.18225,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/51013813-5b6c-4dfe-98eb-f4fb61e0df48"
-  },
-  {
    "tijdstip": "2027-01-16T11:00:00+01:00",
    "thuis": "Leython DC MB 1",
    "uit": "VOLEVO MB 1",
@@ -9537,6 +9523,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/22079e1b-6894-4c96-9e27-64cb256e8769"
   },
   {
+   "tijdstip": "2027-01-29T19:00:00+01:00",
+   "thuis": "Ancora RVV MA 1",
+   "uit": "VOLEVO MA 4",
+   "status": "concept",
+   "hal": "Boorsmazaal",
+   "plaats": "Katwijk ZH",
+   "adres": "Zwanenburgstraat 61",
+   "postcode": "2225DZ",
+   "lat": 52.20326,
+   "lon": 4.40189,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/c4dcf09f-64cb-48d1-887a-cd107e4ab616"
+  },
+  {
    "tijdstip": "2027-01-29T19:30:00+01:00",
    "thuis": "Monza HS 5",
    "uit": "VOLEVO HS 6",
@@ -9619,20 +9619,6 @@
    "lon": 4.63235,
    "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/d172017a-505f-4f67-ac52-fd900a1545de"
-  },
-  {
-   "tijdstip": "2027-01-29T20:45:00+01:00",
-   "thuis": "Ancora RVV MA 1",
-   "uit": "VOLEVO MA 4",
-   "status": "concept",
-   "hal": "Boorsmazaal",
-   "plaats": "Katwijk ZH",
-   "adres": "Zwanenburgstraat 61",
-   "postcode": "2225DZ",
-   "lat": 52.20326,
-   "lon": 4.40189,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/c4dcf09f-64cb-48d1-887a-cd107e4ab616"
   },
   {
    "tijdstip": "2027-01-29T21:30:00+01:00",
@@ -9743,7 +9729,7 @@
    "postcode": "3994AE",
    "lat": 52.02956,
    "lon": 5.18225,
-   "veld": "4",
+   "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/adf56481-58d4-468e-9940-126284ec1e57"
   },
   {
@@ -12866,6 +12852,20 @@
    "lon": 4.26821,
    "veld": "2",
    "dwf": "https://dwf.nevobo.nl/matches/f6906a2b-fdc0-4e5c-9ff9-a7c83fc4a5e2"
+  },
+  {
+   "tijdstip": "2027-04-10T12:30:00+02:00",
+   "thuis": "Taurus MB 1",
+   "uit": "VOLEVO MB 2",
+   "status": "concept",
+   "hal": "Kruisboog",
+   "plaats": "Houten",
+   "adres": "Kruisboog 17",
+   "postcode": "3994AE",
+   "lat": 52.02956,
+   "lon": 5.18225,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/51013813-5b6c-4dfe-98eb-f4fb61e0df48"
   },
   {
    "tijdstip": "2027-04-10T12:30:00+02:00",
