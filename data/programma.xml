@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Sat, 26 Dec 2026 12:57:15 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:32:54 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[: Zovoc MC 6 - VOLEVO MC 7]]></title>
@@ -244,14 +244,6 @@
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2125905</guid>
       <description><![CDATA[Wedstrijd: 3000JA1C2 DE, Datum: zaterdag 16 januari, 9:30, Speellocatie: De Waard, Meidoornstraat 7, 2861VJ  Bergambacht]]></description>
       <pubDate>Sat, 16 Jan 2027 09:30:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[16 jan 10:30: Taurus MB 1 - VOLEVO MB 2]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2118006</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2118006</guid>
-      <description><![CDATA[Wedstrijd: 3000MBHC2 EF, Datum: zaterdag 16 januari, 10:30, Speellocatie: Kruisboog, Kruisboog 17, 3994AE  Houten]]></description>
-      <pubDate>Sat, 16 Jan 2027 10:30:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
@@ -623,6 +615,14 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[29 jan 19:00: Ancora RVV MA 1 - VOLEVO MA 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2125802</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125802</guid>
+      <description><![CDATA[Wedstrijd: 3000MA2K2 AF, Datum: vrijdag 29 januari, 19:00, Speellocatie: Boorsmazaal, Zwanenburgstraat 61, 2225DZ  Katwijk ZH]]></description>
+      <pubDate>Fri, 29 Jan 2027 19:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[29 jan 19:30: Sovicos DS 3 - VOLEVO DS 7]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2041505</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2041505</guid>
@@ -668,14 +668,6 @@
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2119831</guid>
       <description><![CDATA[Wedstrijd: 3000XC2S2 DE, Datum: vrijdag 29 januari, 19:30, Speellocatie: Viergang, Sportlaan 1 a, 2641AZ  Pijnacker]]></description>
       <pubDate>Fri, 29 Jan 2027 19:30:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[29 jan 20:45: Ancora RVV MA 1 - VOLEVO MA 4]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2125802</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125802</guid>
-      <description><![CDATA[Wedstrijd: 3000MA2K2 AF, Datum: vrijdag 29 januari, 20:45, Speellocatie: Boorsmazaal, Zwanenburgstraat 61, 2225DZ  Katwijk ZH]]></description>
-      <pubDate>Fri, 29 Jan 2027 20:45:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
@@ -2539,6 +2531,14 @@
       <link>https://api.nevobo.nl/permalink/wedstrijd/2120895</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2120895</guid>
       <description><![CDATA[Wedstrijd: 3000MAHC2 CA, Datum: zaterdag 10 april, 12:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
+      <pubDate>Sat, 10 Apr 2027 12:30:00 +0200</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[10 apr 12:30: Taurus MB 1 - VOLEVO MB 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2118006</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2118006</guid>
+      <description><![CDATA[Wedstrijd: 3000MBHC2 EF, Datum: zaterdag 10 april, 12:30, Speellocatie: Kruisboog, Kruisboog 17, 3994AE  Houten]]></description>
       <pubDate>Sat, 10 Apr 2027 12:30:00 +0200</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
