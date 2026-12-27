@@ -1,6 +1,132 @@
 {
-  "bijgewerkt": "2026-12-27T13:50:37+00:00",
+  "bijgewerkt": "2026-12-27T22:37:53+00:00",
   "wijzigingen": [
+    {
+      "id": "verplaatst|2027-01-16T13:00:00+01:00|VELO JC 1|VOLEVO MC 4|2027-01-16T15:00:00+01:00|VELO JC 1|VOLEVO MC 4",
+      "gezien": "2026-12-27T22:37:53+00:00",
+      "soort": "verplaatst",
+      "thuis": "VELO JC 1",
+      "uit": "VOLEVO MC 4",
+      "van": {
+        "tijdstip": "2027-01-16T13:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-01-16T15:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "verplaatst|2027-01-30T16:30:00+01:00|VELO MA 1|VOLEVO MA 3|2027-01-30T17:00:00+01:00|VELO MA 1|VOLEVO MA 3",
+      "gezien": "2026-12-27T22:37:53+00:00",
+      "soort": "verplaatst",
+      "thuis": "VELO MA 1",
+      "uit": "VOLEVO MA 3",
+      "van": {
+        "tijdstip": "2027-01-30T16:30:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-01-30T17:00:00+01:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "verplaatst|2027-03-06T11:00:00+01:00|Leython DC MA 1|VOLEVO MA 2|2027-03-06T09:00:00+01:00|Leython DC MA 1|VOLEVO MA 2",
+      "gezien": "2026-12-27T22:37:53+00:00",
+      "soort": "verplaatst",
+      "thuis": "Leython DC MA 1",
+      "uit": "VOLEVO MA 2",
+      "van": {
+        "tijdstip": "2027-03-06T11:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-03-06T09:00:00+01:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "verplaatst|2027-04-10T12:30:00+02:00|Taurus MB 1|VOLEVO MB 2|2027-04-10T14:30:00+02:00|Taurus MB 1|VOLEVO MB 2",
+      "gezien": "2026-12-27T22:37:53+00:00",
+      "soort": "verplaatst",
+      "thuis": "Taurus MB 1",
+      "uit": "VOLEVO MB 2",
+      "van": {
+        "tijdstip": "2027-04-10T12:30:00+02:00",
+        "hal": "Kruisboog",
+        "plaats": "Houten",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-04-10T14:30:00+02:00",
+        "hal": "Kruisboog",
+        "plaats": "Houten",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "verplaatst|2027-04-17T11:00:00+02:00|VELO MB 3|VOLEVO MB 4|2027-04-17T16:30:00+02:00|VELO MB 3|VOLEVO MB 4",
+      "gezien": "2026-12-27T22:37:53+00:00",
+      "soort": "verplaatst",
+      "thuis": "VELO MB 3",
+      "uit": "VOLEVO MB 4",
+      "van": {
+        "tijdstip": "2027-04-17T11:00:00+02:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-04-17T16:30:00+02:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
+    {
+      "id": "verplaatst|2027-04-17T15:00:00+02:00|VELO JB 1|VOLEVO JB 2|2027-04-17T14:30:00+02:00|VELO JB 1|VOLEVO JB 2",
+      "gezien": "2026-12-27T22:37:53+00:00",
+      "soort": "verplaatst",
+      "thuis": "VELO JB 1",
+      "uit": "VOLEVO JB 2",
+      "van": {
+        "tijdstip": "2027-04-17T15:00:00+02:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-04-17T14:30:00+02:00",
+        "hal": "Velo-hal",
+        "plaats": "Wateringen",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
     {
       "id": "verplaatst|2027-02-20T16:00:00+01:00|Zovoc MC 2|VOLEVO JC 2|2027-02-19T19:00:00+01:00|Zovoc MC 2|VOLEVO JC 2",
       "gezien": "2026-12-27T13:50:37+00:00",
@@ -2722,132 +2848,6 @@
       "uit": "Kratos '08 MC 2",
       "van": {
         "tijdstip": "2027-03-19T19:00:00+01:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2027-04-24T12:30:00+02:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-03-19T19:00:00+01:00|VOLEVO MC 7|Sovicos MC 3|2027-04-24T12:30:00+02:00|VOLEVO MC 7|Sovicos MC 3",
-      "gezien": "2026-12-22T23:29:24+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO MC 7",
-      "uit": "Sovicos MC 3",
-      "van": {
-        "tijdstip": "2027-03-19T19:00:00+01:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2027-04-24T12:30:00+02:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-04-03T17:00:00+02:00|Kalinko JA 1|VOLEVO JA 2|2027-04-03T16:30:00+02:00|Kalinko JA 1|VOLEVO JA 2",
-      "gezien": "2026-12-22T23:29:24+00:00",
-      "soort": "verplaatst",
-      "thuis": "Kalinko JA 1",
-      "uit": "VOLEVO JA 2",
-      "van": {
-        "tijdstip": "2027-04-03T17:00:00+02:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2027-04-03T16:30:00+02:00",
-        "hal": "Houtrust sporthal",
-        "plaats": "'s-Gravenhage",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-04-09T19:00:00+02:00|VOLEVO JA 2|Kalinko JA 2|2027-04-24T12:30:00+02:00|VOLEVO JA 2|Kalinko JA 2",
-      "gezien": "2026-12-22T23:29:24+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO JA 2",
-      "uit": "Kalinko JA 2",
-      "van": {
-        "tijdstip": "2027-04-09T19:00:00+02:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2027-04-24T12:30:00+02:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-04-09T19:00:00+02:00|VOLEVO JB 1|VVV Delta JB 1|2027-01-15T19:00:00+01:00|VOLEVO JB 1|VVV Delta JB 1",
-      "gezien": "2026-12-22T23:29:24+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO JB 1",
-      "uit": "VVV Delta JB 1",
-      "van": {
-        "tijdstip": "2027-04-09T19:00:00+02:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2027-01-15T19:00:00+01:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-04-09T19:00:00+02:00|VOLEVO JC 2|Castellum MC 3|2027-04-24T12:30:00+02:00|VOLEVO JC 2|Castellum MC 3",
-      "gezien": "2026-12-22T23:29:24+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO JC 2",
-      "uit": "Castellum MC 3",
-      "van": {
-        "tijdstip": "2027-04-09T19:00:00+02:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2027-04-24T12:30:00+02:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-04-09T19:00:00+02:00|VOLEVO MA 3|Monza MA 1|2027-04-24T12:30:00+02:00|VOLEVO MA 3|Monza MA 1",
-      "gezien": "2026-12-22T23:29:24+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO MA 3",
-      "uit": "Monza MA 1",
-      "van": {
-        "tijdstip": "2027-04-09T19:00:00+02:00",
         "hal": "De Fluit",
         "plaats": "Leidschendam",
         "status": "concept"

@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-27T13:50:36+00:00",
+ "gegenereerd": "2026-12-27T22:37:53+00:00",
  "wedstrijden": [
   {
    "tijdstip": null,
@@ -8889,7 +8889,7 @@
    "postcode": "2353BZ",
    "lat": 52.16411,
    "lon": 4.54493,
-   "veld": "1",
+   "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/321f7ee1-13f3-47c1-863a-63ff4c924bc5"
   },
   {
@@ -8919,20 +8919,6 @@
    "lon": 4.79014,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/21ec9776-02c3-4d08-9df3-96c022f6574d"
-  },
-  {
-   "tijdstip": "2027-01-16T13:00:00+01:00",
-   "thuis": "VELO JC 1",
-   "uit": "VOLEVO MC 4",
-   "status": "concept",
-   "hal": "Velo-hal",
-   "plaats": "Wateringen",
-   "adres": "Noordweg 26",
-   "postcode": "2291EE",
-   "lat": 52.03117,
-   "lon": 4.27459,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/59d91105-b12d-4575-ac29-d36ccb5c8744"
   },
   {
    "tijdstip": "2027-01-16T13:00:00+01:00",
@@ -9003,6 +8989,20 @@
    "lon": 4.69357,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/9119d7c5-27c4-484f-a422-4558f1e385b9"
+  },
+  {
+   "tijdstip": "2027-01-16T15:00:00+01:00",
+   "thuis": "VELO JC 1",
+   "uit": "VOLEVO MC 4",
+   "status": "concept",
+   "hal": "Velo-hal",
+   "plaats": "Wateringen",
+   "adres": "Noordweg 26",
+   "postcode": "2291EE",
+   "lat": 52.03117,
+   "lon": 4.27459,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/59d91105-b12d-4575-ac29-d36ccb5c8744"
   },
   {
    "tijdstip": "2027-01-16T15:30:00+01:00",
@@ -9943,20 +9943,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/2bd8cfc4-5a00-4eb9-8c08-1b3b9122af1c"
   },
   {
-   "tijdstip": "2027-01-30T16:30:00+01:00",
-   "thuis": "VELO MA 1",
-   "uit": "VOLEVO MA 3",
-   "status": "concept",
-   "hal": "Velo-hal",
-   "plaats": "Wateringen",
-   "adres": "Noordweg 26",
-   "postcode": "2291EE",
-   "lat": 52.03117,
-   "lon": 4.27459,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/3e521f05-ed20-4394-a98b-f818c704f112"
-  },
-  {
    "tijdstip": "2027-01-30T17:00:00+01:00",
    "thuis": "Next Volley Dordrecht JC 1",
    "uit": "VOLEVO MC 1",
@@ -9969,6 +9955,20 @@
    "lon": 4.69357,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/a1939490-f922-4aa2-8350-6f5d334300ec"
+  },
+  {
+   "tijdstip": "2027-01-30T17:00:00+01:00",
+   "thuis": "VELO MA 1",
+   "uit": "VOLEVO MA 3",
+   "status": "concept",
+   "hal": "Velo-hal",
+   "plaats": "Wateringen",
+   "adres": "Noordweg 26",
+   "postcode": "2291EE",
+   "lat": 52.03117,
+   "lon": 4.27459,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/3e521f05-ed20-4394-a98b-f818c704f112"
   },
   {
    "tijdstip": "2027-01-30T17:30:00+01:00",
@@ -10979,7 +10979,7 @@
    "dwf": "https://dwf.nevobo.nl/matches/03e7120a-9e5b-4f18-b8c7-cabd9a1b3b09"
   },
   {
-   "tijdstip": "2027-03-06T11:00:00+01:00",
+   "tijdstip": "2027-03-06T09:00:00+01:00",
    "thuis": "Leython DC MA 1",
    "uit": "VOLEVO MA 2",
    "status": "concept",
@@ -10989,7 +10989,7 @@
    "postcode": "2353BZ",
    "lat": 52.16411,
    "lon": 4.54493,
-   "veld": "1",
+   "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/f0c6d8f3-a4e3-46d0-aeab-d29902f565e3"
   },
   {
@@ -11968,7 +11968,7 @@
    "postcode": "2353BZ",
    "lat": 52.16411,
    "lon": 4.54493,
-   "veld": "1",
+   "veld": "2",
    "dwf": "https://dwf.nevobo.nl/matches/5eec22fe-e2f3-49a6-90ff-d15c796ee94e"
   },
   {
@@ -12855,20 +12855,6 @@
   },
   {
    "tijdstip": "2027-04-10T12:30:00+02:00",
-   "thuis": "Taurus MB 1",
-   "uit": "VOLEVO MB 2",
-   "status": "concept",
-   "hal": "Kruisboog",
-   "plaats": "Houten",
-   "adres": "Kruisboog 17",
-   "postcode": "3994AE",
-   "lat": 52.02956,
-   "lon": 5.18225,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/51013813-5b6c-4dfe-98eb-f4fb61e0df48"
-  },
-  {
-   "tijdstip": "2027-04-10T12:30:00+02:00",
    "thuis": "VOLEVO JA 2",
    "uit": "Kalinko JA 2",
    "status": "concept",
@@ -12992,6 +12978,20 @@
    "lon": 4.583,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/5f62bacd-3226-441a-90b0-ff9b656c8082"
+  },
+  {
+   "tijdstip": "2027-04-10T14:30:00+02:00",
+   "thuis": "Taurus MB 1",
+   "uit": "VOLEVO MB 2",
+   "status": "concept",
+   "hal": "Kruisboog",
+   "plaats": "Houten",
+   "adres": "Kruisboog 17",
+   "postcode": "3994AE",
+   "lat": 52.02956,
+   "lon": 5.18225,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/51013813-5b6c-4dfe-98eb-f4fb61e0df48"
   },
   {
    "tijdstip": "2027-04-10T15:15:00+02:00",
@@ -13188,20 +13188,6 @@
    "lon": 4.32616,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/7f8596d1-cc65-4c83-bcec-5ed863706f27"
-  },
-  {
-   "tijdstip": "2027-04-17T11:00:00+02:00",
-   "thuis": "VELO MB 3",
-   "uit": "VOLEVO MB 4",
-   "status": "concept",
-   "hal": "Velo-hal",
-   "plaats": "Wateringen",
-   "adres": "Noordweg 26",
-   "postcode": "2291EE",
-   "lat": 52.03117,
-   "lon": 4.27459,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/49596bb0-c23b-43b2-a549-c332246be1a4"
   },
   {
    "tijdstip": "2027-04-17T12:30:00+02:00",
@@ -13414,7 +13400,7 @@
    "dwf": "https://dwf.nevobo.nl/matches/2b011ae2-47aa-4cf6-b1ef-d8f0d4b377eb"
   },
   {
-   "tijdstip": "2027-04-17T15:00:00+02:00",
+   "tijdstip": "2027-04-17T14:30:00+02:00",
    "thuis": "VELO JB 1",
    "uit": "VOLEVO JB 2",
    "status": "concept",
@@ -13482,6 +13468,20 @@
    "lon": 4.86741,
    "veld": "2",
    "dwf": "https://dwf.nevobo.nl/matches/b3b5e853-18ab-4c72-8e76-d1d1175eae5a"
+  },
+  {
+   "tijdstip": "2027-04-17T16:30:00+02:00",
+   "thuis": "VELO MB 3",
+   "uit": "VOLEVO MB 4",
+   "status": "concept",
+   "hal": "Velo-hal",
+   "plaats": "Wateringen",
+   "adres": "Noordweg 26",
+   "postcode": "2291EE",
+   "lat": 52.03117,
+   "lon": 4.27459,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/49596bb0-c23b-43b2-a549-c332246be1a4"
   },
   {
    "tijdstip": "2027-04-17T17:30:00+02:00",
