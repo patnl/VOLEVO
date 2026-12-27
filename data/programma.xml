@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Sun, 27 Dec 2026 07:44:06 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:15:43 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[: Zovoc MC 6 - VOLEVO MC 7]]></title>
@@ -1303,6 +1303,14 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[19 feb 19:00: Zovoc MC 2 - VOLEVO JC 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2122951</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2122951</guid>
+      <description><![CDATA[Wedstrijd: 3000XC2N2 ED, Datum: vrijdag 19 februari, 19:00, Speellocatie: De Limiet, Buytenparklaan 6, 2717AX  Zoetermeer]]></description>
+      <pubDate>Fri, 19 Feb 2027 19:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[20 feb 9:00: Leython DC MC 1 - VOLEVO MC 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2119900</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2119900</guid>
@@ -1347,14 +1355,6 @@
       <link>https://api.nevobo.nl/permalink/wedstrijd/2116918</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2116918</guid>
       <description><![CDATA[Wedstrijd: 3000MB2M2 CE, Datum: zaterdag 20 februari, 16:00, Speellocatie: De Wielepet, Heijdseweg 9, 2681VN  Monster]]></description>
-      <pubDate>Sat, 20 Feb 2027 16:00:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[20 feb 16:00: Zovoc MC 2 - VOLEVO JC 2]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2122951</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2122951</guid>
-      <description><![CDATA[Wedstrijd: 3000XC2N2 ED, Datum: zaterdag 20 februari, 16:00, Speellocatie: De Limiet, Buytenparklaan 6, 2717AX  Zoetermeer]]></description>
       <pubDate>Sat, 20 Feb 2027 16:00:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
