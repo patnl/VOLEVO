@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:32:05 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:28:04 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[: Zovoc MC 6 - VOLEVO MC 7]]></title>
@@ -287,14 +287,6 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[16 jan 13:00: VELO JC 1 - VOLEVO MC 4]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2119781</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119781</guid>
-      <description><![CDATA[Wedstrijd: 3000XC2Q2 DE, Datum: zaterdag 16 januari, 13:00, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
-      <pubDate>Sat, 16 Jan 2027 13:00:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[16 jan 13:00: VELO MC 2 - VOLEVO MC 5]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2119801</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2119801</guid>
@@ -317,6 +309,14 @@
       <description><![CDATA[Wedstrijd: 90002EH   BH, Datum: zaterdag 16 januari, 15:00, Speellocatie: De Dijk, Sportcomplex Schenkeldijk 10, 3328LE  Dordrecht]]></description>
       <pubDate>Sat, 16 Jan 2027 15:00:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[16 jan 15:00: VELO JC 1 - VOLEVO MC 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2119781</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119781</guid>
+      <description><![CDATA[Wedstrijd: 3000XC2Q2 DE, Datum: zaterdag 16 januari, 15:00, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
+      <pubDate>Sat, 16 Jan 2027 15:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[16 jan 15:30: Irene DS 1 - VOLEVO DS 3]]></title>
@@ -855,11 +855,11 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[30 jan 16:30: VELO MA 1 - VOLEVO MA 3]]></title>
+      <title><![CDATA[30 jan 17:00: VELO MA 1 - VOLEVO MA 3]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2125775</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2125775</guid>
-      <description><![CDATA[Wedstrijd: 3000MA1K2 DE, Datum: zaterdag 30 januari, 16:30, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
-      <pubDate>Sat, 30 Jan 2027 16:30:00 +0100</pubDate>
+      <description><![CDATA[Wedstrijd: 3000MA1K2 DE, Datum: zaterdag 30 januari, 17:00, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
+      <pubDate>Sat, 30 Jan 2027 17:00:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
@@ -2711,14 +2711,6 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[17 apr 11:00: VELO MB 3 - VOLEVO MB 4]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2116907</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2116907</guid>
-      <description><![CDATA[Wedstrijd: 3000MB2M2 AE, Datum: zaterdag 17 april, 11:00, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
-      <pubDate>Sat, 17 Apr 2027 11:00:00 +0200</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[17 apr 12:30: VOLEVO DS 4 - NOVO DS 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2016285</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2016285</guid>
@@ -2839,6 +2831,14 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[17 apr 14:30: VELO JB 1 - VOLEVO JB 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2122905</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2122905</guid>
+      <description><![CDATA[Wedstrijd: 3000JB2E2 DE, Datum: zaterdag 17 april, 14:30, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
+      <pubDate>Sat, 17 Apr 2027 14:30:00 +0200</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[17 apr 15:00: VOLEVO HS 1 - Sliedrecht Sport HS 4]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/1963926</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/1963926</guid>
@@ -2855,14 +2855,6 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[17 apr 15:00: VELO JB 1 - VOLEVO JB 2]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2122905</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2122905</guid>
-      <description><![CDATA[Wedstrijd: 3000JB2E2 DE, Datum: zaterdag 17 april, 15:00, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
-      <pubDate>Sat, 17 Apr 2027 15:00:00 +0200</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[17 apr 15:30: VVV Delta JC 1 - VOLEVO MC 2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2121552</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2121552</guid>
@@ -2877,6 +2869,14 @@
       <description><![CDATA[Wedstrijd: 3000H2I   GD, Datum: zaterdag 17 april, 16:00, Speellocatie: De Noort Syde, Touwslag 1, 3421JH  Oudewater]]></description>
       <pubDate>Sat, 17 Apr 2027 16:00:00 +0200</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[17 apr 16:30: VELO MB 3 - VOLEVO MB 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2116907</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2116907</guid>
+      <description><![CDATA[Wedstrijd: 3000MB2M2 AE, Datum: zaterdag 17 april, 16:30, Speellocatie: Velo-hal, Noordweg 26, 2291EE  Wateringen]]></description>
+      <pubDate>Sat, 17 Apr 2027 16:30:00 +0200</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[17 apr 17:30: VOLEVO DS 1 - Sliedrecht Sport DS 3]]></title>
