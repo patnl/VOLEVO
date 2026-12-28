@@ -1,20 +1,6 @@
 {
- "gegenereerd": "2026-12-27T22:37:53+00:00",
+ "gegenereerd": "2026-12-28T22:54:00+00:00",
  "wedstrijden": [
-  {
-   "tijdstip": null,
-   "thuis": "Zovoc MC 6",
-   "uit": "VOLEVO MC 7",
-   "status": "concept",
-   "hal": "De Limiet",
-   "plaats": "Zoetermeer",
-   "adres": "Buytenparklaan 6",
-   "postcode": "2717AX",
-   "lat": 52.06786,
-   "lon": 4.46189,
-   "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/45995d0c-70f0-4687-9bd9-84eb9e3bbdb0"
-  },
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
    "thuis": "VOLEVO DS 3",
@@ -8711,6 +8697,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/a80870b5-09a8-4362-b82c-e3c811d08ed6"
   },
   {
+   "tijdstip": "2027-01-09T18:00:00+01:00",
+   "thuis": "Zovoc MC 6",
+   "uit": "VOLEVO MC 7",
+   "status": "concept",
+   "hal": "De Limiet",
+   "plaats": "Zoetermeer",
+   "adres": "Buytenparklaan 6",
+   "postcode": "2717AX",
+   "lat": 52.06786,
+   "lon": 4.46189,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/45995d0c-70f0-4687-9bd9-84eb9e3bbdb0"
+  },
+  {
    "tijdstip": "2027-01-15T19:00:00+01:00",
    "thuis": "VOLEVO DS 5",
    "uit": "DEO DS 2",
@@ -8863,20 +8863,6 @@
    "lon": 4.39145,
    "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/27f4466d-7948-48f1-b50a-90296ecacaed"
-  },
-  {
-   "tijdstip": "2027-01-16T09:30:00+01:00",
-   "thuis": "Dosko/Thor JA 1",
-   "uit": "VOLEVO JA 2",
-   "status": "concept",
-   "hal": "De Waard",
-   "plaats": "Bergambacht",
-   "adres": "Meidoornstraat 7",
-   "postcode": "2861VJ",
-   "lat": 51.93325,
-   "lon": 4.79014,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/e6ff4766-468f-4b20-b5ff-5716b8f094f7"
   },
   {
    "tijdstip": "2027-01-16T11:00:00+01:00",
@@ -9034,6 +9020,20 @@
   },
   {
    "tijdstip": "2027-01-16T17:00:00+01:00",
+   "thuis": "Dosko/Thor JA 1",
+   "uit": "VOLEVO JA 2",
+   "status": "concept",
+   "hal": "De Waard",
+   "plaats": "Bergambacht",
+   "adres": "Meidoornstraat 7",
+   "postcode": "2861VJ",
+   "lat": 51.93325,
+   "lon": 4.79014,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/e6ff4766-468f-4b20-b5ff-5716b8f094f7"
+  },
+  {
+   "tijdstip": "2027-01-16T17:00:00+01:00",
    "thuis": "Volley2B HS 4",
    "uit": "VOLEVO HS 3",
    "status": "gepland",
@@ -9057,7 +9057,7 @@
    "postcode": "3584AA",
    "lat": 52.07787,
    "lon": 5.14473,
-   "veld": "12",
+   "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/455c9103-6d74-43ea-952a-2e4423b697db"
   },
   {
@@ -10513,7 +10513,7 @@
    "postcode": "3443CT",
    "lat": 52.09199,
    "lon": 4.86971,
-   "veld": "H1",
+   "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/ba133b9b-5414-4b68-b532-b445cce15808"
   },
   {
@@ -10611,7 +10611,7 @@
    "postcode": "1511BW",
    "lat": 52.44747,
    "lon": 4.88179,
-   "veld": "H1",
+   "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/608fb1d4-2f4c-4d7f-905c-084af92f6399"
   },
   {
@@ -11944,20 +11944,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/89a4af1f-4f21-4b7b-978d-a636c633f764"
   },
   {
-   "tijdstip": "2027-03-20T10:45:00+01:00",
-   "thuis": "VV Utrecht JC 1",
-   "uit": "VOLEVO MC 1",
-   "status": "concept",
-   "hal": "Galgenwaard Sportcentrum",
-   "plaats": "Utrecht",
-   "adres": "Herculesplein 341",
-   "postcode": "3584AA",
-   "lat": 52.07787,
-   "lon": 5.14473,
-   "veld": "12",
-   "dwf": "https://dwf.nevobo.nl/matches/9ae132ee-ed04-451e-94d7-20b08fc7e997"
-  },
-  {
    "tijdstip": "2027-03-20T11:00:00+01:00",
    "thuis": "Leython DC MA 2",
    "uit": "VOLEVO MA 2",
@@ -12026,6 +12012,20 @@
    "lon": 4.77239,
    "veld": "2",
    "dwf": "https://dwf.nevobo.nl/matches/accc3b15-9230-410e-bca5-2aee01b8f925"
+  },
+  {
+   "tijdstip": "2027-03-20T13:30:00+01:00",
+   "thuis": "VV Utrecht JC 1",
+   "uit": "VOLEVO MC 1",
+   "status": "concept",
+   "hal": "Galgenwaard Sportcentrum",
+   "plaats": "Utrecht",
+   "adres": "Herculesplein 341",
+   "postcode": "3584AA",
+   "lat": 52.07787,
+   "lon": 5.14473,
+   "veld": "10",
+   "dwf": "https://dwf.nevobo.nl/matches/9ae132ee-ed04-451e-94d7-20b08fc7e997"
   },
   {
    "tijdstip": "2027-03-20T14:15:00+01:00",
