@@ -4,16 +4,8 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Mon, 28 Dec 2026 11:16:04 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:59:19 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
-    <item>
-      <title><![CDATA[: Zovoc MC 6 - VOLEVO MC 7]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2114244</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2114244</guid>
-      <description><![CDATA[Wedstrijd: 3000XC3P2 FE, Datum: , Speellocatie: De Limiet, Buytenparklaan 6, 2717AX  Zoetermeer]]></description>
-      <pubDate/>
-      <nevobo:status>concept</nevobo:status>
-    </item>
     <item>
       <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2113390</link>
@@ -151,6 +143,14 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[9 jan 18:00: Zovoc MC 6 - VOLEVO MC 7]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2114244</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2114244</guid>
+      <description><![CDATA[Wedstrijd: 3000XC3P2 FE, Datum: zaterdag 9 januari, 18:00, Speellocatie: De Limiet, Buytenparklaan 6, 2717AX  Zoetermeer]]></description>
+      <pubDate>Sat, 09 Jan 2027 18:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[15 jan 19:00: VOLEVO DS 5 - DEO DS 2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2041530</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2041530</guid>
@@ -237,14 +237,6 @@
       <description><![CDATA[Wedstrijd: 3000HPC   BH, Datum: vrijdag 15 januari, 21:30, Speellocatie: Jan Janssenhal, Sportparkweg 34, 2631GA  Nootdorp]]></description>
       <pubDate>Fri, 15 Jan 2027 21:30:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[16 jan 9:30: Dosko/Thor JA 1 - VOLEVO JA 2]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2125905</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125905</guid>
-      <description><![CDATA[Wedstrijd: 3000JA1C2 DE, Datum: zaterdag 16 januari, 9:30, Speellocatie: De Waard, Meidoornstraat 7, 2861VJ  Bergambacht]]></description>
-      <pubDate>Sat, 16 Jan 2027 09:30:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[16 jan 11:00: Leython DC MB 1 - VOLEVO MB 1]]></title>
@@ -341,6 +333,14 @@
       <description><![CDATA[Wedstrijd: 3000H1G   BH, Datum: zaterdag 16 januari, 17:00, Speellocatie: De Ackers, Groeneweg 27, 2661AL  Bergschenhoek]]></description>
       <pubDate>Sat, 16 Jan 2027 17:00:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[16 jan 17:00: Dosko/Thor JA 1 - VOLEVO JA 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2125905</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125905</guid>
+      <description><![CDATA[Wedstrijd: 3000JA1C2 DE, Datum: zaterdag 16 januari, 17:00, Speellocatie: De Waard, Meidoornstraat 7, 2861VJ  Bergambacht]]></description>
+      <pubDate>Sat, 16 Jan 2027 17:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[16 jan 20:00: VV Utrecht JA 2 - VOLEVO JA 1]]></title>
@@ -1999,14 +1999,6 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[20 mrt 10:45: VV Utrecht JC 1 - VOLEVO MC 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2119937</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119937</guid>
-      <description><![CDATA[Wedstrijd: 3000XCTA2 FE, Datum: zaterdag 20 maart, 10:45, Speellocatie: Galgenwaard Sportcentrum, Herculesplein 341, 3584AA  Utrecht]]></description>
-      <pubDate>Sat, 20 Mar 2027 10:45:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[20 mrt 11:00: Leython DC MA 2 - VOLEVO MA 2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2120442</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2120442</guid>
@@ -2045,6 +2037,14 @@
       <description><![CDATA[Wedstrijd: 3000HPC   FH, Datum: zaterdag 20 maart, 13:30, Speellocatie: De Stolp, Jan Steenlaan 16, 2821VB  Stolwijk]]></description>
       <pubDate>Sat, 20 Mar 2027 13:30:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[20 mrt 13:30: VV Utrecht JC 1 - VOLEVO MC 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2119937</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119937</guid>
+      <description><![CDATA[Wedstrijd: 3000XCTA2 FE, Datum: zaterdag 20 maart, 13:30, Speellocatie: Galgenwaard Sportcentrum, Herculesplein 341, 3584AA  Utrecht]]></description>
+      <pubDate>Sat, 20 Mar 2027 13:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[20 mrt 14:15: Inter Rijswijk JA 2 - VOLEVO JA 2]]></title>
