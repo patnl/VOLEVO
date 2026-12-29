@@ -76,7 +76,10 @@ function agendaHtml(naam) {
     '<p class="klein link" id="agenda-link">' + App.esc(link) + '</p>' +
     '<h3>Google Agenda (Android)</h3><ol><li>Tik op <strong>Kopieer link</strong> en stuur de link naar je computer.</li><li>Open daar <strong>calendar.google.com</strong>.</li>' +
     '<li>Klik bij <strong>Andere agenda\'s</strong> op het plusje en kies <strong>Via URL</strong>.</li><li>Plak de link. De agenda verschijnt daarna ook op je telefoon.</li></ol>' +
-    '<p class="klein">Je agenda haalt wijzigingen zelf op; bij Google kan dat 12 uur of langer duren. Kijk op de wedstrijddag dus altijd in de app. Wil je wisselen tussen met en zonder reistijd? Verwijder dan eerst het oude abonnement.</p></div></details>';
+    '<h3 style="margin-top:14px">Outlook</h3><ol><li>Tik op <strong>Kopieer link</strong> en open de agenda in Outlook, in de browser of op je computer.</li>' +
+    '<li>Kies <strong>Agenda toevoegen</strong> en dan <strong>Abonneren via web</strong>. In de klassieke Outlook heet dat <strong>Van internet</strong>.</li>' +
+    '<li>Plak de link en sla op. Kies niet voor uploaden vanuit een bestand: dan komen wijzigingen niet mee.</li></ol>' +
+    '<p class="klein" style="margin-top:14px">Je agenda haalt wijzigingen zelf op; bij Google en Outlook kan dat een dag duren. Kijk op de wedstrijddag dus altijd in de app. Wil je wisselen tussen met en zonder reistijd? Verwijder dan eerst het oude abonnement.</p></div></details>';
 }
 function koppelAgenda(naam) {
   var vink = document.getElementById('agendareis'), kopieer = document.getElementById('agenda-kopieer'), tekst = document.getElementById('agenda-link');
