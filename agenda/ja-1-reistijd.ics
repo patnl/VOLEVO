@@ -7,9 +7,21 @@ X-WR-CALNAME:VOLEVO Jongens A 1
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-09-04t19-00-00-02-00-volevo-ja-1-inter-rijswijk-ja-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260904T161500Z
+DTEND:20260904T170000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-09-04t19-00-00-02-00-volevo-ja-1-inter-rijswijk-ja-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260904T170000Z
 DTEND:20260904T190000Z
 SUMMARY:Jongens A 1 thuis tegen Inter Rijswijk JA 1
@@ -21,7 +33,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2026-09-12t12-30-00-02-00-kalinko-ja-2-volevo-ja-1@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T093500Z
 DTEND:20260912T094500Z
 SUMMARY:Reistijd Jongens A 1 naar Houtrust sporthal
@@ -32,8 +44,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-09-12t12-30-00-02-00-kalinko-ja-2-volevo-ja-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260912T094500Z
+DTEND:20260912T103000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-09-12t12-30-00-02-00-kalinko-ja-2-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T103000Z
 DTEND:20260912T123000Z
 SUMMARY:Jongens A 1 uit tegen Kalinko JA 2
@@ -44,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2026-09-12t12-30-00-02-00-kalinko-ja-2-volevo-ja-1@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T123000Z
 DTEND:20260912T124000Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -54,8 +78,20 @@ DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-09-19t12-30-00-02-00-volevo-ja-1-zvh-ja-2@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20260919T094500Z
+DTEND:20260919T103000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-09-19t12-30-00-02-00-volevo-ja-1-zvh-ja-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T103000Z
 DTEND:20260919T123000Z
 SUMMARY:Jongens A 1 thuis tegen ZVH JA 2
@@ -67,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2026-09-26t17-00-00-02-00-dosko-thor-ja-1-volevo-ja-1@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260926T133500Z
 DTEND:20260926T141500Z
 SUMMARY:Reistijd Jongens A 1 naar De Waard
@@ -78,8 +114,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-09-26t17-00-00-02-00-dosko-thor-ja-1-volevo-ja-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260926T141500Z
+DTEND:20260926T150000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:De Waard\, Meidoornstraat 7\, 2861VJ\, Bergambacht
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-09-26t17-00-00-02-00-dosko-thor-ja-1-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260926T150000Z
 DTEND:20260926T170000Z
 SUMMARY:Jongens A 1 uit tegen Dosko/Thor JA 1
@@ -90,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2026-09-26t17-00-00-02-00-dosko-thor-ja-1-volevo-ja-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260926T170000Z
 DTEND:20260926T174000Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -100,8 +148,20 @@ DESCRIPTION:Ongeveer 40 minuten (42 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-10-03t15-00-00-02-00-volevo-ja-1-dosko-thor-ja-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261003T121500Z
+DTEND:20261003T130000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-10-03t15-00-00-02-00-volevo-ja-1-dosko-thor-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T130000Z
 DTEND:20261003T150000Z
 SUMMARY:Jongens A 1 thuis tegen Dosko/Thor JA 1
@@ -111,9 +171,21 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-10-17t17-30-00-02-00-volevo-ja-1-inter-rijswijk-ja-
+ 2@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261017T144500Z
+DTEND:20261017T153000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-10-17t17-30-00-02-00-volevo-ja-1-inter-rijswijk-ja-2@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T153000Z
 DTEND:20261017T173000Z
 SUMMARY:Jongens A 1 thuis tegen Inter Rijswijk JA 2
@@ -125,7 +197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2026-11-07t16-30-00-01-00-inter-rijswijk-ja-2-volevo-ja-1@vo
  levo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T143500Z
 DTEND:20261107T144500Z
 SUMMARY:Reistijd Jongens A 1 naar De Altis
@@ -136,9 +208,21 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-11-07t16-30-00-01-00-inter-rijswijk-ja-2-volevo-ja-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T144500Z
+DTEND:20261107T153000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-11-07t16-30-00-01-00-inter-rijswijk-ja-2-volevo-ja-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T153000Z
 DTEND:20261107T173000Z
 SUMMARY:Jongens A 1 uit tegen Inter Rijswijk JA 2
@@ -149,7 +233,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2026-11-07t16-30-00-01-00-inter-rijswijk-ja-2-volevo-ja-1@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T173000Z
 DTEND:20261107T174000Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -159,8 +243,20 @@ DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-11-21t17-30-00-01-00-volevo-ja-1-kalinko-ja-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261121T154500Z
+DTEND:20261121T163000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-11-21t17-30-00-01-00-volevo-ja-1-kalinko-ja-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T163000Z
 DTEND:20261121T183000Z
 SUMMARY:Jongens A 1 thuis tegen Kalinko JA 2
@@ -171,7 +267,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2026-12-12t14-15-00-01-00-zvh-ja-2-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T121000Z
 DTEND:20261212T123000Z
 SUMMARY:Reistijd Jongens A 1 naar Swanla
@@ -182,8 +278,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2026-12-12t14-15-00-01-00-zvh-ja-2-volevo-ja-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T123000Z
+DTEND:20261212T131500Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2026-12-12t14-15-00-01-00-zvh-ja-2-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T131500Z
 DTEND:20261212T151500Z
 SUMMARY:Jongens A 1 uit tegen ZVH JA 2
@@ -193,7 +301,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2026-12-12t14-15-00-01-00-zvh-ja-2-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T151500Z
 DTEND:20261212T153500Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -205,7 +313,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2027-01-16t20-00-00-01-00-vv-utrecht-ja-2-volevo-ja-1@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270116T171500Z
 DTEND:20270116T181500Z
 SUMMARY:Reistijd Jongens A 1 naar Galgenwaard Sportcentrum
@@ -216,8 +324,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-01-16t20-00-00-01-00-vv-utrecht-ja-2-volevo-ja-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270116T181500Z
+DTEND:20270116T190000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Galgenwaard Sportcentrum\, Herculesplein 341\, 3584AA\, Utrecht
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-01-16t20-00-00-01-00-vv-utrecht-ja-2-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270116T190000Z
 DTEND:20270116T210000Z
 SUMMARY:Jongens A 1 uit tegen VV Utrecht JA 2
@@ -229,7 +349,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2027-01-16t20-00-00-01-00-vv-utrecht-ja-2-volevo-ja-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270116T210000Z
 DTEND:20270116T220000Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -239,8 +359,20 @@ DESCRIPTION:Ongeveer 60 minuten (67 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-01-23t12-30-00-01-00-volevo-ja-1-zvh-ja-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270123T104500Z
+DTEND:20270123T113000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-01-23t12-30-00-01-00-volevo-ja-1-zvh-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270123T113000Z
 DTEND:20270123T133000Z
 SUMMARY:Jongens A 1 thuis tegen ZVH JA 1
@@ -250,8 +382,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-01-30t12-30-00-01-00-volevo-ja-1-leython-dc-ja-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270130T104500Z
+DTEND:20270130T113000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-01-30t12-30-00-01-00-volevo-ja-1-leython-dc-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T113000Z
 DTEND:20270130T133000Z
 SUMMARY:Jongens A 1 thuis tegen Leython DC JA 1
@@ -263,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2027-02-20t11-00-00-01-00-leython-dc-ja-1-volevo-ja-1@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270220T090000Z
 DTEND:20270220T091500Z
 SUMMARY:Reistijd Jongens A 1 naar De Bloemerd
@@ -274,8 +418,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-02-20t11-00-00-01-00-leython-dc-ja-1-volevo-ja-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270220T091500Z
+DTEND:20270220T100000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-02-20t11-00-00-01-00-leython-dc-ja-1-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270220T100000Z
 DTEND:20270220T120000Z
 SUMMARY:Jongens A 1 uit tegen Leython DC JA 1
@@ -287,7 +443,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2027-02-20t11-00-00-01-00-leython-dc-ja-1-volevo-ja-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270220T120000Z
 DTEND:20270220T121500Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -297,8 +453,20 @@ DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-03-06t12-30-00-01-00-volevo-ja-1-vv-utrecht-ja-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-03-06t12-30-00-01-00-volevo-ja-1-vv-utrecht-ja-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Jongens A 1 thuis tegen VV Utrecht JA 2
@@ -310,7 +478,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2027-03-13t14-00-00-01-00-inter-rijswijk-ja-1-volevo-ja-1@vo
  levo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T120500Z
 DTEND:20270313T121500Z
 SUMMARY:Reistijd Jongens A 1 naar De Altis
@@ -321,9 +489,21 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-03-13t14-00-00-01-00-inter-rijswijk-ja-1-volevo-ja-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T121500Z
+DTEND:20270313T130000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-03-13t14-00-00-01-00-inter-rijswijk-ja-1-volevo-ja-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T130000Z
 DTEND:20270313T150000Z
 SUMMARY:Jongens A 1 uit tegen Inter Rijswijk JA 1
@@ -335,7 +515,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2027-03-13t14-00-00-01-00-inter-rijswijk-ja-1-volevo-ja-1@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T150000Z
 DTEND:20270313T151000Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -346,7 +526,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-heen-2027-04-10t12-15-00-02-00-zvh-ja-1-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T091000Z
 DTEND:20270410T093000Z
 SUMMARY:Reistijd Jongens A 1 naar Swanla
@@ -357,8 +537,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-04-10t12-15-00-02-00-zvh-ja-1-volevo-ja-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270410T093000Z
+DTEND:20270410T101500Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-04-10t12-15-00-02-00-zvh-ja-1-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T101500Z
 DTEND:20270410T121500Z
 SUMMARY:Jongens A 1 uit tegen ZVH JA 1
@@ -369,7 +561,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-terug-2027-04-10t12-15-00-02-00-zvh-ja-1-volevo-ja-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T121500Z
 DTEND:20270410T123500Z
 SUMMARY:Reistijd Jongens A 1 terug naar De Fluit
@@ -379,9 +571,21 @@ DESCRIPTION:Ongeveer 20 minuten (20 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ja-1-opwarmen-2027-04-24t12-30-00-02-00-volevo-ja-1-inter-rijswijk-ja-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270424T094500Z
+DTEND:20270424T103000Z
+SUMMARY:Opwarmen Jongens A 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ja-1-2027-04-24t12-30-00-02-00-volevo-ja-1-inter-rijswijk-ja-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270424T103000Z
 DTEND:20270424T123000Z
 SUMMARY:Jongens A 1 thuis tegen Inter Rijswijk JA 1
@@ -393,7 +597,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-beurt-2026-09-19t15-00-00-02-00-volevo-hs-1-ancora-rvv-hs-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Jongens A 1: digitaal wedstrijdformulier bij HS 1 tegen Ancora RVV
@@ -406,7 +610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-beurt-2026-09-19t15-00-00-02-00-volevo-mc-2-ancora-rvv-jc-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Jongens A 1: fluiten bij MC 2 tegen Ancora RVV JC 1
@@ -417,7 +621,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-beurt-2026-10-03t12-30-00-02-00-volevo-jc-1-zovoc-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T103000Z
 DTEND:20261003T123000Z
 SUMMARY:Jongens A 1: fluiten bij JC 1 tegen Zovoc MC 1
@@ -428,7 +632,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-beurt-2026-10-03t12-30-00-02-00-volevo-mc-4-zvh-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T103000Z
 DTEND:20261003T123000Z
 SUMMARY:Jongens A 1: fluiten bij MC 4 tegen ZVH MC 2
@@ -440,7 +644,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-beurt-2026-11-21t15-00-00-01-00-volevo-hs-1-volley2b-hs-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T140000Z
 DTEND:20261121T160000Z
 SUMMARY:Jongens A 1: digitaal wedstrijdformulier bij HS 1 tegen Volley2B H
@@ -453,7 +657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ja-1-beurt-2026-11-21t15-00-00-01-00-volevo-mc-2-kalinko-mc-2@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T140000Z
 DTEND:20261121T160000Z
 SUMMARY:Jongens A 1: fluiten bij MC 2 tegen Kalinko MC 2

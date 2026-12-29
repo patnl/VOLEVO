@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Jongens C 2
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-01-23t12-30-00-01-00-volevo-jc-2-zovoc-mc-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270123T104500Z
+DTEND:20270123T113000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-01-23t12-30-00-01-00-volevo-jc-2-zovoc-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270123T113000Z
 DTEND:20270123T133000Z
 SUMMARY:Jongens C 2 thuis tegen Zovoc MC 2
@@ -18,8 +30,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-01-30t12-30-00-01-00-volevo-jc-2-kalinko-jc-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270130T104500Z
+DTEND:20270130T113000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-01-30t12-30-00-01-00-volevo-jc-2-kalinko-jc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T113000Z
 DTEND:20270130T133000Z
 SUMMARY:Jongens C 2 thuis tegen Kalinko JC 2
@@ -29,8 +53,21 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-02-12t19-00-00-01-00-castellum-mc-3-volevo-jc-2@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270212T171500Z
+DTEND:20270212T180000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-02-12t19-00-00-01-00-castellum-mc-3-volevo-jc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270212T180000Z
 DTEND:20270212T200000Z
 SUMMARY:Jongens C 2 uit tegen Castellum MC 3
@@ -41,8 +78,20 @@ DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-02-19t19-00-00-01-00-zovoc-mc-2-volevo-jc-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270219T171500Z
+DTEND:20270219T180000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-02-19t19-00-00-01-00-zovoc-mc-2-volevo-jc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270219T180000Z
 DTEND:20270219T200000Z
 SUMMARY:Jongens C 2 uit tegen Zovoc MC 2
@@ -52,8 +101,20 @@ DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-03-06t12-30-00-01-00-volevo-jc-2-leython-dc-mc-4@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-03-06t12-30-00-01-00-volevo-jc-2-leython-dc-mc-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Jongens C 2 thuis tegen Leython DC MC 4
@@ -63,8 +124,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-03-13t14-30-00-01-00-kalinko-jc-2-volevo-jc-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T124500Z
+DTEND:20270313T133000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-03-13t14-30-00-01-00-kalinko-jc-2-volevo-jc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T133000Z
 DTEND:20270313T153000Z
 SUMMARY:Jongens C 2 uit tegen Kalinko JC 2
@@ -74,8 +147,20 @@ DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-04-03t11-00-00-02-00-leython-dc-mc-4-volevo-jc-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T081500Z
+DTEND:20270403T090000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-04-03t11-00-00-02-00-leython-dc-mc-4-volevo-jc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T090000Z
 DTEND:20270403T110000Z
 SUMMARY:Jongens C 2 uit tegen Leython DC MC 4
@@ -85,8 +170,20 @@ DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-2-opwarmen-2027-04-24t12-30-00-02-00-volevo-jc-2-castellum-mc-3@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270424T094500Z
+DTEND:20270424T103000Z
+SUMMARY:Opwarmen Jongens C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-2-2027-04-24t12-30-00-02-00-volevo-jc-2-castellum-mc-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270424T103000Z
 DTEND:20270424T123000Z
 SUMMARY:Jongens C 2 thuis tegen Castellum MC 3

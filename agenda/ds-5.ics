@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Dames 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2026-09-25t19-00-00-02-00-volevo-ds-5-skc-ds-6@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20260925T161500Z
+DTEND:20260925T170000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2026-09-25t19-00-00-02-00-volevo-ds-5-skc-ds-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T170000Z
 DTEND:20260925T190000Z
 SUMMARY:Dames 5 thuis tegen SKC DS 6
@@ -18,8 +30,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2026-10-15t21-00-00-02-00-volevo-ds-5-sovicos-ds-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261015T181500Z
+DTEND:20261015T190000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2026-10-15t21-00-00-02-00-volevo-ds-5-sovicos-ds-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261015T190000Z
 DTEND:20261015T210000Z
 SUMMARY:Dames 5 thuis tegen Sovicos DS 2
@@ -29,8 +53,20 @@ DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2026-10-28t19-45-00-01-00-monza-ds-1-volevo-ds-5@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261028T180000Z
+DTEND:20261028T184500Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:De Wielepet\, Heijdseweg 9\, 2681VN\, Monster
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2026-10-28t19-45-00-01-00-monza-ds-1-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261028T184500Z
 DTEND:20261028T204500Z
 SUMMARY:Dames 5 uit tegen Monza DS 1
@@ -39,8 +75,20 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2026-11-13t21-00-00-01-00-volevo-ds-5-kalinko-ds-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261113T191500Z
+DTEND:20261113T200000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2026-11-13t21-00-00-01-00-volevo-ds-5-kalinko-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T200000Z
 DTEND:20261113T220000Z
 SUMMARY:Dames 5 thuis tegen Kalinko DS 5
@@ -50,8 +98,20 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2026-11-20t21-30-00-01-00-sovicos-ds-4-volevo-ds-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261120T194500Z
+DTEND:20261120T203000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Steenwijklaan\, Steenwijklaan 16\, 2541RL\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2026-11-20t21-30-00-01-00-sovicos-ds-4-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261120T203000Z
 DTEND:20261120T223000Z
 SUMMARY:Dames 5 uit tegen Sovicos DS 4
@@ -60,8 +120,20 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2026-11-27t21-00-00-01-00-volevo-ds-5-zovoc-ds-5@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261127T191500Z
+DTEND:20261127T200000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2026-11-27t21-00-00-01-00-volevo-ds-5-zovoc-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261127T200000Z
 DTEND:20261127T220000Z
 SUMMARY:Dames 5 thuis tegen Zovoc DS 5
@@ -71,8 +143,20 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2026-12-11t19-00-00-01-00-kalinko-ds-7-volevo-ds-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261211T171500Z
+DTEND:20261211T180000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2026-12-11t19-00-00-01-00-kalinko-ds-7-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261211T180000Z
 DTEND:20261211T200000Z
 SUMMARY:Dames 5 uit tegen Kalinko DS 7
@@ -81,8 +165,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-01-15t19-00-00-01-00-volevo-ds-5-deo-ds-2@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270115T171500Z
+DTEND:20270115T180000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-01-15t19-00-00-01-00-volevo-ds-5-deo-ds-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270115T180000Z
 DTEND:20270115T200000Z
 SUMMARY:Dames 5 thuis tegen DEO DS 2
@@ -92,8 +188,20 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-01-20t19-30-00-01-00-volevo-ds-6-volevo-ds-5@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20270120T174500Z
+DTEND:20270120T183000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-01-20t19-30-00-01-00-volevo-ds-6-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270120T183000Z
 DTEND:20270120T203000Z
 SUMMARY:Dames 5 uit tegen VOLEVO DS 6
@@ -103,8 +211,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-01-22t19-30-00-01-00-deo-ds-2-volevo-ds-5@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270122T174500Z
+DTEND:20270122T183000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Jan Janssenhal\, Sportparkweg 34\, 2631GA\, Nootdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-01-22t19-30-00-01-00-deo-ds-2-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270122T183000Z
 DTEND:20270122T203000Z
 SUMMARY:Dames 5 uit tegen DEO DS 2
@@ -113,8 +233,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-01-29t21-30-00-01-00-sovicos-ds-2-volevo-ds-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270129T194500Z
+DTEND:20270129T203000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Steenwijklaan\, Steenwijklaan 16\, 2541RL\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-01-29t21-30-00-01-00-sovicos-ds-2-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270129T203000Z
 DTEND:20270129T223000Z
 SUMMARY:Dames 5 uit tegen Sovicos DS 2
@@ -123,8 +255,20 @@ DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-02-05t19-00-00-01-00-volevo-ds-5-monza-ds-1@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270205T171500Z
+DTEND:20270205T180000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-02-05t19-00-00-01-00-volevo-ds-5-monza-ds-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270205T180000Z
 DTEND:20270205T200000Z
 SUMMARY:Dames 5 thuis tegen Monza DS 1
@@ -134,8 +278,20 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-02-12t21-00-00-01-00-volevo-ds-5-volevo-ds-6@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20270212T191500Z
+DTEND:20270212T200000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-02-12t21-00-00-01-00-volevo-ds-5-volevo-ds-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270212T200000Z
 DTEND:20270212T220000Z
 SUMMARY:Dames 5 thuis tegen VOLEVO DS 6
@@ -145,8 +301,20 @@ DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-02-16t21-00-00-01-00-volevo-ds-5-kalinko-ds-7@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270216T191500Z
+DTEND:20270216T200000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-02-16t21-00-00-01-00-volevo-ds-5-kalinko-ds-7@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270216T200000Z
 DTEND:20270216T220000Z
 SUMMARY:Dames 5 thuis tegen Kalinko DS 7
@@ -156,8 +324,20 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-03-05t21-30-00-01-00-skc-ds-6-volevo-ds-5@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270305T194500Z
+DTEND:20270305T203000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Universitair SC\, Goliuspad 22\, 2333BH\, Leiden
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-03-05t21-30-00-01-00-skc-ds-6-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270305T203000Z
 DTEND:20270305T223000Z
 SUMMARY:Dames 5 uit tegen SKC DS 6
@@ -166,8 +346,20 @@ DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-03-12t21-00-00-01-00-kalinko-ds-5-volevo-ds-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270312T191500Z
+DTEND:20270312T200000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-03-12t21-00-00-01-00-kalinko-ds-5-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270312T200000Z
 DTEND:20270312T220000Z
 SUMMARY:Dames 5 uit tegen Kalinko DS 5
@@ -176,8 +368,20 @@ DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-03-19t21-00-00-01-00-volevo-ds-5-sovicos-ds-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270319T191500Z
+DTEND:20270319T200000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-03-19t21-00-00-01-00-volevo-ds-5-sovicos-ds-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T200000Z
 DTEND:20270319T220000Z
 SUMMARY:Dames 5 thuis tegen Sovicos DS 4
@@ -187,8 +391,20 @@ DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds-5-opwarmen-2027-04-03t20-00-00-02-00-zovoc-ds-5-volevo-ds-5@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T171500Z
+DTEND:20270403T180000Z
+SUMMARY:Opwarmen Dames 5
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ds-5-2027-04-03t20-00-00-02-00-zovoc-ds-5-volevo-ds-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T180000Z
 DTEND:20270403T200000Z
 SUMMARY:Dames 5 uit tegen Zovoc DS 5
@@ -199,7 +415,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-09-12t15-00-00-02-00-volevo-mb-3-vollingo-mb-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T130000Z
 DTEND:20260912T150000Z
 SUMMARY:Dames 5: fluiten bij MB 3 tegen VollinGo MB 1
@@ -210,7 +426,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-09-19t15-00-00-02-00-volevo-jb-1-zovoc-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Dames 5: fluiten bij JB 1 tegen Zovoc JB 2
@@ -222,7 +438,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-09-25t21-00-00-02-00-volevo-ds-7-vvv-delta-ds-3@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T190000Z
 DTEND:20260925T210000Z
 SUMMARY:Dames 5: fluiten en tellen bij DS 7 tegen VVV Delta DS 3
@@ -234,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-10-17t15-00-00-02-00-volevo-mb-3-inter-rijswijk-mb-2@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T130000Z
 DTEND:20261017T150000Z
 SUMMARY:Dames 5: fluiten bij MB 3 tegen Inter Rijswijk MB 2
@@ -246,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-10-31t12-30-00-01-00-volevo-mb-2-gemini-kangeroes-mb-1
  @volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T113000Z
 DTEND:20261031T133000Z
 SUMMARY:Dames 5: fluiten bij MB 2 tegen Gemini-Kangeroes MB 1
@@ -258,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-10-31t15-00-00-01-00-volevo-ma-3-inter-rijswijk-ma-2@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T140000Z
 DTEND:20261031T160000Z
 SUMMARY:Dames 5: fluiten bij MA 3 tegen Inter Rijswijk MA 2
@@ -269,7 +485,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-10-31t15-00-00-01-00-volevo-ma-6-monza-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T140000Z
 DTEND:20261031T160000Z
 SUMMARY:Dames 5: fluiten bij MA 6 tegen Monza MA 1
@@ -280,7 +496,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-11-07t15-00-00-01-00-volevo-ma-2-velo-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T140000Z
 DTEND:20261107T160000Z
 SUMMARY:Dames 5: fluiten bij MA 2 tegen VELO MA 1
@@ -292,7 +508,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-11-13t19-00-00-01-00-volevo-ma-1-spaarnestad-ma-1@vole
  vo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T180000Z
 DTEND:20261113T200000Z
 SUMMARY:Dames 5: tellen bij MA 1 tegen Spaarnestad MA 1
@@ -303,7 +519,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ds-5-beurt-2026-11-27t19-00-00-01-00-volevo-ma-1-zovoc-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261127T180000Z
 DTEND:20261127T200000Z
 SUMMARY:Dames 5: fluiten bij MA 1 tegen Zovoc MA 1

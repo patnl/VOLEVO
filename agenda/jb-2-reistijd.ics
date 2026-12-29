@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Jongens B 2
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-09-12t15-00-00-02-00-volevo-jb-2-netwerk-jb-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260912T121500Z
+DTEND:20260912T130000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-09-12t15-00-00-02-00-volevo-jb-2-netwerk-jb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T130000Z
 DTEND:20260912T150000Z
 SUMMARY:Jongens B 2 thuis tegen Netwerk JB 1
@@ -18,8 +30,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-09-19t12-30-00-02-00-volevo-jb-2-vvv-delta-jb-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260919T094500Z
+DTEND:20260919T103000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-09-19t12-30-00-02-00-volevo-jb-2-vvv-delta-jb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T103000Z
 DTEND:20260919T123000Z
 SUMMARY:Jongens B 2 thuis tegen VVV Delta JB 1
@@ -31,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2026-10-03t13-00-00-02-00-kratos-08-jb-1-volevo-jb-2@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T100000Z
 DTEND:20261003T101500Z
 SUMMARY:Reistijd Jongens B 2 naar Tanthof
@@ -42,8 +66,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-10-03t13-00-00-02-00-kratos-08-jb-1-volevo-jb-2@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261003T101500Z
+DTEND:20261003T110000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-10-03t13-00-00-02-00-kratos-08-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T110000Z
 DTEND:20261003T130000Z
 SUMMARY:Jongens B 2 uit tegen Kratos '08 JB 1
@@ -54,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2026-10-03t13-00-00-02-00-kratos-08-jb-1-volevo-jb-2@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T130000Z
 DTEND:20261003T131500Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -66,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2026-10-09t19-00-00-02-00-kalinko-jb-2-volevo-jb-2@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T160500Z
 DTEND:20261009T161500Z
 SUMMARY:Reistijd Jongens B 2 naar Houtrust sporthal
@@ -77,8 +113,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-10-09t19-00-00-02-00-kalinko-jb-2-volevo-jb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261009T161500Z
+DTEND:20261009T170000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-10-09t19-00-00-02-00-kalinko-jb-2-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T170000Z
 DTEND:20261009T190000Z
 SUMMARY:Jongens B 2 uit tegen Kalinko JB 2
@@ -89,7 +137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2026-10-09t19-00-00-02-00-kalinko-jb-2-volevo-jb-2@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T190000Z
 DTEND:20261009T191000Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -99,8 +147,20 @@ DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-10-17t17-30-00-02-00-volevo-jb-2-velo-jb-1@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20261017T144500Z
+DTEND:20261017T153000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-10-17t17-30-00-02-00-volevo-jb-2-velo-jb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T153000Z
 DTEND:20261017T173000Z
 SUMMARY:Jongens B 2 thuis tegen VELO JB 1
@@ -110,8 +170,20 @@ DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-11-07t15-00-00-01-00-volevo-jb-2-kratos-08-jb-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T131500Z
+DTEND:20261107T140000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-11-07t15-00-00-01-00-volevo-jb-2-kratos-08-jb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T140000Z
 DTEND:20261107T160000Z
 SUMMARY:Jongens B 2 thuis tegen Kratos '08 JB 1
@@ -122,7 +194,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2026-11-14t14-30-00-01-00-velo-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261114T123000Z
 DTEND:20261114T124500Z
 SUMMARY:Reistijd Jongens B 2 naar Velo-hal
@@ -133,8 +205,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-11-14t14-30-00-01-00-velo-jb-1-volevo-jb-2@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20261114T124500Z
+DTEND:20261114T133000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-11-14t14-30-00-01-00-velo-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261114T133000Z
 DTEND:20261114T153000Z
 SUMMARY:Jongens B 2 uit tegen VELO JB 1
@@ -144,7 +228,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2026-11-14t14-30-00-01-00-velo-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261114T153000Z
 DTEND:20261114T154500Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -154,8 +238,20 @@ DESCRIPTION:Ongeveer 15 minuten (14 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-11-21t17-30-00-01-00-volevo-jb-2-kalinko-jb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261121T154500Z
+DTEND:20261121T163000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-11-21t17-30-00-01-00-volevo-jb-2-kalinko-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T163000Z
 DTEND:20261121T183000Z
 SUMMARY:Jongens B 2 thuis tegen Kalinko JB 2
@@ -167,7 +263,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2026-11-27t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261127T173500Z
 DTEND:20261127T174500Z
 SUMMARY:Reistijd Jongens B 2 naar Viergang
@@ -178,8 +274,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-11-27t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261127T174500Z
+DTEND:20261127T183000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-11-27t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261127T183000Z
 DTEND:20261127T203000Z
 SUMMARY:Jongens B 2 uit tegen Netwerk JB 1
@@ -190,7 +298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2026-11-27t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261127T203000Z
 DTEND:20261127T204000Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -202,7 +310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2026-12-12t13-30-00-01-00-vvv-delta-jb-1-volevo-jb-2@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T113000Z
 DTEND:20261212T114500Z
 SUMMARY:Reistijd Jongens B 2 naar Kerkpolder
@@ -213,8 +321,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2026-12-12t13-30-00-01-00-vvv-delta-jb-1-volevo-jb-2@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T114500Z
+DTEND:20261212T123000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2026-12-12t13-30-00-01-00-vvv-delta-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T123000Z
 DTEND:20261212T143000Z
 SUMMARY:Jongens B 2 uit tegen VVV Delta JB 1
@@ -225,7 +345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2026-12-12t13-30-00-01-00-vvv-delta-jb-1-volevo-jb-2@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T143000Z
 DTEND:20261212T144500Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -235,8 +355,20 @@ DESCRIPTION:Ongeveer 15 minuten (16 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-01-23t12-30-00-01-00-volevo-jb-2-zovoc-jb-3@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270123T104500Z
+DTEND:20270123T113000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-01-23t12-30-00-01-00-volevo-jb-2-zovoc-jb-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270123T113000Z
 DTEND:20270123T133000Z
 SUMMARY:Jongens B 2 thuis tegen Zovoc JB 3
@@ -246,8 +378,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-01-30t12-30-00-01-00-volevo-jb-2-kalinko-jb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270130T104500Z
+DTEND:20270130T113000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-01-30t12-30-00-01-00-volevo-jb-2-kalinko-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T113000Z
 DTEND:20270130T133000Z
 SUMMARY:Jongens B 2 thuis tegen Kalinko JB 2
@@ -258,7 +402,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-2027-02-06t00-00-00-01-00-kratos-08-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Jongens B 2 uit tegen Kratos '08 JB 1
@@ -271,7 +415,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2027-02-12t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270212T173500Z
 DTEND:20270212T174500Z
 SUMMARY:Reistijd Jongens B 2 naar Viergang
@@ -282,8 +426,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-02-12t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270212T174500Z
+DTEND:20270212T183000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-02-12t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270212T183000Z
 DTEND:20270212T203000Z
 SUMMARY:Jongens B 2 uit tegen Netwerk JB 1
@@ -295,7 +451,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2027-02-12t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270212T203000Z
 DTEND:20270212T204000Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -305,8 +461,20 @@ DESCRIPTION:Ongeveer 10 minuten (10 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-03-06t12-30-00-01-00-volevo-jb-2-kratos-08-jb-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-03-06t12-30-00-01-00-volevo-jb-2-kratos-08-jb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Jongens B 2 thuis tegen Kratos '08 JB 1
@@ -316,8 +484,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-03-13t12-30-00-01-00-volevo-jb-2-zovoc-jb-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T104500Z
+DTEND:20270313T113000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-03-13t12-30-00-01-00-volevo-jb-2-zovoc-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T113000Z
 DTEND:20270313T133000Z
 SUMMARY:Jongens B 2 thuis tegen Zovoc JB 2
@@ -329,7 +509,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2027-03-20t12-30-00-01-00-kalinko-jb-2-volevo-jb-2@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270320T103500Z
 DTEND:20270320T104500Z
 SUMMARY:Reistijd Jongens B 2 naar Houtrust sporthal
@@ -340,8 +520,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-03-20t12-30-00-01-00-kalinko-jb-2-volevo-jb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270320T104500Z
+DTEND:20270320T113000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-03-20t12-30-00-01-00-kalinko-jb-2-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270320T113000Z
 DTEND:20270320T133000Z
 SUMMARY:Jongens B 2 uit tegen Kalinko JB 2
@@ -353,7 +545,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2027-03-20t12-30-00-01-00-kalinko-jb-2-volevo-jb-2@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270320T133000Z
 DTEND:20270320T134000Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -363,8 +555,20 @@ DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-04-03t12-30-00-02-00-volevo-jb-2-netwerk-jb-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T094500Z
+DTEND:20270403T103000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-04-03t12-30-00-02-00-volevo-jb-2-netwerk-jb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T103000Z
 DTEND:20270403T123000Z
 SUMMARY:Jongens B 2 thuis tegen Netwerk JB 1
@@ -375,7 +579,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2027-04-10t14-00-00-02-00-zovoc-jb-2-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T111000Z
 DTEND:20270410T111500Z
 SUMMARY:Reistijd Jongens B 2 naar De Limiet
@@ -386,8 +590,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-04-10t14-00-00-02-00-zovoc-jb-2-volevo-jb-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270410T111500Z
+DTEND:20270410T120000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-04-10t14-00-00-02-00-zovoc-jb-2-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T120000Z
 DTEND:20270410T140000Z
 SUMMARY:Jongens B 2 uit tegen Zovoc JB 2
@@ -398,7 +614,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2027-04-10t14-00-00-02-00-zovoc-jb-2-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T140000Z
 DTEND:20270410T140500Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -409,7 +625,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-heen-2027-04-17t14-30-00-02-00-velo-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270417T113000Z
 DTEND:20270417T114500Z
 SUMMARY:Reistijd Jongens B 2 naar Velo-hal
@@ -420,8 +636,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jb-2-opwarmen-2027-04-17t14-30-00-02-00-velo-jb-1-volevo-jb-2@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20270417T114500Z
+DTEND:20270417T123000Z
+SUMMARY:Opwarmen Jongens B 2
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jb-2-2027-04-17t14-30-00-02-00-velo-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270417T123000Z
 DTEND:20270417T143000Z
 SUMMARY:Jongens B 2 uit tegen VELO JB 1
@@ -432,7 +660,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-terug-2027-04-17t14-30-00-02-00-velo-jb-1-volevo-jb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270417T143000Z
 DTEND:20270417T144500Z
 SUMMARY:Reistijd Jongens B 2 terug naar De Fluit
@@ -444,7 +672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-beurt-2026-09-19t15-00-00-02-00-volevo-hs-1-ancora-rvv-hs-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Jongens B 2: tellen bij HS 1 tegen Ancora RVV HS 1
@@ -455,7 +683,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-beurt-2026-09-19t15-00-00-02-00-volevo-ma-5-wvv-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Jongens B 2: tellen bij MA 5 tegen WVV MA 1
@@ -467,7 +695,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-beurt-2026-11-07t12-30-00-01-00-volevo-ds-4-inter-rijswijk-ds-3@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T113000Z
 DTEND:20261107T133000Z
 SUMMARY:Jongens B 2: tellen bij DS 4 tegen Inter Rijswijk DS 3
@@ -479,7 +707,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jb-2-beurt-2026-11-07t17-30-00-01-00-volevo-hs-2-vollingo-hs-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T163000Z
 DTEND:20261107T183000Z
 SUMMARY:Jongens B 2: tellen bij HS 2 tegen VollinGo HS 1

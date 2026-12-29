@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Meisjes B 2
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-09-12t12-30-00-02-00-volevo-mb-2-zovoc-mb-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20260912T094500Z
+DTEND:20260912T103000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-09-12t12-30-00-02-00-volevo-mb-2-zovoc-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T103000Z
 DTEND:20260912T123000Z
 SUMMARY:Meisjes B 2 thuis tegen Zovoc MB 2
@@ -18,8 +30,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-09-19t09-00-00-02-00-leython-dc-mb-2-volevo-mb-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260919T061500Z
+DTEND:20260919T070000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-09-19t09-00-00-02-00-leython-dc-mb-2-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T070000Z
 DTEND:20260919T090000Z
 SUMMARY:Meisjes B 2 uit tegen Leython DC MB 2
@@ -28,8 +52,20 @@ DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-09-25t19-00-00-02-00-kalinko-mb-2-volevo-mb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260925T161500Z
+DTEND:20260925T170000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-09-25t19-00-00-02-00-kalinko-mb-2-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T170000Z
 DTEND:20260925T190000Z
 SUMMARY:Meisjes B 2 uit tegen Kalinko MB 2
@@ -38,8 +74,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-10-03t12-30-00-02-00-volevo-mb-2-ancora-rvv-mb-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261003T094500Z
+DTEND:20261003T103000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-10-03t12-30-00-02-00-volevo-mb-2-ancora-rvv-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T103000Z
 DTEND:20261003T123000Z
 SUMMARY:Meisjes B 2 thuis tegen Ancora RVV MB 2
@@ -49,8 +97,20 @@ DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-10-17t12-30-00-02-00-volevo-mb-2-kalinko-mb-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261017T094500Z
+DTEND:20261017T103000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-10-17t12-30-00-02-00-volevo-mb-2-kalinko-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T103000Z
 DTEND:20261017T123000Z
 SUMMARY:Meisjes B 2 thuis tegen Kalinko MB 2
@@ -60,9 +120,21 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-10-31t12-30-00-01-00-volevo-mb-2-gemini-kangeroes-m
+ b-1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261031T104500Z
+DTEND:20261031T113000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-10-31t12-30-00-01-00-volevo-mb-2-gemini-kangeroes-mb-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T113000Z
 DTEND:20261031T133000Z
 SUMMARY:Meisjes B 2 thuis tegen Gemini-Kangeroes MB 1
@@ -72,9 +144,21 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-11-07t12-00-00-01-00-inter-rijswijk-mb-3-volevo-mb-
+ 2@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T101500Z
+DTEND:20261107T110000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-11-07t12-00-00-01-00-inter-rijswijk-mb-3-volevo-mb-2@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T110000Z
 DTEND:20261107T130000Z
 SUMMARY:Meisjes B 2 uit tegen Inter Rijswijk MB 3
@@ -83,8 +167,20 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-11-14t18-00-00-01-00-ancora-rvv-mb-2-volevo-mb-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261114T161500Z
+DTEND:20261114T170000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-11-14t18-00-00-01-00-ancora-rvv-mb-2-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261114T170000Z
 DTEND:20261114T190000Z
 SUMMARY:Meisjes B 2 uit tegen Ancora RVV MB 2
@@ -93,9 +189,22 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-12-04t19-30-00-01-00-gemini-kangeroes-mb-1-volevo-m
+ b-2@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261204T174500Z
+DTEND:20261204T183000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:De Vliethorst\, Burgemeester Van der Haarplein 9\, 2251CT\, Voors
+ choten
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-12-04t19-30-00-01-00-gemini-kangeroes-mb-1-volevo-mb-2@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261204T183000Z
 DTEND:20261204T203000Z
 SUMMARY:Meisjes B 2 uit tegen Gemini-Kangeroes MB 1
@@ -105,9 +214,21 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2026-12-12t12-30-00-01-00-volevo-mb-2-inter-rijswijk-mb-
+ 3@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T104500Z
+DTEND:20261212T113000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2026-12-12t12-30-00-01-00-volevo-mb-2-inter-rijswijk-mb-3@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T113000Z
 DTEND:20261212T133000Z
 SUMMARY:Meisjes B 2 thuis tegen Inter Rijswijk MB 3
@@ -117,8 +238,20 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-01-23t12-30-00-01-00-volevo-mb-2-leython-dc-mb-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270123T104500Z
+DTEND:20270123T113000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-01-23t12-30-00-01-00-volevo-mb-2-leython-dc-mb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270123T113000Z
 DTEND:20270123T133000Z
 SUMMARY:Meisjes B 2 thuis tegen Leython DC MB 1
@@ -128,8 +261,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-01-29t19-30-00-01-00-vhz-mb-1-volevo-mb-2@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270129T174500Z
+DTEND:20270129T183000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Estafette\, Helsinkilaan 1\, 2152KG\, Nieuw-Vennep
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-01-29t19-30-00-01-00-vhz-mb-1-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270129T183000Z
 DTEND:20270129T203000Z
 SUMMARY:Meisjes B 2 uit tegen VHZ MB 1
@@ -139,8 +284,20 @@ DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-01-30t12-30-00-01-00-volevo-mb-2-volevo-mb-1@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20270130T104500Z
+DTEND:20270130T113000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-01-30t12-30-00-01-00-volevo-mb-2-volevo-mb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T113000Z
 DTEND:20270130T133000Z
 SUMMARY:Meisjes B 2 thuis tegen VOLEVO MB 1
@@ -150,8 +307,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-02-06t14-15-00-01-00-zvh-mb-1-volevo-mb-2@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270206T123000Z
+DTEND:20270206T131500Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-02-06t14-15-00-01-00-zvh-mb-1-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270206T131500Z
 DTEND:20270206T151500Z
 SUMMARY:Meisjes B 2 uit tegen ZVH MB 1
@@ -161,8 +330,20 @@ DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-02-20t11-00-00-01-00-leython-dc-mb-1-volevo-mb-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270220T091500Z
+DTEND:20270220T100000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-02-20t11-00-00-01-00-leython-dc-mb-1-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270220T100000Z
 DTEND:20270220T120000Z
 SUMMARY:Meisjes B 2 uit tegen Leython DC MB 1
@@ -172,8 +353,20 @@ DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-03-06t12-30-00-01-00-volevo-mb-2-taurus-mb-1@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-03-06t12-30-00-01-00-volevo-mb-2-taurus-mb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Meisjes B 2 thuis tegen Taurus MB 1
@@ -183,8 +376,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-03-13t12-30-00-01-00-volevo-mb-2-zvh-mb-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T104500Z
+DTEND:20270313T113000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-03-13t12-30-00-01-00-volevo-mb-2-zvh-mb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T113000Z
 DTEND:20270313T133000Z
 SUMMARY:Meisjes B 2 thuis tegen ZVH MB 1
@@ -194,8 +399,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-04-03t12-30-00-02-00-volevo-mb-1-volevo-mb-2@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T094500Z
+DTEND:20270403T103000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-04-03t12-30-00-02-00-volevo-mb-1-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T103000Z
 DTEND:20270403T123000Z
 SUMMARY:Meisjes B 2 uit tegen VOLEVO MB 1
@@ -205,8 +422,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-04-10t14-30-00-02-00-taurus-mb-1-volevo-mb-2@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20270410T114500Z
+DTEND:20270410T123000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Kruisboog\, Kruisboog 17\, 3994AE\, Houten
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-04-10t14-30-00-02-00-taurus-mb-1-volevo-mb-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T123000Z
 DTEND:20270410T143000Z
 SUMMARY:Meisjes B 2 uit tegen Taurus MB 1
@@ -216,8 +445,20 @@ DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mb-2-opwarmen-2027-04-24t12-30-00-02-00-volevo-mb-2-vhz-mb-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270424T094500Z
+DTEND:20270424T103000Z
+SUMMARY:Opwarmen Meisjes B 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mb-2-2027-04-24t12-30-00-02-00-volevo-mb-2-vhz-mb-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270424T103000Z
 DTEND:20270424T123000Z
 SUMMARY:Meisjes B 2 thuis tegen VHZ MB 1
@@ -229,7 +470,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mb-2-beurt-2026-10-31t15-00-00-01-00-volevo-ma-3-inter-rijswijk-ma-2@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T140000Z
 DTEND:20261031T160000Z
 SUMMARY:Meisjes B 2: tellen bij MA 3 tegen Inter Rijswijk MA 2
@@ -240,7 +481,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-2-beurt-2026-10-31t15-00-00-01-00-volevo-ma-6-monza-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T140000Z
 DTEND:20261031T160000Z
 SUMMARY:Meisjes B 2: tellen bij MA 6 tegen Monza MA 1

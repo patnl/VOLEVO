@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:jc-1-heen-2026-09-05t09-00-00-02-00-leython-dc-mc-2-volevo-jc-1@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260905T060000Z
 DTEND:20260905T061500Z
 SUMMARY:Reistijd Jongens C 1 naar De Bloemerd
@@ -20,8 +20,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-09-05t09-00-00-02-00-leython-dc-mc-2-volevo-jc-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260905T061500Z
+DTEND:20260905T070000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-09-05t09-00-00-02-00-leython-dc-mc-2-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260905T070000Z
 DTEND:20260905T090000Z
 SUMMARY:Jongens C 1 uit tegen Leython DC MC 2
@@ -32,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2026-09-05t09-00-00-02-00-leython-dc-mc-2-volevo-jc-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260905T090000Z
 DTEND:20260905T091500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -42,8 +54,20 @@ DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-09-12t12-30-00-02-00-volevo-jc-1-vvv-delta-jc-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260912T094500Z
+DTEND:20260912T103000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-09-12t12-30-00-02-00-volevo-jc-1-vvv-delta-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T103000Z
 DTEND:20260912T123000Z
 SUMMARY:Jongens C 1 thuis tegen VVV Delta JC 1
@@ -53,8 +77,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-09-19t15-00-00-02-00-volevo-jc-1-ancora-rvv-mc-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260919T121500Z
+DTEND:20260919T130000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-09-19t15-00-00-02-00-volevo-jc-1-ancora-rvv-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Jongens C 1 thuis tegen Ancora RVV MC 1
@@ -64,8 +100,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-10-03t12-30-00-02-00-volevo-jc-1-zovoc-mc-1@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261003T094500Z
+DTEND:20261003T103000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-10-03t12-30-00-02-00-volevo-jc-1-zovoc-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T103000Z
 DTEND:20261003T123000Z
 SUMMARY:Jongens C 1 thuis tegen Zovoc MC 1
@@ -77,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2026-10-10t12-00-00-02-00-inter-rijswijk-mc-2-volevo-jc-1@vo
  levo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261010T090500Z
 DTEND:20261010T091500Z
 SUMMARY:Reistijd Jongens C 1 naar De Altis
@@ -88,9 +136,21 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-10-10t12-00-00-02-00-inter-rijswijk-mc-2-volevo-jc-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261010T091500Z
+DTEND:20261010T100000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-10-10t12-00-00-02-00-inter-rijswijk-mc-2-volevo-jc-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261010T100000Z
 DTEND:20261010T120000Z
 SUMMARY:Jongens C 1 uit tegen Inter Rijswijk MC 2
@@ -101,7 +161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2026-10-10t12-00-00-02-00-inter-rijswijk-mc-2-volevo-jc-1@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261010T120000Z
 DTEND:20261010T121000Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -111,8 +171,20 @@ DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-10-14t18-00-00-02-00-volevo-jc-1-velo-mc-1@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20261014T151500Z
+DTEND:20261014T160000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-10-14t18-00-00-02-00-volevo-jc-1-velo-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261014T160000Z
 DTEND:20261014T180000Z
 SUMMARY:Jongens C 1 thuis tegen VELO MC 1
@@ -123,7 +195,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2026-10-17t12-15-00-02-00-zvh-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T091000Z
 DTEND:20261017T093000Z
 SUMMARY:Reistijd Jongens C 1 naar Swanla
@@ -134,8 +206,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-10-17t12-15-00-02-00-zvh-mc-1-volevo-jc-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261017T093000Z
+DTEND:20261017T101500Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-10-17t12-15-00-02-00-zvh-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T101500Z
 DTEND:20261017T121500Z
 SUMMARY:Jongens C 1 uit tegen ZVH MC 1
@@ -145,7 +229,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2026-10-17t12-15-00-02-00-zvh-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T121500Z
 DTEND:20261017T123500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -156,7 +240,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2026-10-31t18-00-00-01-00-zovoc-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T161000Z
 DTEND:20261031T161500Z
 SUMMARY:Reistijd Jongens C 1 naar De Limiet
@@ -167,8 +251,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-10-31t18-00-00-01-00-zovoc-mc-1-volevo-jc-1@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261031T161500Z
+DTEND:20261031T170000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-10-31t18-00-00-01-00-zovoc-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T170000Z
 DTEND:20261031T190000Z
 SUMMARY:Jongens C 1 uit tegen Zovoc MC 1
@@ -178,7 +274,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2026-10-31t18-00-00-01-00-zovoc-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T190000Z
 DTEND:20261031T190500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -188,8 +284,20 @@ DESCRIPTION:Ongeveer 5 minuten (7 km). Dit is een schatting\, zonder files
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-11-07t12-30-00-01-00-volevo-jc-1-zvh-mc-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T104500Z
+DTEND:20261107T113000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-11-07t12-30-00-01-00-volevo-jc-1-zvh-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T113000Z
 DTEND:20261107T133000Z
 SUMMARY:Jongens C 1 thuis tegen ZVH MC 1
@@ -199,9 +307,21 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-11-21t12-30-00-01-00-volevo-jc-1-inter-rijswijk-jc-
+ 2@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261121T104500Z
+DTEND:20261121T113000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-11-21t12-30-00-01-00-volevo-jc-1-inter-rijswijk-jc-2@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T113000Z
 DTEND:20261121T133000Z
 SUMMARY:Jongens C 1 thuis tegen Inter Rijswijk JC 2
@@ -213,7 +333,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2026-12-05t12-30-00-01-00-inter-rijswijk-jc-2-volevo-jc-1@vo
  levo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261205T103500Z
 DTEND:20261205T104500Z
 SUMMARY:Reistijd Jongens C 1 naar De Altis
@@ -224,9 +344,21 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-12-05t12-30-00-01-00-inter-rijswijk-jc-2-volevo-jc-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261205T104500Z
+DTEND:20261205T113000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-12-05t12-30-00-01-00-inter-rijswijk-jc-2-volevo-jc-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261205T113000Z
 DTEND:20261205T133000Z
 SUMMARY:Jongens C 1 uit tegen Inter Rijswijk JC 2
@@ -237,7 +369,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2026-12-05t12-30-00-01-00-inter-rijswijk-jc-2-volevo-jc-1@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261205T133000Z
 DTEND:20261205T134000Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -249,7 +381,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2026-12-12t10-45-00-01-00-ancora-rvv-mc-1-volevo-jc-1@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T084500Z
 DTEND:20261212T090000Z
 SUMMARY:Reistijd Jongens C 1 naar Boorsmazaal
@@ -260,8 +392,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-12-12t10-45-00-01-00-ancora-rvv-mc-1-volevo-jc-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T090000Z
+DTEND:20261212T094500Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-12-12t10-45-00-01-00-ancora-rvv-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T094500Z
 DTEND:20261212T114500Z
 SUMMARY:Jongens C 1 uit tegen Ancora RVV MC 1
@@ -272,7 +416,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2026-12-12t10-45-00-01-00-ancora-rvv-mc-1-volevo-jc-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T114500Z
 DTEND:20261212T120000Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -283,7 +427,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2026-12-19t16-15-00-01-00-zvh-jc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261219T141000Z
 DTEND:20261219T143000Z
 SUMMARY:Reistijd Jongens C 1 naar Swanla
@@ -294,8 +438,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2026-12-19t16-15-00-01-00-zvh-jc-1-volevo-jc-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261219T143000Z
+DTEND:20261219T151500Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2026-12-19t16-15-00-01-00-zvh-jc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261219T151500Z
 DTEND:20261219T171500Z
 SUMMARY:Jongens C 1 uit tegen ZVH JC 1
@@ -305,7 +461,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2026-12-19t16-15-00-01-00-zvh-jc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261219T171500Z
 DTEND:20261219T173500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -316,7 +472,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2027-01-16t13-00-00-01-00-velo-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270116T110000Z
 DTEND:20270116T111500Z
 SUMMARY:Reistijd Jongens C 1 naar Velo-hal
@@ -327,8 +483,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-01-16t13-00-00-01-00-velo-mc-1-volevo-jc-1@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20270116T111500Z
+DTEND:20270116T120000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-01-16t13-00-00-01-00-velo-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270116T120000Z
 DTEND:20270116T140000Z
 SUMMARY:Jongens C 1 uit tegen VELO MC 1
@@ -339,7 +507,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2027-01-16t13-00-00-01-00-velo-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270116T140000Z
 DTEND:20270116T141500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -349,8 +517,20 @@ DESCRIPTION:Ongeveer 15 minuten (14 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-01-23t12-30-00-01-00-volevo-jc-1-zovoc-jc-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270123T104500Z
+DTEND:20270123T113000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-01-23t12-30-00-01-00-volevo-jc-1-zovoc-jc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270123T113000Z
 DTEND:20270123T133000Z
 SUMMARY:Jongens C 1 thuis tegen Zovoc JC 2
@@ -360,9 +540,21 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-01-30t12-30-00-01-00-volevo-jc-1-inter-rijswijk-mc-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270130T104500Z
+DTEND:20270130T113000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-01-30t12-30-00-01-00-volevo-jc-1-inter-rijswijk-mc-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T113000Z
 DTEND:20270130T133000Z
 SUMMARY:Jongens C 1 thuis tegen Inter Rijswijk MC 1
@@ -374,7 +566,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2027-02-13t17-00-00-01-00-kalinko-mc-1-volevo-jc-1@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270213T150500Z
 DTEND:20270213T151500Z
 SUMMARY:Reistijd Jongens C 1 naar Houtrust sporthal
@@ -385,8 +577,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-02-13t17-00-00-01-00-kalinko-mc-1-volevo-jc-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270213T151500Z
+DTEND:20270213T160000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-02-13t17-00-00-01-00-kalinko-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270213T160000Z
 DTEND:20270213T180000Z
 SUMMARY:Jongens C 1 uit tegen Kalinko MC 1
@@ -398,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2027-02-13t17-00-00-01-00-kalinko-mc-1-volevo-jc-1@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270213T180000Z
 DTEND:20270213T181000Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -408,9 +612,21 @@ DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-03-06t12-30-00-01-00-volevo-jc-1-gemini-kangeroes-x
+ c-1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-03-06t12-30-00-01-00-volevo-jc-1-gemini-kangeroes-xc-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Jongens C 1 thuis tegen Gemini-Kangeroes XC 1
@@ -422,7 +638,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2027-03-13t12-00-00-01-00-kratos-08-mc-1-volevo-jc-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T100000Z
 DTEND:20270313T101500Z
 SUMMARY:Reistijd Jongens C 1 naar Tanthof
@@ -433,8 +649,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-03-13t12-00-00-01-00-kratos-08-mc-1-volevo-jc-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T101500Z
+DTEND:20270313T110000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-03-13t12-00-00-01-00-kratos-08-mc-1-volevo-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T110000Z
 DTEND:20270313T130000Z
 SUMMARY:Jongens C 1 uit tegen Kratos '08 MC 1
@@ -446,7 +674,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2027-03-13t12-00-00-01-00-kratos-08-mc-1-volevo-jc-1@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T130000Z
 DTEND:20270313T131500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -458,7 +686,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2027-03-19t19-00-00-01-00-gemini-kangeroes-xc-1-volevo-jc-1@
  volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T171000Z
 DTEND:20270319T171500Z
 SUMMARY:Reistijd Jongens C 1 naar De Vliethorst
@@ -469,9 +697,22 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-03-19t19-00-00-01-00-gemini-kangeroes-xc-1-volevo-j
+ c-1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270319T171500Z
+DTEND:20270319T180000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:De Vliethorst\, Burgemeester Van der Haarplein 9\, 2251CT\, Voors
+ choten
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-03-19t19-00-00-01-00-gemini-kangeroes-xc-1-volevo-jc-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T180000Z
 DTEND:20270319T200000Z
 SUMMARY:Jongens C 1 uit tegen Gemini-Kangeroes XC 1
@@ -484,7 +725,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2027-03-19t19-00-00-01-00-gemini-kangeroes-xc-1-volevo-jc-1
  @volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T200000Z
 DTEND:20270319T200500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -497,7 +738,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-heen-2027-04-03t12-15-00-02-00-inter-rijswijk-mc-1-volevo-jc-1@vo
  levo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T092000Z
 DTEND:20270403T093000Z
 SUMMARY:Reistijd Jongens C 1 naar De Altis
@@ -508,9 +749,21 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-04-03t12-15-00-02-00-inter-rijswijk-mc-1-volevo-jc-
+ 1@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T093000Z
+DTEND:20270403T101500Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-04-03t12-15-00-02-00-inter-rijswijk-mc-1-volevo-jc-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T101500Z
 DTEND:20270403T121500Z
 SUMMARY:Jongens C 1 uit tegen Inter Rijswijk MC 1
@@ -522,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-terug-2027-04-03t12-15-00-02-00-inter-rijswijk-mc-1-volevo-jc-1@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T121500Z
 DTEND:20270403T122500Z
 SUMMARY:Reistijd Jongens C 1 terug naar De Fluit
@@ -532,8 +785,20 @@ DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-04-10t12-30-00-02-00-volevo-jc-1-kratos-08-mc-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270410T094500Z
+DTEND:20270410T103000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-04-10t12-30-00-02-00-volevo-jc-1-kratos-08-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T103000Z
 DTEND:20270410T123000Z
 SUMMARY:Jongens C 1 thuis tegen Kratos '08 MC 1
@@ -543,8 +808,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:jc-1-opwarmen-2027-04-17t12-30-00-02-00-volevo-jc-1-kalinko-mc-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270417T094500Z
+DTEND:20270417T103000Z
+SUMMARY:Opwarmen Jongens C 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-1-2027-04-17t12-30-00-02-00-volevo-jc-1-kalinko-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270417T103000Z
 DTEND:20270417T123000Z
 SUMMARY:Jongens C 1 thuis tegen Kalinko MC 1
@@ -556,7 +833,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-beurt-2026-09-12t15-00-00-02-00-volevo-ds-4-kalinko-ds-2@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T130000Z
 DTEND:20260912T150000Z
 SUMMARY:Jongens C 1: tellen bij DS 4 tegen Kalinko DS 2
@@ -568,7 +845,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-beurt-2026-09-12t15-00-00-02-00-volevo-ma-2-inter-rijswijk-ma-1@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T130000Z
 DTEND:20260912T150000Z
 SUMMARY:Jongens C 1: tellen bij MA 2 tegen Inter Rijswijk MA 1
@@ -580,7 +857,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-beurt-2026-09-19t12-30-00-02-00-volevo-ma-3-kalinko-ma-1@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T103000Z
 DTEND:20260919T123000Z
 SUMMARY:Jongens C 1: tellen bij MA 3 tegen Kalinko MA 1
@@ -592,7 +869,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-beurt-2026-11-07t15-00-00-01-00-volevo-hs-1-ancora-rvv-hs-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T140000Z
 DTEND:20261107T160000Z
 SUMMARY:Jongens C 1: tellen bij HS 1 tegen Ancora RVV HS 1
@@ -604,7 +881,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jc-1-beurt-2026-11-21t15-00-00-01-00-volevo-hs-1-volley2b-hs-1@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T140000Z
 DTEND:20261121T160000Z
 SUMMARY:Jongens C 1: tellen bij HS 1 tegen Volley2B HS 1

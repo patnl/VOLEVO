@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:mc-6-heen-2027-01-30t15-00-00-01-00-velo-mc-3-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T130000Z
 DTEND:20270130T131500Z
 SUMMARY:Reistijd Meisjes C 6 naar Velo-hal
@@ -19,8 +19,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-01-30t15-00-00-01-00-velo-mc-3-volevo-mc-6@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20270130T131500Z
+DTEND:20270130T140000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-01-30t15-00-00-01-00-velo-mc-3-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T140000Z
 DTEND:20270130T160000Z
 SUMMARY:Meisjes C 6 uit tegen VELO MC 3
@@ -31,7 +43,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:mc-6-terug-2027-01-30t15-00-00-01-00-velo-mc-3-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T160000Z
 DTEND:20270130T161500Z
 SUMMARY:Reistijd Meisjes C 6 terug naar De Fluit
@@ -41,8 +53,20 @@ DESCRIPTION:Ongeveer 15 minuten (14 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-03-06t12-30-00-01-00-volevo-mc-6-zovoc-jc-3@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-03-06t12-30-00-01-00-volevo-mc-6-zovoc-jc-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Meisjes C 6 thuis tegen Zovoc JC 3
@@ -52,8 +76,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-03-13t12-30-00-01-00-volevo-mc-6-velo-mc-3@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T104500Z
+DTEND:20270313T113000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-03-13t12-30-00-01-00-volevo-mc-6-velo-mc-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T113000Z
 DTEND:20270313T133000Z
 SUMMARY:Meisjes C 6 thuis tegen VELO MC 3
@@ -64,7 +100,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:mc-6-heen-2027-03-19t19-00-00-01-00-zovoc-jc-3-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T171000Z
 DTEND:20270319T171500Z
 SUMMARY:Reistijd Meisjes C 6 naar De Limiet
@@ -75,8 +111,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-03-19t19-00-00-01-00-zovoc-jc-3-volevo-mc-6@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270319T171500Z
+DTEND:20270319T180000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-03-19t19-00-00-01-00-zovoc-jc-3-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T180000Z
 DTEND:20270319T200000Z
 SUMMARY:Meisjes C 6 uit tegen Zovoc JC 3
@@ -87,7 +135,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:mc-6-terug-2027-03-19t19-00-00-01-00-zovoc-jc-3-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T200000Z
 DTEND:20270319T200500Z
 SUMMARY:Reistijd Meisjes C 6 terug naar De Fluit
@@ -99,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mc-6-heen-2027-04-03t15-30-00-02-00-vvv-delta-mc-2-volevo-mc-6@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T123000Z
 DTEND:20270403T124500Z
 SUMMARY:Reistijd Meisjes C 6 naar Kerkpolder
@@ -110,8 +158,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-04-03t15-30-00-02-00-vvv-delta-mc-2-volevo-mc-6@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T124500Z
+DTEND:20270403T133000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-04-03t15-30-00-02-00-vvv-delta-mc-2-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T133000Z
 DTEND:20270403T153000Z
 SUMMARY:Meisjes C 6 uit tegen VVV Delta MC 2
@@ -123,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mc-6-terug-2027-04-03t15-30-00-02-00-vvv-delta-mc-2-volevo-mc-6@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T153000Z
 DTEND:20270403T154500Z
 SUMMARY:Reistijd Meisjes C 6 terug naar De Fluit
@@ -134,7 +194,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:mc-6-heen-2027-04-09t19-30-00-02-00-deo-xc-1-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270409T164000Z
 DTEND:20270409T164500Z
 SUMMARY:Reistijd Meisjes C 6 naar Jan Janssenhal
@@ -145,8 +205,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-04-09t19-30-00-02-00-deo-xc-1-volevo-mc-6@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270409T164500Z
+DTEND:20270409T173000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:Jan Janssenhal\, Sportparkweg 34\, 2631GA\, Nootdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-04-09t19-30-00-02-00-deo-xc-1-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270409T173000Z
 DTEND:20270409T193000Z
 SUMMARY:Meisjes C 6 uit tegen DEO XC 1
@@ -157,7 +229,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:mc-6-terug-2027-04-09t19-30-00-02-00-deo-xc-1-volevo-mc-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270409T193000Z
 DTEND:20270409T193500Z
 SUMMARY:Reistijd Meisjes C 6 terug naar De Fluit
@@ -167,8 +239,20 @@ DESCRIPTION:Ongeveer 5 minuten (7 km). Dit is een schatting\, zonder files
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-04-17t12-30-00-02-00-volevo-mc-6-vvv-delta-mc-2@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270417T094500Z
+DTEND:20270417T103000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-04-17t12-30-00-02-00-volevo-mc-6-vvv-delta-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270417T103000Z
 DTEND:20270417T123000Z
 SUMMARY:Meisjes C 6 thuis tegen VVV Delta MC 2
@@ -178,8 +262,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-6-opwarmen-2027-04-24t12-30-00-02-00-volevo-mc-6-deo-xc-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270424T094500Z
+DTEND:20270424T103000Z
+SUMMARY:Opwarmen Meisjes C 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-6-2027-04-24t12-30-00-02-00-volevo-mc-6-deo-xc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270424T103000Z
 DTEND:20270424T123000Z
 SUMMARY:Meisjes C 6 thuis tegen DEO XC 1

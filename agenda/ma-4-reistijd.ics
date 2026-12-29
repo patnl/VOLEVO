@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Meisjes A 4
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-09-12t12-30-00-02-00-volevo-ma-4-leython-dc-ma-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260912T094500Z
+DTEND:20260912T103000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-09-12t12-30-00-02-00-volevo-ma-4-leython-dc-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T103000Z
 DTEND:20260912T123000Z
 SUMMARY:Meisjes A 4 thuis tegen Leython DC MA 1
@@ -19,7 +31,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2026-09-19t10-30-00-02-00-vsts-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T071500Z
 DTEND:20260919T074500Z
 SUMMARY:Reistijd Meisjes A 4 naar De Sporthoeve
@@ -30,8 +42,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-09-19t10-30-00-02-00-vsts-ma-1-volevo-ma-4@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20260919T074500Z
+DTEND:20260919T083000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:De Sporthoeve\, Vromade 1\, 2411LG\, Bodegraven
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-09-19t10-30-00-02-00-vsts-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T083000Z
 DTEND:20260919T103000Z
 SUMMARY:Meisjes A 4 uit tegen VSTS MA 1
@@ -41,7 +65,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2026-09-19t10-30-00-02-00-vsts-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T103000Z
 DTEND:20260919T110000Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -53,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2026-09-26t14-30-00-02-00-kalinko-ma-1-volevo-ma-4@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260926T113500Z
 DTEND:20260926T114500Z
 SUMMARY:Reistijd Meisjes A 4 naar Houtrust sporthal
@@ -64,8 +88,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-09-26t14-30-00-02-00-kalinko-ma-1-volevo-ma-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260926T114500Z
+DTEND:20260926T123000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-09-26t14-30-00-02-00-kalinko-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260926T123000Z
 DTEND:20260926T143000Z
 SUMMARY:Meisjes A 4 uit tegen Kalinko MA 1
@@ -76,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2026-09-26t14-30-00-02-00-kalinko-ma-1-volevo-ma-4@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260926T143000Z
 DTEND:20260926T144000Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -86,8 +122,20 @@ DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-10-03t15-00-00-02-00-volevo-ma-4-volevo-ma-3@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20261003T121500Z
+DTEND:20261003T130000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-10-03t15-00-00-02-00-volevo-ma-4-volevo-ma-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T130000Z
 DTEND:20261003T150000Z
 SUMMARY:Meisjes A 4 thuis tegen VOLEVO MA 3
@@ -99,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2026-10-09t19-30-00-02-00-inter-rijswijk-ma-2-volevo-ma-4@vo
  levo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T163500Z
 DTEND:20261009T164500Z
 SUMMARY:Reistijd Meisjes A 4 naar De Altis
@@ -110,9 +158,21 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-10-09t19-30-00-02-00-inter-rijswijk-ma-2-volevo-ma-
+ 4@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261009T164500Z
+DTEND:20261009T173000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-10-09t19-30-00-02-00-inter-rijswijk-ma-2-volevo-ma-4@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T173000Z
 DTEND:20261009T193000Z
 SUMMARY:Meisjes A 4 uit tegen Inter Rijswijk MA 2
@@ -123,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2026-10-09t19-30-00-02-00-inter-rijswijk-ma-2-volevo-ma-4@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T193000Z
 DTEND:20261009T194000Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -133,9 +193,21 @@ DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-10-17t15-00-00-02-00-volevo-ma-4-inter-rijswijk-ma-
+ 2@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261017T121500Z
+DTEND:20261017T130000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-10-17t15-00-00-02-00-volevo-ma-4-inter-rijswijk-ma-2@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T130000Z
 DTEND:20261017T150000Z
 SUMMARY:Meisjes A 4 thuis tegen Inter Rijswijk MA 2
@@ -147,7 +219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2026-10-31t11-00-00-01-00-leython-dc-ma-1-volevo-ma-4@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T090000Z
 DTEND:20261031T091500Z
 SUMMARY:Reistijd Meisjes A 4 naar De Bloemerd
@@ -158,8 +230,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-10-31t11-00-00-01-00-leython-dc-ma-1-volevo-ma-4@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261031T091500Z
+DTEND:20261031T100000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-10-31t11-00-00-01-00-leython-dc-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T100000Z
 DTEND:20261031T120000Z
 SUMMARY:Meisjes A 4 uit tegen Leython DC MA 1
@@ -170,7 +254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2026-10-31t11-00-00-01-00-leython-dc-ma-1-volevo-ma-4@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T120000Z
 DTEND:20261031T121500Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -180,8 +264,20 @@ DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-11-07t15-00-00-01-00-volevo-ma-4-vsts-ma-1@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T131500Z
+DTEND:20261107T140000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-11-07t15-00-00-01-00-volevo-ma-4-vsts-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T140000Z
 DTEND:20261107T160000Z
 SUMMARY:Meisjes A 4 thuis tegen VSTS MA 1
@@ -191,8 +287,20 @@ DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-11-21t12-30-00-01-00-volevo-ma-3-volevo-ma-4@volevo
+ .app
+DTSTAMP:20261229T122946Z
+DTSTART:20261121T104500Z
+DTEND:20261121T113000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-11-21t12-30-00-01-00-volevo-ma-3-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T113000Z
 DTEND:20261121T133000Z
 SUMMARY:Meisjes A 4 uit tegen VOLEVO MA 3
@@ -202,8 +310,20 @@ DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2026-12-12t15-00-00-01-00-volevo-ma-4-kalinko-ma-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T131500Z
+DTEND:20261212T140000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2026-12-12t15-00-00-01-00-volevo-ma-4-kalinko-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T140000Z
 DTEND:20261212T160000Z
 SUMMARY:Meisjes A 4 thuis tegen Kalinko MA 1
@@ -213,8 +333,20 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-01-23t12-30-00-01-00-volevo-ma-4-netwerk-ma-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270123T104500Z
+DTEND:20270123T113000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-01-23t12-30-00-01-00-volevo-ma-4-netwerk-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270123T113000Z
 DTEND:20270123T133000Z
 SUMMARY:Meisjes A 4 thuis tegen Netwerk MA 1
@@ -226,7 +358,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2027-01-29t19-00-00-01-00-ancora-rvv-ma-1-volevo-ma-4@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270129T170000Z
 DTEND:20270129T171500Z
 SUMMARY:Reistijd Meisjes A 4 naar Boorsmazaal
@@ -237,8 +369,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-01-29t19-00-00-01-00-ancora-rvv-ma-1-volevo-ma-4@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270129T171500Z
+DTEND:20270129T180000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-01-29t19-00-00-01-00-ancora-rvv-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270129T180000Z
 DTEND:20270129T200000Z
 SUMMARY:Meisjes A 4 uit tegen Ancora RVV MA 1
@@ -250,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2027-01-29t19-00-00-01-00-ancora-rvv-ma-1-volevo-ma-4@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270129T200000Z
 DTEND:20270129T201500Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -262,7 +406,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2027-02-13t16-30-00-01-00-inter-rijswijk-ma-4-volevo-ma-4@vo
  levo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270213T143500Z
 DTEND:20270213T144500Z
 SUMMARY:Reistijd Meisjes A 4 naar De Altis
@@ -273,9 +417,21 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-02-13t16-30-00-01-00-inter-rijswijk-ma-4-volevo-ma-
+ 4@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270213T144500Z
+DTEND:20270213T153000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-02-13t16-30-00-01-00-inter-rijswijk-ma-4-volevo-ma-4@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270213T153000Z
 DTEND:20270213T173000Z
 SUMMARY:Meisjes A 4 uit tegen Inter Rijswijk MA 4
@@ -287,7 +443,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2027-02-13t16-30-00-01-00-inter-rijswijk-ma-4-volevo-ma-4@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270213T173000Z
 DTEND:20270213T174000Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -298,7 +454,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2027-02-20t16-00-00-01-00-monza-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270220T135500Z
 DTEND:20270220T141500Z
 SUMMARY:Reistijd Meisjes A 4 naar De Wielepet
@@ -309,8 +465,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-02-20t16-00-00-01-00-monza-ma-1-volevo-ma-4@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270220T141500Z
+DTEND:20270220T150000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:De Wielepet\, Heijdseweg 9\, 2681VN\, Monster
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-02-20t16-00-00-01-00-monza-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
 SUMMARY:Meisjes A 4 uit tegen Monza MA 1
@@ -321,7 +489,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2027-02-20t16-00-00-01-00-monza-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270220T170000Z
 DTEND:20270220T172000Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -331,9 +499,21 @@ DESCRIPTION:Ongeveer 20 minuten (22 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-03-06t12-30-00-01-00-volevo-ma-4-inter-rijswijk-ma-
+ 4@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-03-06t12-30-00-01-00-volevo-ma-4-inter-rijswijk-ma-4@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Meisjes A 4 thuis tegen Inter Rijswijk MA 4
@@ -345,7 +525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2027-03-13t16-30-00-01-00-kalinko-ma-3-volevo-ma-4@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T143500Z
 DTEND:20270313T144500Z
 SUMMARY:Reistijd Meisjes A 4 naar Houtrust sporthal
@@ -356,8 +536,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-03-13t16-30-00-01-00-kalinko-ma-3-volevo-ma-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T144500Z
+DTEND:20270313T153000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-03-13t16-30-00-01-00-kalinko-ma-3-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T153000Z
 DTEND:20270313T173000Z
 SUMMARY:Meisjes A 4 uit tegen Kalinko MA 3
@@ -369,7 +561,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2027-03-13t16-30-00-01-00-kalinko-ma-3-volevo-ma-4@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T173000Z
 DTEND:20270313T174000Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -379,8 +571,20 @@ DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-03-19t19-00-00-01-00-volevo-ma-4-ancora-rvv-ma-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270319T171500Z
+DTEND:20270319T180000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-03-19t19-00-00-01-00-volevo-ma-4-ancora-rvv-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T180000Z
 DTEND:20270319T200000Z
 SUMMARY:Meisjes A 4 thuis tegen Ancora RVV MA 1
@@ -390,8 +594,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-04-03t12-30-00-02-00-volevo-ma-4-kalinko-ma-3@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T094500Z
+DTEND:20270403T103000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-04-03t12-30-00-02-00-volevo-ma-4-kalinko-ma-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T103000Z
 DTEND:20270403T123000Z
 SUMMARY:Meisjes A 4 thuis tegen Kalinko MA 3
@@ -403,7 +619,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-heen-2027-04-16t21-15-00-02-00-netwerk-ma-1-volevo-ma-4@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270416T182000Z
 DTEND:20270416T183000Z
 SUMMARY:Reistijd Meisjes A 4 naar Viergang
@@ -414,8 +630,20 @@ DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-04-16t21-15-00-02-00-netwerk-ma-1-volevo-ma-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270416T183000Z
+DTEND:20270416T191500Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-04-16t21-15-00-02-00-netwerk-ma-1-volevo-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270416T191500Z
 DTEND:20270416T211500Z
 SUMMARY:Meisjes A 4 uit tegen Netwerk MA 1
@@ -427,7 +655,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-terug-2027-04-16t21-15-00-02-00-netwerk-ma-1-volevo-ma-4@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270416T211500Z
 DTEND:20270416T212500Z
 SUMMARY:Reistijd Meisjes A 4 terug naar De Fluit
@@ -437,8 +665,20 @@ DESCRIPTION:Ongeveer 10 minuten (10 km). Dit is een schatting\, zonder fil
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-4-opwarmen-2027-04-24t12-30-00-02-00-volevo-ma-4-monza-ma-1@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270424T094500Z
+DTEND:20270424T103000Z
+SUMMARY:Opwarmen Meisjes A 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-4-2027-04-24t12-30-00-02-00-volevo-ma-4-monza-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270424T103000Z
 DTEND:20270424T123000Z
 SUMMARY:Meisjes A 4 thuis tegen Monza MA 1
@@ -450,7 +690,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-beurt-2026-10-03t17-30-00-02-00-volevo-ma-5-netwerk-ma-1@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T153000Z
 DTEND:20261003T173000Z
 SUMMARY:Meisjes A 4: tellen bij MA 5 tegen Netwerk MA 1
@@ -462,7 +702,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-beurt-2026-10-17t12-30-00-02-00-volevo-mc-5-ancora-rvv-mc-3@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T103000Z
 DTEND:20261017T123000Z
 SUMMARY:Meisjes A 4: fluiten bij MC 5 tegen Ancora RVV MC 3
@@ -474,7 +714,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-beurt-2026-11-07t12-30-00-01-00-volevo-ma-5-kalinko-ma-3@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T113000Z
 DTEND:20261107T133000Z
 SUMMARY:Meisjes A 4: tellen bij MA 5 tegen Kalinko MA 3
@@ -485,7 +725,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-beurt-2026-11-07t12-30-00-01-00-volevo-mc-3-velo-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T113000Z
 DTEND:20261107T133000Z
 SUMMARY:Meisjes A 4: fluiten bij MC 3 tegen VELO MC 1
@@ -497,7 +737,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-beurt-2026-12-12t12-30-00-01-00-volevo-ma-5-inter-rijswijk-ma-4@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T113000Z
 DTEND:20261212T133000Z
 SUMMARY:Meisjes A 4: tellen bij MA 5 tegen Inter Rijswijk MA 4
@@ -508,7 +748,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-4-beurt-2026-12-12t12-30-00-01-00-volevo-mc-3-monza-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T113000Z
 DTEND:20261212T133000Z
 SUMMARY:Meisjes A 4: fluiten bij MC 3 tegen Monza MC 1

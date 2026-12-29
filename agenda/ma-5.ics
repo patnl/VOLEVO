@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Meisjes A 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-09-11t19-30-00-02-00-netwerk-ma-1-volevo-ma-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260911T164500Z
+DTEND:20260911T173000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-09-11t19-30-00-02-00-netwerk-ma-1-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260911T173000Z
 DTEND:20260911T193000Z
 SUMMARY:Meisjes A 5 uit tegen Netwerk MA 1
@@ -17,8 +29,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-09-19t15-00-00-02-00-volevo-ma-5-wvv-ma-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20260919T121500Z
+DTEND:20260919T130000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-09-19t15-00-00-02-00-volevo-ma-5-wvv-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Meisjes A 5 thuis tegen WVV MA 1
@@ -28,8 +52,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-09-25t21-00-00-02-00-deo-ma-1-volevo-ma-5@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20260925T181500Z
+DTEND:20260925T190000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Jan Janssenhal\, Sportparkweg 34\, 2631GA\, Nootdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-09-25t21-00-00-02-00-deo-ma-1-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T190000Z
 DTEND:20260925T210000Z
 SUMMARY:Meisjes A 5 uit tegen DEO MA 1
@@ -38,8 +74,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-10-03t17-30-00-02-00-volevo-ma-5-netwerk-ma-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261003T144500Z
+DTEND:20261003T153000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-10-03t17-30-00-02-00-volevo-ma-5-netwerk-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T153000Z
 DTEND:20261003T173000Z
 SUMMARY:Meisjes A 5 thuis tegen Netwerk MA 1
@@ -49,8 +97,20 @@ DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-10-17t12-30-00-02-00-volevo-ma-5-deo-ma-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261017T094500Z
+DTEND:20261017T103000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-10-17t12-30-00-02-00-volevo-ma-5-deo-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T103000Z
 DTEND:20261017T123000Z
 SUMMARY:Meisjes A 5 thuis tegen DEO MA 1
@@ -60,8 +120,20 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-10-31t14-30-00-01-00-kalinko-ma-3-volevo-ma-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261031T124500Z
+DTEND:20261031T133000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-10-31t14-30-00-01-00-kalinko-ma-3-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T133000Z
 DTEND:20261031T153000Z
 SUMMARY:Meisjes A 5 uit tegen Kalinko MA 3
@@ -70,8 +142,20 @@ DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-11-07t12-30-00-01-00-volevo-ma-5-kalinko-ma-3@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T104500Z
+DTEND:20261107T113000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-11-07t12-30-00-01-00-volevo-ma-5-kalinko-ma-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T113000Z
 DTEND:20261107T133000Z
 SUMMARY:Meisjes A 5 thuis tegen Kalinko MA 3
@@ -81,8 +165,20 @@ DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-11-13t19-15-00-01-00-wvv-ma-1-volevo-ma-5@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261113T173000Z
+DTEND:20261113T181500Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:De Duinpan\, Dr. Mansveltkade 11\, 2242TZ\, Wassenaar
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-11-13t19-15-00-01-00-wvv-ma-1-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T181500Z
 DTEND:20261113T201500Z
 SUMMARY:Meisjes A 5 uit tegen WVV MA 1
@@ -91,9 +187,21 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-11-21t12-00-00-01-00-inter-rijswijk-ma-4-volevo-ma-
+ 5@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261121T101500Z
+DTEND:20261121T110000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-11-21t12-00-00-01-00-inter-rijswijk-ma-4-volevo-ma-5@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T110000Z
 DTEND:20261121T130000Z
 SUMMARY:Meisjes A 5 uit tegen Inter Rijswijk MA 4
@@ -102,9 +210,21 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2026-12-12t12-30-00-01-00-volevo-ma-5-inter-rijswijk-ma-
+ 4@volevo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T104500Z
+DTEND:20261212T113000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2026-12-12t12-30-00-01-00-volevo-ma-5-inter-rijswijk-ma-4@volevo.
  app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T113000Z
 DTEND:20261212T133000Z
 SUMMARY:Meisjes A 5 thuis tegen Inter Rijswijk MA 4
@@ -114,8 +234,20 @@ DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-01-15t19-30-00-01-00-netwerk-ma-2-volevo-ma-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270115T174500Z
+DTEND:20270115T183000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-01-15t19-30-00-01-00-netwerk-ma-2-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270115T183000Z
 DTEND:20270115T203000Z
 SUMMARY:Meisjes A 5 uit tegen Netwerk MA 2
@@ -126,7 +258,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-5-2027-01-23t00-00-00-01-00-kratos-08-ma-1-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Meisjes A 5 uit tegen Kratos '08 MA 1
@@ -137,8 +269,20 @@ DESCRIPTION:Veld H1\nDe aanvangstijd is nog niet bekend.\nDit staat bij Ne
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-01-30t12-30-00-01-00-volevo-ma-5-novo-ma-2@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20270130T104500Z
+DTEND:20270130T113000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-01-30t12-30-00-01-00-volevo-ma-5-novo-ma-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270130T113000Z
 DTEND:20270130T133000Z
 SUMMARY:Meisjes A 5 thuis tegen NOVO MA 2
@@ -148,8 +292,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-02-06t12-30-00-01-00-kalinko-ma-4-volevo-ma-5@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270206T104500Z
+DTEND:20270206T113000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-02-06t12-30-00-01-00-kalinko-ma-4-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270206T113000Z
 DTEND:20270206T133000Z
 SUMMARY:Meisjes A 5 uit tegen Kalinko MA 4
@@ -159,8 +315,20 @@ DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-02-17t19-00-00-01-00-novo-ma-2-volevo-ma-5@volevo.a
+ pp
+DTSTAMP:20261229T122946Z
+DTSTART:20270217T171500Z
+DTEND:20270217T180000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sportpark Duinwetering\, Duinwetering 105\, 2203HM\, Noordwijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-02-17t19-00-00-01-00-novo-ma-2-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270217T180000Z
 DTEND:20270217T200000Z
 SUMMARY:Meisjes A 5 uit tegen NOVO MA 2
@@ -170,8 +338,20 @@ DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-03-06t12-30-00-01-00-volevo-ma-5-kalinko-ma-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-03-06t12-30-00-01-00-volevo-ma-5-kalinko-ma-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Meisjes A 5 thuis tegen Kalinko MA 4
@@ -181,8 +361,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-03-13t12-30-00-01-00-volevo-ma-5-netwerk-ma-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T104500Z
+DTEND:20270313T113000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-03-13t12-30-00-01-00-volevo-ma-5-netwerk-ma-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T113000Z
 DTEND:20270313T133000Z
 SUMMARY:Meisjes A 5 thuis tegen Netwerk MA 2
@@ -192,8 +384,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-03-19t19-30-00-01-00-deo-ma-1-volevo-ma-5@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270319T174500Z
+DTEND:20270319T183000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Jan Janssenhal\, Sportparkweg 34\, 2631GA\, Nootdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-03-19t19-30-00-01-00-deo-ma-1-volevo-ma-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T183000Z
 DTEND:20270319T203000Z
 SUMMARY:Meisjes A 5 uit tegen DEO MA 1
@@ -203,8 +407,20 @@ DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-04-03t12-30-00-02-00-volevo-ma-5-deo-ma-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T094500Z
+DTEND:20270403T103000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-04-03t12-30-00-02-00-volevo-ma-5-deo-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T103000Z
 DTEND:20270403T123000Z
 SUMMARY:Meisjes A 5 thuis tegen DEO MA 1
@@ -214,8 +430,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ma-5-opwarmen-2027-04-10t12-30-00-02-00-volevo-ma-5-kratos-08-ma-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270410T094500Z
+DTEND:20270410T103000Z
+SUMMARY:Opwarmen Meisjes A 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ma-5-2027-04-10t12-30-00-02-00-volevo-ma-5-kratos-08-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270410T103000Z
 DTEND:20270410T123000Z
 SUMMARY:Meisjes A 5 thuis tegen Kratos '08 MA 1
@@ -226,7 +454,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-5-beurt-2026-09-19t12-30-00-02-00-volevo-ja-1-zvh-ja-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T103000Z
 DTEND:20260919T123000Z
 SUMMARY:Meisjes A 5: tellen bij JA 1 tegen ZVH JA 2
@@ -238,7 +466,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-5-beurt-2026-09-19t17-30-00-02-00-volevo-ds-1-van-rhijn-bouw-leytho
  n-dc-ds-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T153000Z
 DTEND:20260919T173000Z
 SUMMARY:Meisjes A 5: tellen bij DS 1 tegen Van Rhijn Bouw Leython DC DS 2
@@ -249,7 +477,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-5-beurt-2026-10-03t15-00-00-02-00-volevo-ds-2-us-ds-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T130000Z
 DTEND:20261003T150000Z
 SUMMARY:Meisjes A 5: tellen bij DS 2 tegen US DS 3
@@ -261,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-5-beurt-2026-10-03t15-00-00-02-00-volevo-hs-1-next-volley-dordrecht
  -hs-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261003T130000Z
 DTEND:20261003T150000Z
 SUMMARY:Meisjes A 5: tellen bij HS 1 tegen Next Volley Dordrecht HS 2
@@ -272,7 +500,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-5-beurt-2026-11-07t15-00-00-01-00-volevo-ma-4-vsts-ma-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T140000Z
 DTEND:20261107T160000Z
 SUMMARY:Meisjes A 5: tellen bij MA 4 tegen VSTS MA 1

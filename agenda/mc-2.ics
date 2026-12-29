@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Meisjes C 2
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-09-12t14-30-00-02-00-kalinko-mc-2-volevo-mc-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260912T114500Z
+DTEND:20260912T123000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-09-12t14-30-00-02-00-kalinko-mc-2-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T123000Z
 DTEND:20260912T143000Z
 SUMMARY:Meisjes C 2 uit tegen Kalinko MC 2
@@ -17,8 +29,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-09-19t15-00-00-02-00-volevo-mc-2-ancora-rvv-jc-1@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260919T121500Z
+DTEND:20260919T130000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-09-19t15-00-00-02-00-volevo-mc-2-ancora-rvv-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260919T130000Z
 DTEND:20260919T150000Z
 SUMMARY:Meisjes C 2 thuis tegen Ancora RVV JC 1
@@ -28,8 +52,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-09-26t12-15-00-02-00-zvh-jc-1-volevo-mc-2@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20260926T093000Z
+DTEND:20260926T101500Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-09-26t12-15-00-02-00-zvh-jc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260926T101500Z
 DTEND:20260926T121500Z
 SUMMARY:Meisjes C 2 uit tegen ZVH JC 1
@@ -38,8 +74,20 @@ DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-10-31t15-00-00-01-00-volevo-mc-2-zovoc-jc-1@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261031T131500Z
+DTEND:20261031T140000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-10-31t15-00-00-01-00-volevo-mc-2-zovoc-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T140000Z
 DTEND:20261031T160000Z
 SUMMARY:Meisjes C 2 thuis tegen Zovoc JC 1
@@ -49,8 +97,20 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-11-07t10-45-00-01-00-ancora-rvv-jc-1-volevo-mc-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T090000Z
+DTEND:20261107T094500Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-11-07t10-45-00-01-00-ancora-rvv-jc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T094500Z
 DTEND:20261107T114500Z
 SUMMARY:Meisjes C 2 uit tegen Ancora RVV JC 1
@@ -59,8 +119,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-11-13t19-00-00-01-00-volevo-mc-2-leython-dc-mc-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261113T171500Z
+DTEND:20261113T180000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-11-13t19-00-00-01-00-volevo-mc-2-leython-dc-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T180000Z
 DTEND:20261113T200000Z
 SUMMARY:Meisjes C 2 thuis tegen Leython DC MC 2
@@ -70,8 +142,20 @@ DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-11-19t18-00-00-01-00-volevo-mc-2-zvh-jc-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261119T161500Z
+DTEND:20261119T170000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-11-19t18-00-00-01-00-volevo-mc-2-zvh-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261119T170000Z
 DTEND:20261119T190000Z
 SUMMARY:Meisjes C 2 thuis tegen ZVH JC 1
@@ -81,8 +165,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-11-21t15-00-00-01-00-volevo-mc-2-kalinko-mc-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261121T131500Z
+DTEND:20261121T140000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-11-21t15-00-00-01-00-volevo-mc-2-kalinko-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T140000Z
 DTEND:20261121T160000Z
 SUMMARY:Meisjes C 2 thuis tegen Kalinko MC 2
@@ -92,8 +188,20 @@ DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-11-28t09-00-00-01-00-leython-dc-mc-2-volevo-mc-2@vo
+ levo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261128T071500Z
+DTEND:20261128T080000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-11-28t09-00-00-01-00-leython-dc-mc-2-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261128T080000Z
 DTEND:20261128T100000Z
 SUMMARY:Meisjes C 2 uit tegen Leython DC MC 2
@@ -102,8 +210,20 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2026-12-12t16-00-00-01-00-zovoc-jc-1-volevo-mc-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T141500Z
+DTEND:20261212T150000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2026-12-12t16-00-00-01-00-zovoc-jc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 SUMMARY:Meisjes C 2 uit tegen Zovoc JC 1
@@ -112,8 +232,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-01-23t12-30-00-01-00-volevo-mc-2-vvv-delta-jc-1@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270123T104500Z
+DTEND:20270123T113000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-01-23t12-30-00-01-00-volevo-mc-2-vvv-delta-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270123T113000Z
 DTEND:20270123T133000Z
 SUMMARY:Meisjes C 2 thuis tegen VVV Delta JC 1
@@ -123,8 +255,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-01-29t19-30-00-01-00-netwerk-mc-1-volevo-mc-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270129T174500Z
+DTEND:20270129T183000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-01-29t19-30-00-01-00-netwerk-mc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270129T183000Z
 DTEND:20270129T203000Z
 SUMMARY:Meisjes C 2 uit tegen Netwerk MC 1
@@ -134,8 +278,20 @@ DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-02-06t16-30-00-01-00-kalinko-jc-1-volevo-mc-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270206T144500Z
+DTEND:20270206T153000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-02-06t16-30-00-01-00-kalinko-jc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270206T153000Z
 DTEND:20270206T173000Z
 SUMMARY:Meisjes C 2 uit tegen Kalinko JC 1
@@ -145,8 +301,20 @@ DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-03-06t12-30-00-01-00-volevo-mc-2-kalinko-jc-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270306T104500Z
+DTEND:20270306T113000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-03-06t12-30-00-01-00-volevo-mc-2-kalinko-jc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270306T113000Z
 DTEND:20270306T133000Z
 SUMMARY:Meisjes C 2 thuis tegen Kalinko JC 1
@@ -156,8 +324,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-03-13t14-15-00-01-00-zvh-mc-1-volevo-mc-2@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270313T123000Z
+DTEND:20270313T131500Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-03-13t14-15-00-01-00-zvh-mc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270313T131500Z
 DTEND:20270313T151500Z
 SUMMARY:Meisjes C 2 uit tegen ZVH MC 1
@@ -167,8 +347,20 @@ DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-03-19t19-00-00-01-00-volevo-mc-2-netwerk-mc-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270319T171500Z
+DTEND:20270319T180000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-03-19t19-00-00-01-00-volevo-mc-2-netwerk-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T180000Z
 DTEND:20270319T200000Z
 SUMMARY:Meisjes C 2 thuis tegen Netwerk MC 1
@@ -178,8 +370,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-04-03t18-00-00-02-00-zovoc-mc-1-volevo-mc-2@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T151500Z
+DTEND:20270403T160000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-04-03t18-00-00-02-00-zovoc-mc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T160000Z
 DTEND:20270403T180000Z
 SUMMARY:Meisjes C 2 uit tegen Zovoc MC 1
@@ -189,8 +393,20 @@ DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-04-09t19-00-00-02-00-volevo-mc-2-zvh-mc-1@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270409T161500Z
+DTEND:20270409T170000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-04-09t19-00-00-02-00-volevo-mc-2-zvh-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270409T170000Z
 DTEND:20270409T190000Z
 SUMMARY:Meisjes C 2 thuis tegen ZVH MC 1
@@ -200,8 +416,20 @@ DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-04-17t15-30-00-02-00-vvv-delta-jc-1-volevo-mc-2@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270417T124500Z
+DTEND:20270417T133000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-04-17t15-30-00-02-00-vvv-delta-jc-1-volevo-mc-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270417T133000Z
 DTEND:20270417T153000Z
 SUMMARY:Meisjes C 2 uit tegen VVV Delta JC 1
@@ -211,8 +439,20 @@ DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-2-opwarmen-2027-04-24t12-30-00-02-00-volevo-mc-2-zovoc-mc-1@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270424T094500Z
+DTEND:20270424T103000Z
+SUMMARY:Opwarmen Meisjes C 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:mc-2-2027-04-24t12-30-00-02-00-volevo-mc-2-zovoc-mc-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270424T103000Z
 DTEND:20270424T123000Z
 SUMMARY:Meisjes C 2 thuis tegen Zovoc MC 1
@@ -223,7 +463,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:mc-2-beurt-2026-10-31t12-30-00-01-00-volevo-ds-4-zovoc-ds-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T113000Z
 DTEND:20261031T133000Z
 SUMMARY:Meisjes C 2: tellen bij DS 4 tegen Zovoc DS 2
@@ -235,7 +475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mc-2-beurt-2026-10-31t17-30-00-01-00-volevo-ds-1-vc-wik-groot-ammers-d
  s-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261031T163000Z
 DTEND:20261031T183000Z
 SUMMARY:Meisjes C 2: tellen bij DS 1 tegen VC WIK Groot-Ammers DS 1
@@ -247,7 +487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mc-2-beurt-2026-11-21t12-30-00-01-00-volevo-ma-3-volevo-ma-4@volevo.ap
  p
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T113000Z
 DTEND:20261121T133000Z
 SUMMARY:Meisjes C 2: tellen bij MA 3 tegen MA 4
@@ -259,7 +499,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mc-2-beurt-2026-11-21t17-30-00-01-00-volevo-ja-1-kalinko-ja-2@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T163000Z
 DTEND:20261121T183000Z
 SUMMARY:Meisjes C 2: tellen bij JA 1 tegen Kalinko JA 2

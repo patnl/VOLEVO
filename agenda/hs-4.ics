@@ -7,8 +7,20 @@ X-WR-CALNAME:VOLEVO Heren 4
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-09-25t21-00-00-02-00-volevo-hs-4-jupiter-hs-2@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20260925T181500Z
+DTEND:20260925T190000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-09-25t21-00-00-02-00-volevo-hs-4-jupiter-hs-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T190000Z
 DTEND:20260925T210000Z
 SUMMARY:Heren 4 thuis tegen Jupiter HS 2
@@ -18,8 +30,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-10-02t21-15-00-02-00-netwerk-hs-1-volevo-hs-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261002T183000Z
+DTEND:20261002T191500Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-10-02t21-15-00-02-00-netwerk-hs-1-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261002T191500Z
 DTEND:20261002T211500Z
 SUMMARY:Heren 4 uit tegen Netwerk HS 1
@@ -28,8 +52,20 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-10-09t19-00-00-02-00-volevo-hs-4-punch-hs-5@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261009T161500Z
+DTEND:20261009T170000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-10-09t19-00-00-02-00-volevo-hs-4-punch-hs-5@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T170000Z
 DTEND:20261009T190000Z
 SUMMARY:Heren 4 thuis tegen Punch HS 5
@@ -39,8 +75,20 @@ DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-10-30t21-00-00-01-00-kalinko-hs-6-volevo-hs-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261030T191500Z
+DTEND:20261030T200000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-10-30t21-00-00-01-00-kalinko-hs-6-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261030T200000Z
 DTEND:20261030T220000Z
 SUMMARY:Heren 4 uit tegen Kalinko HS 6
@@ -49,8 +97,20 @@ DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-11-07t17-00-00-01-00-kratos-08-hs-6-volevo-hs-4@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261107T151500Z
+DTEND:20261107T160000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-11-07t17-00-00-01-00-kratos-08-hs-6-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261107T160000Z
 DTEND:20261107T180000Z
 SUMMARY:Heren 4 uit tegen Kratos '08 HS 6
@@ -59,8 +119,20 @@ DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-11-13t19-00-00-01-00-volevo-hs-4-vvv-delta-hs-4@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20261113T171500Z
+DTEND:20261113T180000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-11-13t19-00-00-01-00-volevo-hs-4-vvv-delta-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T180000Z
 DTEND:20261113T200000Z
 SUMMARY:Heren 4 thuis tegen VVV Delta HS 4
@@ -70,8 +142,20 @@ DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-11-21t18-00-00-01-00-zovoc-hs-4-volevo-hs-4@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20261121T161500Z
+DTEND:20261121T170000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-11-21t18-00-00-01-00-zovoc-hs-4-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261121T170000Z
 DTEND:20261121T190000Z
 SUMMARY:Heren 4 uit tegen Zovoc HS 4
@@ -80,8 +164,20 @@ DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-12-12t16-15-00-01-00-zvh-hs-3-volevo-hs-4@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261212T143000Z
+DTEND:20261212T151500Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-12-12t16-15-00-01-00-zvh-hs-3-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261212T151500Z
 DTEND:20261212T171500Z
 SUMMARY:Heren 4 uit tegen ZVH HS 3
@@ -90,8 +186,20 @@ DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2026-12-17t21-00-00-01-00-volevo-hs-4-vch-hs-2@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20261217T191500Z
+DTEND:20261217T200000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2026-12-17t21-00-00-01-00-volevo-hs-4-vch-hs-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:Heren 4 thuis tegen VCH HS 2
@@ -101,8 +209,20 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-01-15t19-00-00-01-00-volevo-hs-4-netwerk-hs-1@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270115T171500Z
+DTEND:20270115T180000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-01-15t19-00-00-01-00-volevo-hs-4-netwerk-hs-1@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270115T180000Z
 DTEND:20270115T200000Z
 SUMMARY:Heren 4 thuis tegen Netwerk HS 1
@@ -112,8 +232,20 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-02-05t19-00-00-01-00-volevo-hs-4-kalinko-hs-6@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270205T171500Z
+DTEND:20270205T180000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-02-05t19-00-00-01-00-volevo-hs-4-kalinko-hs-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270205T180000Z
 DTEND:20270205T200000Z
 SUMMARY:Heren 4 thuis tegen Kalinko HS 6
@@ -123,8 +255,20 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-02-27t12-00-00-01-00-punch-hs-5-volevo-hs-4@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270227T101500Z
+DTEND:20270227T110000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:TU-Sportcentrum\, Mekelweg 8\, 2628CD\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-02-27t12-00-00-01-00-punch-hs-5-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270227T110000Z
 DTEND:20270227T130000Z
 SUMMARY:Heren 4 uit tegen Punch HS 5
@@ -133,8 +277,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-03-04t21-00-00-01-00-volevo-hs-4-kratos-08-hs-6@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270304T191500Z
+DTEND:20270304T200000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-03-04t21-00-00-01-00-volevo-hs-4-kratos-08-hs-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270304T200000Z
 DTEND:20270304T220000Z
 SUMMARY:Heren 4 thuis tegen Kratos '08 HS 6
@@ -144,8 +300,20 @@ DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-03-12t21-30-00-01-00-vvv-delta-hs-4-volevo-hs-4@vol
+ evo.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270312T194500Z
+DTEND:20270312T203000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-03-12t21-30-00-01-00-vvv-delta-hs-4-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270312T203000Z
 DTEND:20270312T223000Z
 SUMMARY:Heren 4 uit tegen VVV Delta HS 4
@@ -154,8 +322,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-03-19t21-00-00-01-00-volevo-hs-4-zovoc-hs-4@volevo.
+ app
+DTSTAMP:20261229T122946Z
+DTSTART:20270319T191500Z
+DTEND:20270319T200000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-03-19t21-00-00-01-00-volevo-hs-4-zovoc-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270319T200000Z
 DTEND:20270319T220000Z
 SUMMARY:Heren 4 thuis tegen Zovoc HS 4
@@ -165,8 +345,20 @@ DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-04-03t14-30-00-02-00-vch-hs-2-volevo-hs-4@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270403T114500Z
+DTEND:20270403T123000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Concordia\, Concordiaplein 1\, 2851VV\, Haastrecht
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-04-03t14-30-00-02-00-vch-hs-2-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270403T123000Z
 DTEND:20270403T143000Z
 SUMMARY:Heren 4 uit tegen VCH HS 2
@@ -175,8 +367,20 @@ DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-04-09t21-00-00-02-00-volevo-hs-4-zvh-hs-3@volevo.ap
+ p
+DTSTAMP:20261229T122946Z
+DTSTART:20270409T181500Z
+DTEND:20270409T190000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-04-09t21-00-00-02-00-volevo-hs-4-zvh-hs-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270409T190000Z
 DTEND:20270409T210000Z
 SUMMARY:Heren 4 thuis tegen ZVH HS 3
@@ -186,8 +390,20 @@ DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hs-4-opwarmen-2027-04-17t16-00-00-02-00-jupiter-hs-2-volevo-hs-4@volev
+ o.app
+DTSTAMP:20261229T122946Z
+DTSTART:20270417T131500Z
+DTEND:20270417T140000Z
+SUMMARY:Opwarmen Heren 4
+LOCATION:De Noort Syde\, Touwslag 1\, 3421JH\, Oudewater
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hs-4-2027-04-17t16-00-00-02-00-jupiter-hs-2-volevo-hs-4@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20270417T140000Z
 DTEND:20270417T160000Z
 SUMMARY:Heren 4 uit tegen Jupiter HS 2
@@ -198,7 +414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-09-12t12-30-00-02-00-volevo-ma-6-vvv-delta-ma-1@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260912T103000Z
 DTEND:20260912T123000Z
 SUMMARY:Heren 4: fluiten bij MA 6 tegen VVV Delta MA 1
@@ -209,7 +425,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-09-25t19-00-00-02-00-volevo-ds-5-skc-ds-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T170000Z
 DTEND:20260925T190000Z
 SUMMARY:Heren 4: fluiten bij DS 5 tegen SKC DS 6
@@ -221,7 +437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-09-25t19-00-00-02-00-volevo-ds-6-kalinko-ds-7@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T170000Z
 DTEND:20260925T190000Z
 SUMMARY:Heren 4: fluiten bij DS 6 tegen Kalinko DS 7
@@ -232,7 +448,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-09-25t19-00-00-02-00-volevo-hs-5-punch-hs-6@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20260925T170000Z
 DTEND:20260925T190000Z
 SUMMARY:Heren 4: fluiten bij HS 5 tegen Punch HS 6
@@ -243,7 +459,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-10-09t21-00-00-02-00-volevo-hs-5-skc-hs-2@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261009T190000Z
 DTEND:20261009T210000Z
 SUMMARY:Heren 4: fluiten bij HS 5 tegen SKC HS 2
@@ -255,7 +471,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-10-15t21-00-00-02-00-volevo-ds-7-sovicos-ds-5@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261015T190000Z
 DTEND:20261015T210000Z
 SUMMARY:Heren 4: fluiten bij DS 7 tegen Sovicos DS 5
@@ -267,7 +483,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-10-17t15-00-00-02-00-volevo-ma-4-inter-rijswijk-ma-2@v
  olevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261017T130000Z
 DTEND:20261017T150000Z
 SUMMARY:Heren 4: fluiten bij MA 4 tegen Inter Rijswijk MA 2
@@ -279,7 +495,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-11-12t19-30-00-01-00-volevo-mb-1-ancora-rvv-mb-1@volev
  o.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261112T183000Z
 DTEND:20261112T203000Z
 SUMMARY:Heren 4: fluiten bij MB 1 tegen Ancora RVV MB 1
@@ -291,7 +507,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-11-13t21-00-00-01-00-volevo-ds-5-kalinko-ds-5@volevo.a
  pp
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T200000Z
 DTEND:20261113T220000Z
 SUMMARY:Heren 4: fluiten bij DS 5 tegen Kalinko DS 5
@@ -303,7 +519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-11-13t21-00-00-01-00-volevo-ds-8-pqv-westland-data-gia
  nts-ds-3@volevo.app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T200000Z
 DTEND:20261113T220000Z
 SUMMARY:Heren 4: fluiten en tellen bij DS 8 tegen PQV Westland - Data Gian
@@ -316,7 +532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hs-4-beurt-2026-11-13t21-00-00-01-00-volevo-hs-5-castellum-hs-2@volevo
  .app
-DTSTAMP:20261229T091128Z
+DTSTAMP:20261229T122946Z
 DTSTART:20261113T200000Z
 DTEND:20261113T220000Z
 SUMMARY:Heren 4: fluiten bij HS 5 tegen Castellum HS 2
