@@ -2,6 +2,7 @@
 // Zo beslist één plek wat een wedstrijd is die echt gespeeld wordt; de pagina's
 // leggen dat niet elk apart uit. Draait in de browser (window.Wedstrijden) en in node (tests).
 (function (root) {
+  var TEAMSOORT = { DS: 'Dames', HS: 'Heren', MA: 'Meisjes A', MB: 'Meisjes B', MC: 'Meisjes C', JA: 'Jongens A', JB: 'Jongens B', JC: 'Jongens C' };
   var Wedstrijden = {
     // Wedstrijden die doorgaan of zijn gespeeld (alles behalve 'vervallen')
     speelbaar: function (lijst) {
@@ -30,6 +31,19 @@
     teamCode: function (naam) {
       var m = /^VOLEVO\s+(.+)$/i.exec(naam || '');
       return m ? m[1].trim() : null;
+    },
+
+    // "VOLEVO MB 2" -> "Meisjes B 2"; onbekende codes blijven zoals ze zijn
+    teamNaam: function (naam) {
+      var code = Wedstrijden.teamCode(naam);
+      if (!code) return naam;
+      var m = /^([A-Z]{2})\s*(\d+)$/.exec(code);
+      return m && TEAMSOORT[m[1]] ? TEAMSOORT[m[1]] + ' ' + m[2] : code;
+    },
+
+    // "VOLEVO DS 1" -> "ds-1.ics", met reistijd "ds-1-reistijd.ics": het agendabestand van een team in agenda/
+    agendaBestand: function (naam, metReis) {
+      return Wedstrijden.teamCode(naam).toLowerCase().replace(/[^a-z0-9]+/g, '-') + (metReis ? '-reistijd' : '') + '.ics';
     },
 
     // Welk team staat vooraan op een kaart? Met een gekozen team dat meespeelt: dat team, ook als het uit speelt
@@ -169,6 +183,12 @@
         });
       });
       return uit.sort(function (a, b) { return a.tijdstip < b.tijdstip ? -1 : a.tijdstip > b.tijdstip ? 1 : 0; });
+    },
+
+    // Dezelfde taken zonder vervallen wedstrijden; elke beurt krijgt zijn wedstrijd mee als die bekend is
+    beurten: function (wedstrijden, perWedstrijd, code) {
+      var perSleutel = {}; wedstrijden.forEach(function (w) { perSleutel[Wedstrijden.sleutel(w)] = w; });
+      return Wedstrijden.takenVanTeam(perWedstrijd, code).filter(function (t) { t.wedstrijd = perSleutel[t.sleutel] || null; return !(t.wedstrijd && t.wedstrijd.status === 'vervallen'); });
     }
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Wedstrijden;

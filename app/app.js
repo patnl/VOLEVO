@@ -24,7 +24,6 @@ var App = (function () {
     ['team', 'team.html', 'Mijn team']
   ];
   var TAB = { vandaag: 'vandaag', programma: 'wedstrijden', uitslagen: 'wedstrijden', zaal: 'zaal', kaart: 'kaart', team: 'team', fluiten: 'team', wijzigingen: 'team', training: 'team' };
-  var TEAMSOORT = { DS: 'Dames', HS: 'Heren', MA: 'Meisjes A', MB: 'Meisjes B', MC: 'Meisjes C', JA: 'Jongens A', JB: 'Jongens B', JC: 'Jongens C' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function pad(n) { return String(n).padStart(2, '0'); }
@@ -36,13 +35,7 @@ var App = (function () {
   // ['a', 'b', 'c'] -> 'a, b en c'
   function opsomming(lijst) { return lijst.length < 2 ? lijst.join('') : lijst.slice(0, -1).join(', ') + ' en ' + lijst[lijst.length - 1]; }
 
-  // "VOLEVO MB 2" -> "Meisjes B 2"; onbekende codes blijven zoals ze zijn
-  function teamNaam(naam) {
-    var code = Wedstrijden.teamCode(naam);
-    if (!code) return naam;
-    var m = /^([A-Z]{2})\s*(\d+)$/.exec(code);
-    return m && TEAMSOORT[m[1]] ? TEAMSOORT[m[1]] + ' ' + m[2] : code;
-  }
+  var teamNaam = Wedstrijden.teamNaam;
   // "VOLEVO MB 2" -> "MB 2"; een andere club houdt zijn naam
   function kortTeam(naam) { var c = Wedstrijden.teamCode(naam); return c === null ? naam : c; }
   function routeUrl(w) {
@@ -169,12 +162,7 @@ var App = (function () {
     takenVan(D, code).filter(function (t) { return dagSleutel(new Date(t.tijdstip)) === dag; }).forEach(function (t) { rijen.push({ t: t.tijdstip, taak: t }); });
     return rijen.sort(function (a, b) { return a.t < b.t ? -1 : a.t > b.t ? 1 : (a.taak ? -1 : 1); });
   }
-  // Beurten van een team, zonder vervallen wedstrijden; elke beurt krijgt zijn wedstrijd mee als die bekend is
-  function takenVan(D, code) {
-    if (!D.officialsOk || !code) return [];
-    var perSleutel = {}; D.wedstrijden.forEach(function (w) { perSleutel[Wedstrijden.sleutel(w)] = w; });
-    return Wedstrijden.takenVanTeam(D.officials, code).filter(function (t) { t.wedstrijd = perSleutel[t.sleutel] || null; return !(t.wedstrijd && t.wedstrijd.status === 'vervallen'); });
-  }
+  function takenVan(D, code) { return D.officialsOk && code ? Wedstrijden.beurten(D.wedstrijden, D.officials, code) : []; }
   // "Fluiten op Tas 1", "Tellen in De Fluit"
   function taakKop(t, D) {
     var v = t.wedstrijd ? veldKort(t.wedstrijd, D) : '';
