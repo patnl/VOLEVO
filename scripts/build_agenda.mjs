@@ -46,13 +46,19 @@ function wedstrijdAfspraak(groep, team, correcties) {
 }
 
 function dagAfspraken(dag, team, correcties, metReis) {
-  const afspraken = perToernooi(dag).map((g) => wedstrijdAfspraak(g, team, correcties));
-  const eerste = dag.find((w) => !tijdOnbekend(w)), reis = metReis && eerste ? Wedstrijden.reis(eerste) : null;
+  const wedstrijden = perToernooi(dag).map((g) => wedstrijdAfspraak(g, team, correcties)), eerste = dag.find((w) => !tijdOnbekend(w));
+  if (!eerste) return wedstrijden;
+  const naam = Wedstrijden.teamNaam(team), id = kenmerk(eerste), voorlopig = eerste.status === 'concept', aanwezig = start(eerste) - VOORAF * MINUUT;
+  const afspraken = [
+    { id: 'opwarmen-' + id, titel: 'Opwarmen ' + naam, plek: plek(eerste), van: aanwezig, tot: start(eerste),
+      uitleg: ['In de zaal: omkleden en opwarmen, ' + VOORAF + ' minuten voor de aanvang.'], voorlopig },
+    ...wedstrijden
+  ];
+  const reis = metReis ? Wedstrijden.reis(eerste) : null;
   if (!reis) return afspraken;
-  const naam = Wedstrijden.teamNaam(team), id = kenmerk(eerste), voorlopig = eerste.status === 'concept', eind = afspraken.at(-1).tot;
-  const schatting = 'Ongeveer ' + reis.minuten + ' minuten (' + reis.km + ' km). Dit is een schatting, zonder files.';
+  const schatting = 'Ongeveer ' + reis.minuten + ' minuten (' + reis.km + ' km). Dit is een schatting, zonder files.', eind = wedstrijden.at(-1).tot;
   return [
-    { id: 'heen-' + id, titel: 'Reistijd ' + naam + ' naar ' + eerste.hal, plek: plek(DE_FLUIT), van: reis.vertrek.getTime(), tot: start(eerste) - VOORAF * MINUUT,
+    { id: 'heen-' + id, titel: 'Reistijd ' + naam + ' naar ' + eerste.hal, plek: plek(DE_FLUIT), van: reis.vertrek.getTime(), tot: aanwezig,
       uitleg: ['Verzamelen en vertrekken bij De Fluit, om ' + VOORAF + ' minuten voor de aanvang in de zaal te zijn.', schatting], voorlopig },
     ...afspraken,
     { id: 'terug-' + id, titel: 'Reistijd ' + naam + ' terug naar De Fluit', plek: plek(eerste), van: eind, tot: eind + reis.minuten * MINUUT, uitleg: [schatting], voorlopig }

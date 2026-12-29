@@ -70,7 +70,7 @@ function agendaLink(naam, metReis) { return new URL('../agenda/' + Wedstrijden.a
 function agendaHtml(naam) {
   var link = agendaLink(naam, false);
   return '<details class="door-blok" id="agenda"><summary class="door laag">Zet in je agenda' + App.icoon('verder') + '</summary><div class="binnen">' +
-    '<p>Abonneer je op de agenda van ' + App.esc(App.teamNaam(naam)) + ': alle wedstrijden en jullie fluit- en telbeurten. Wijzigingen komen vanzelf mee.</p>' +
+    '<p>Abonneer je op de agenda van ' + App.esc(App.teamNaam(naam)) + ': alle wedstrijden, met 45 minuten opwarmen vooraf, en jullie fluit- en telbeurten. Wijzigingen komen vanzelf mee.</p>' +
     '<label class="vink"><input type="checkbox" id="agendareis"><span><strong>Met reistijd</strong><span class="klein">Bij uitwedstrijden een aparte afspraak ervoor en erna, vanaf De Fluit en weer terug.</span></span></label>' +
     '<div class="acties"><a class="knop vol" id="agenda-abonneer" href="' + App.esc(link.replace(/^https?:/, 'webcal:')) + '">Abonneer</a><button type="button" class="knop" id="agenda-kopieer">Kopieer link</button></div>' +
     '<p class="klein link" id="agenda-link">' + App.esc(link) + '</p>' +

@@ -16,58 +16,67 @@ function afspraken(opties) {
 }
 const kern = (lijst) => lijst.map((a) => [a.van, a.tot, a.titel]);
 
-test('uitwedstrijd: reistijd vanaf De Fluit tot 45 minuten vooraf, en erna terug; zonder reistijd alleen de wedstrijd', () => {
+test('uitwedstrijd: reistijd vanaf De Fluit, 45 minuten opwarmen, de wedstrijd en terug; zonder reistijd alleen opwarmen en de wedstrijd', () => {
   const wedstrijden = [{ tijdstip: '2027-01-16T13:00:00+01:00', thuis: 'Zaanstad DS 3', uit: DS1, status: 'gepland', ...KOOG }];
   assert.deepEqual(kern(afspraken({ wedstrijden, team: DS1 })), [
     ['20270116T101500Z', '20270116T111500Z', 'Reistijd Dames 1 naar De Koog'],
+    ['20270116T111500Z', '20270116T120000Z', 'Opwarmen Dames 1'],
     ['20270116T120000Z', '20270116T140000Z', 'Dames 1 uit tegen Zaanstad DS 3'],
     ['20270116T140000Z', '20270116T150000Z', 'Reistijd Dames 1 terug naar De Fluit']]);
-  assert.deepEqual(kern(afspraken({ wedstrijden, team: DS1, metReis: false })), [['20270116T120000Z', '20270116T140000Z', 'Dames 1 uit tegen Zaanstad DS 3']]);
+  assert.match(afspraken({ wedstrijden, team: DS1 })[1].plek, /^De Koog/);
+  assert.deepEqual(kern(afspraken({ wedstrijden, team: DS1, metReis: false })), [
+    ['20270116T111500Z', '20270116T120000Z', 'Opwarmen Dames 1'],
+    ['20270116T120000Z', '20270116T140000Z', 'Dames 1 uit tegen Zaanstad DS 3']]);
 });
 
 test('een toernooi met korte wedstrijden in dezelfde hal is één afspraak met één keer heen en terug', () => {
   const wedstrijden = ['09:30', '09:50', '10:30'].map((t, i) => ({ tijdstip: '2027-01-16T' + t + ':00+01:00', thuis: 'Club ' + i, uit: L3, status: 'gepland', ...KOOG }));
   const lijst = afspraken({ wedstrijden, team: L3 });
-  assert.deepEqual(lijst.map((a) => a.titel), ['Reistijd L3 3 naar De Koog', 'L3 3: 3 wedstrijden', 'Reistijd L3 3 terug naar De Fluit']);
-  assert.deepEqual([lijst[1].van, lijst[1].tot], ['20270116T083000Z', '20270116T100000Z']);
-  assert.match(lijst[1].uitleg, /09:30 tegen Club 0\\n09:50 tegen Club 1\\n10:30 tegen Club 2/);
+  assert.deepEqual(lijst.map((a) => a.titel), ['Reistijd L3 3 naar De Koog', 'Opwarmen L3 3', 'L3 3: 3 wedstrijden', 'Reistijd L3 3 terug naar De Fluit']);
+  assert.deepEqual([lijst[2].van, lijst[2].tot], ['20270116T083000Z', '20270116T100000Z']);
+  assert.match(lijst[2].uitleg, /09:30 tegen Club 0\\n09:50 tegen Club 1\\n10:30 tegen Club 2/);
 });
 
 test('een toernooi met wedstrijden om het uur eindigt een uur na de laatste start, niet na een half uur', () => {
   const wedstrijden = ['14:00', '15:00'].map((t) => ({ tijdstip: '2027-01-09T' + t + ':00+01:00', thuis: 'Club', uit: L3, status: 'gepland', ...KOOG }));
-  assert.deepEqual(kern(afspraken({ wedstrijden, team: L3 })).slice(1), [
+  assert.deepEqual(kern(afspraken({ wedstrijden, team: L3 })).slice(2), [
     ['20270109T130000Z', '20270109T150000Z', 'L3 3: 2 wedstrijden'],
     ['20270109T150000Z', '20270109T160000Z', 'Reistijd L3 3 terug naar De Fluit']]);
 });
 
-test('een dag in dezelfde hal is één keer heen en terug, ook met uren ertussen; een andere hal of dag heeft eigen reistijd', () => {
+test('een dag in dezelfde hal is één keer heen, opwarmen en terug, ook met uren ertussen; een andere hal of dag heeft eigen reistijd en opwarmen', () => {
   const om = (tijdstip, hal) => ({ tijdstip, thuis: 'Club ' + tijdstip.slice(8, 16), uit: L3, status: 'gepland', ...KOOG, hal });
   const wedstrijden = [om('2027-01-09T09:45:00+01:00', 'De Koog'), om('2027-01-09T11:45:00+01:00', 'De Koog'), om('2027-01-09T20:00:00+01:00', 'De Reiger'), om('2027-01-10T09:45:00+01:00', 'De Reiger')];
   assert.deepEqual(kern(afspraken({ wedstrijden, team: L3 })), [
     ['20270109T070000Z', '20270109T080000Z', 'Reistijd L3 3 naar De Koog'],
+    ['20270109T080000Z', '20270109T084500Z', 'Opwarmen L3 3'],
     ['20270109T084500Z', '20270109T104500Z', 'L3 3 uit tegen Club 09T09:45'],
     ['20270109T104500Z', '20270109T124500Z', 'L3 3 uit tegen Club 09T11:45'],
     ['20270109T124500Z', '20270109T134500Z', 'Reistijd L3 3 terug naar De Fluit'],
     ['20270109T171500Z', '20270109T181500Z', 'Reistijd L3 3 naar De Reiger'],
+    ['20270109T181500Z', '20270109T190000Z', 'Opwarmen L3 3'],
     ['20270109T190000Z', '20270109T210000Z', 'L3 3 uit tegen Club 09T20:00'],
     ['20270109T210000Z', '20270109T220000Z', 'Reistijd L3 3 terug naar De Fluit'],
     ['20270110T070000Z', '20270110T080000Z', 'Reistijd L3 3 naar De Reiger'],
+    ['20270110T080000Z', '20270110T084500Z', 'Opwarmen L3 3'],
     ['20270110T084500Z', '20270110T104500Z', 'L3 3 uit tegen Club 10T09:45'],
     ['20270110T104500Z', '20270110T114500Z', 'Reistijd L3 3 terug naar De Fluit']]);
 });
 
-test('een thuiswedstrijd in De Fluit krijgt geen reistijd', () => {
+test('een thuiswedstrijd in De Fluit krijgt wel opwarmen, geen reistijd', () => {
   const wedstrijden = [{ tijdstip: '2027-01-30T17:30:00+01:00', thuis: DS1, uit: 'Volley Zuid DS 1', status: 'gepland', ...FLUIT }];
-  assert.deepEqual(kern(afspraken({ wedstrijden, team: DS1 })), [['20270130T163000Z', '20270130T183000Z', 'Dames 1 thuis tegen Volley Zuid DS 1']]);
+  assert.deepEqual(kern(afspraken({ wedstrijden, team: DS1 })), [
+    ['20270130T154500Z', '20270130T163000Z', 'Opwarmen Dames 1'],
+    ['20270130T163000Z', '20270130T183000Z', 'Dames 1 thuis tegen Volley Zuid DS 1']]);
 });
 
-test('elke afspraak heeft een eigen UID, ook reistijd en een beurt bij de eigen wedstrijd', () => {
+test('elke afspraak heeft een eigen UID, ook reistijd, opwarmen en een beurt bij de eigen wedstrijd', () => {
   const uit = (tijdstip) => ({ tijdstip, thuis: 'Zaanstad DS 3', uit: DS1, status: 'gepland', ...KOOG });
   const wedstrijden = [uit('2027-01-16T13:00:00+01:00'), uit('2027-03-06T13:00:00+01:00')];
   const officials = { '2027-01-16T13:00:00+01:00|Zaanstad DS 3|VOLEVO DS 1': [{ taak: 'teller', team: 'DS 1' }] };
   const uids = afspraken({ wedstrijden, officials, team: DS1 }).map((a) => a.uid);
-  assert.equal(uids.length, 7);
-  assert.equal(new Set(uids).size, 7);
+  assert.equal(uids.length, 9);
+  assert.equal(new Set(uids).size, 9);
 });
 
 test('vervallen wedstrijden verdwijnen, ook hun reistijd en beurten; een onbekende tijd wordt een hele dag', () => {
