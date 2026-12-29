@@ -1,0 +1,553 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Dames 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ds-8-2026-09-25t19-00-00-02-00-volevo-ds-8-kratos-08-ds-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260925T170000Z
+DTEND:20260925T190000Z
+SUMMARY:Dames 8 thuis tegen Kratos '08 DS 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2026-10-02t21-00-00-02-00-netwerk-ds-3-volevo-ds-8@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261002T180500Z
+DTEND:20261002T181500Z
+SUMMARY:Reistijd Dames 8 naar Viergang
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (10 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2026-10-02t21-00-00-02-00-netwerk-ds-3-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261002T190000Z
+DTEND:20261002T210000Z
+SUMMARY:Dames 8 uit tegen Netwerk DS 3
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2026-10-02t21-00-00-02-00-netwerk-ds-3-volevo-ds-8@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261002T210000Z
+DTEND:20261002T211000Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:Ongeveer 10 minuten (10 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2026-10-09t21-00-00-02-00-volevo-ds-8-inter-rijswijk-ds-8@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T190000Z
+DTEND:20261009T210000Z
+SUMMARY:Dames 8 thuis tegen Inter Rijswijk DS 8
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2026-10-31t16-00-00-01-00-zovoc-ds-6-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T141000Z
+DTEND:20261031T141500Z
+SUMMARY:Reistijd Dames 8 naar De Limiet
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 5 minuten (7 km). Dit is een schatti
+ ng\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2026-10-31t16-00-00-01-00-zovoc-ds-6-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T150000Z
+DTEND:20261031T170000Z
+SUMMARY:Dames 8 uit tegen Zovoc DS 6
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2026-10-31t16-00-00-01-00-zovoc-ds-6-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T170000Z
+DTEND:20261031T170500Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Ongeveer 5 minuten (7 km). Dit is een schatting\, zonder files
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2026-11-06t19-30-00-01-00-yaarana-ds-1-volevo-ds-8@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261106T173500Z
+DTEND:20261106T174500Z
+SUMMARY:Reistijd Dames 8 naar Sporthal Roemer Visscherstraat
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (11 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2026-11-06t19-30-00-01-00-yaarana-ds-1-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261106T183000Z
+DTEND:20261106T203000Z
+SUMMARY:Dames 8 uit tegen Yaarana DS 1
+LOCATION:Sporthal Roemer Visscherstraat\, Roemer Visscherstraat 108\, 2533
+ VG\, 's-Gravenhage
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2026-11-06t19-30-00-01-00-yaarana-ds-1-volevo-ds-8@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261106T203000Z
+DTEND:20261106T204000Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:Sporthal Roemer Visscherstraat\, Roemer Visscherstraat 108\, 2533
+ VG\, 's-Gravenhage
+DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2026-11-13t21-00-00-01-00-volevo-ds-8-pqv-westland-data-giants-ds
+ -3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261113T200000Z
+DTEND:20261113T220000Z
+SUMMARY:Dames 8 thuis tegen PQV Westland - Data Giants DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2026-11-20t21-00-00-01-00-punch-ds-9-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261120T190000Z
+DTEND:20261120T191500Z
+SUMMARY:Reistijd Dames 8 naar TU-Sportcentrum
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (14 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2026-11-20t21-00-00-01-00-punch-ds-9-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261120T200000Z
+DTEND:20261120T220000Z
+SUMMARY:Dames 8 uit tegen Punch DS 9
+LOCATION:TU-Sportcentrum\, Mekelweg 8\, 2628CD\, Delft
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2026-11-20t21-00-00-01-00-punch-ds-9-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261120T220000Z
+DTEND:20261120T221500Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:TU-Sportcentrum\, Mekelweg 8\, 2628CD\, Delft
+DESCRIPTION:Ongeveer 15 minuten (14 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2026-11-27t19-00-00-01-00-volevo-ds-8-inter-rijswijk-ds-9@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T180000Z
+DTEND:20261127T200000Z
+SUMMARY:Dames 8 thuis tegen Inter Rijswijk DS 9
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-01-15t21-00-00-01-00-volevo-ds-8-netwerk-ds-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270115T200000Z
+DTEND:20270115T220000Z
+SUMMARY:Dames 8 thuis tegen Netwerk DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2027-01-29t21-30-00-01-00-inter-rijswijk-ds-8-volevo-ds-8@vo
+ levo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270129T193500Z
+DTEND:20270129T194500Z
+SUMMARY:Reistijd Dames 8 naar De Altis
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (9 km). Dit is een schatt
+ ing\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-01-29t21-30-00-01-00-inter-rijswijk-ds-8-volevo-ds-8@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270129T203000Z
+DTEND:20270129T223000Z
+SUMMARY:Dames 8 uit tegen Inter Rijswijk DS 8
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2027-01-29t21-30-00-01-00-inter-rijswijk-ds-8-volevo-ds-8@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270129T223000Z
+DTEND:20270129T224000Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
+ s.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-02-05t21-00-00-01-00-volevo-ds-8-zovoc-ds-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270205T200000Z
+DTEND:20270205T220000Z
+SUMMARY:Dames 8 thuis tegen Zovoc DS 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-02-12t21-00-00-01-00-volevo-ds-8-yaarana-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T200000Z
+DTEND:20270212T220000Z
+SUMMARY:Dames 8 thuis tegen Yaarana DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2027-03-05t21-00-00-01-00-punch-ds-6-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270305T190000Z
+DTEND:20270305T191500Z
+SUMMARY:Reistijd Dames 8 naar TU-Sportcentrum
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (14 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-03-05t21-00-00-01-00-punch-ds-6-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270305T200000Z
+DTEND:20270305T220000Z
+SUMMARY:Dames 8 uit tegen Punch DS 6
+LOCATION:TU-Sportcentrum\, Mekelweg 8\, 2628CD\, Delft
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2027-03-05t21-00-00-01-00-punch-ds-6-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270305T220000Z
+DTEND:20270305T221500Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:TU-Sportcentrum\, Mekelweg 8\, 2628CD\, Delft
+DESCRIPTION:Ongeveer 15 minuten (14 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2027-03-12t19-30-00-01-00-pqv-westland-data-giants-ds-3-vole
+ vo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270312T172500Z
+DTEND:20270312T174500Z
+SUMMARY:Reistijd Dames 8 naar SC Vreeloo
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 20 minuten (21 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-03-12t19-30-00-01-00-pqv-westland-data-giants-ds-3-volevo-ds
+ -8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270312T183000Z
+DTEND:20270312T203000Z
+SUMMARY:Dames 8 uit tegen PQV Westland - Data Giants DS 3
+LOCATION:SC Vreeloo\, Veilingweg 16\, 2678LN\, De Lier
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2027-03-12t19-30-00-01-00-pqv-westland-data-giants-ds-3-vol
+ evo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270312T203000Z
+DTEND:20270312T205000Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:SC Vreeloo\, Veilingweg 16\, 2678LN\, De Lier
+DESCRIPTION:Ongeveer 20 minuten (21 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-03-19t21-00-00-01-00-volevo-ds-8-punch-ds-9@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270319T200000Z
+DTEND:20270319T220000Z
+SUMMARY:Dames 8 thuis tegen Punch DS 9
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2027-04-02t21-30-00-02-00-inter-rijswijk-ds-9-volevo-ds-8@vo
+ levo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270402T183500Z
+DTEND:20270402T184500Z
+SUMMARY:Reistijd Dames 8 naar De Altis
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (9 km). Dit is een schatt
+ ing\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-04-02t21-30-00-02-00-inter-rijswijk-ds-9-volevo-ds-8@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270402T193000Z
+DTEND:20270402T213000Z
+SUMMARY:Dames 8 uit tegen Inter Rijswijk DS 9
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2027-04-02t21-30-00-02-00-inter-rijswijk-ds-9-volevo-ds-8@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270402T213000Z
+DTEND:20270402T214000Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
+ s.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-04-09t19-00-00-02-00-volevo-ds-8-punch-ds-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270409T170000Z
+DTEND:20270409T190000Z
+SUMMARY:Dames 8 thuis tegen Punch DS 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-heen-2027-04-17t14-00-00-02-00-kratos-08-ds-6-volevo-ds-8@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T110000Z
+DTEND:20270417T111500Z
+SUMMARY:Reistijd Dames 8 naar Tanthof
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (17 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-2027-04-17t14-00-00-02-00-kratos-08-ds-6-volevo-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T120000Z
+DTEND:20270417T140000Z
+SUMMARY:Dames 8 uit tegen Kratos '08 DS 6
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-terug-2027-04-17t14-00-00-02-00-kratos-08-ds-6-volevo-ds-8@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T140000Z
+DTEND:20270417T141500Z
+SUMMARY:Reistijd Dames 8 terug naar De Fluit
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-09-04t19-00-00-02-00-volevo-ja-1-inter-rijswijk-ja-1@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260904T170000Z
+DTEND:20260904T190000Z
+SUMMARY:Dames 8: tellen bij JA 1 tegen Inter Rijswijk JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-09-25t21-00-00-02-00-volevo-hs-4-jupiter-hs-2@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20260925T190000Z
+DTEND:20260925T210000Z
+SUMMARY:Dames 8: tellen bij HS 4 tegen Jupiter HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-10-09t19-00-00-02-00-volevo-ds-9-netwerk-ds-1@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T170000Z
+DTEND:20261009T190000Z
+SUMMARY:Dames 8: fluiten en tellen bij DS 9 tegen Netwerk DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-10-15t21-00-00-02-00-volevo-ds-5-sovicos-ds-2@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261015T190000Z
+DTEND:20261015T210000Z
+SUMMARY:Dames 8: tellen bij DS 5 tegen Sovicos DS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-10-15t21-00-00-02-00-volevo-ds-7-sovicos-ds-5@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261015T190000Z
+DTEND:20261015T210000Z
+SUMMARY:Dames 8: tellen bij DS 7 tegen Sovicos DS 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nDS 3 heeft eigen bekerwedstrijd\nActuele s
+ tand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-10-29t21-00-00-01-00-volevo-ds-3-zovoc-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261029T200000Z
+DTEND:20261029T220000Z
+SUMMARY:Dames 8: tellen bij DS 3 tegen Zovoc DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4 groot\nActuele stand: https://volevo.app/ap
+ p/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-10-29t21-00-00-01-00-volevo-hs-3-vollingo-hs-4@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261029T200000Z
+DTEND:20261029T220000Z
+SUMMARY:Dames 8: tellen bij HS 3 tegen VollinGo HS 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-11-13t19-00-00-01-00-volevo-ds-7-skc-ds-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261113T180000Z
+DTEND:20261113T200000Z
+SUMMARY:Dames 8: tellen bij DS 7 tegen SKC DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-11-13t19-00-00-01-00-volevo-hs-4-vvv-delta-hs-4@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20261113T180000Z
+DTEND:20261113T200000Z
+SUMMARY:Dames 8: tellen bij HS 4 tegen VVV Delta HS 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-11-27t21-00-00-01-00-volevo-ds-9-skc-ds-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T200000Z
+DTEND:20261127T220000Z
+SUMMARY:Dames 8: fluiten en tellen bij DS 9 tegen SKC DS 8
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-8-beurt-2026-11-27t21-00-00-01-00-volevo-hs-5-ggv-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T200000Z
+DTEND:20261127T220000Z
+SUMMARY:Dames 8: tellen bij HS 5 tegen GGV HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

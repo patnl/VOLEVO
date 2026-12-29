@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Jongens A 2
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ja-2-2026-09-12t11-00-00-02-00-leython-dc-ja-2-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T090000Z
+DTEND:20260912T110000Z
+SUMMARY:Jongens A 2 uit tegen Leython DC JA 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-09-19t15-00-00-02-00-volevo-ja-2-vch-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T130000Z
+DTEND:20260919T150000Z
+SUMMARY:Jongens A 2 thuis tegen VCH JA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-09-25t19-30-00-02-00-scarabee-ja-1-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260925T173000Z
+DTEND:20260925T193000Z
+SUMMARY:Jongens A 2 uit tegen Scarabee JA 1
+LOCATION:Sporthal de Vaart\, Beverlanderhof 28\, 2461BT\, Ter Aar
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-10-03t17-30-00-02-00-volevo-ja-2-castellum-ja-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T153000Z
+DTEND:20261003T173000Z
+SUMMARY:Jongens A 2 thuis tegen Castellum JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-10-09t19-00-00-02-00-castellum-ja-1-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T170000Z
+DTEND:20261009T190000Z
+SUMMARY:Jongens A 2 uit tegen Castellum JA 1
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-10-16t19-30-00-02-00-liusna-ja-1-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261016T173000Z
+DTEND:20261016T193000Z
+SUMMARY:Jongens A 2 uit tegen Liusna JA 1
+LOCATION:De Waterkanten\, Sportlaan 21\, 2161VA\, Lisse
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-10-31t12-30-00-01-00-volevo-ja-2-leython-dc-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T113000Z
+DTEND:20261031T133000Z
+SUMMARY:Jongens A 2 thuis tegen Leython DC JA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-11-07t11-00-00-01-00-vch-ja-2-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T100000Z
+DTEND:20261107T120000Z
+SUMMARY:Jongens A 2 uit tegen VCH JA 2
+LOCATION:FBK-hal\, Arnolduspark 3\, 2132CR\, Hoofddorp
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-11-21t15-00-00-01-00-volevo-ja-2-liusna-ja-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T140000Z
+DTEND:20261121T160000Z
+SUMMARY:Jongens A 2 thuis tegen Liusna JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2026-12-12t12-30-00-01-00-volevo-ja-2-scarabee-ja-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:Jongens A 2 thuis tegen Scarabee JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-01-16t17-00-00-01-00-dosko-thor-ja-1-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+SUMMARY:Jongens A 2 uit tegen Dosko/Thor JA 1
+LOCATION:De Waard\, Meidoornstraat 7\, 2861VJ\, Bergambacht
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-01-30t12-30-00-01-00-volevo-ja-2-inter-rijswijk-ja-2@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T113000Z
+DTEND:20270130T133000Z
+SUMMARY:Jongens A 2 thuis tegen Inter Rijswijk JA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-03-06t12-30-00-01-00-volevo-ja-2-kalinko-ja-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270306T113000Z
+DTEND:20270306T133000Z
+SUMMARY:Jongens A 2 thuis tegen Kalinko JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-03-13t12-30-00-01-00-volevo-ja-2-dosko-thor-ja-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T113000Z
+DTEND:20270313T133000Z
+SUMMARY:Jongens A 2 thuis tegen Dosko/Thor JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-03-20t14-15-00-01-00-inter-rijswijk-ja-2-volevo-ja-2@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T131500Z
+DTEND:20270320T151500Z
+SUMMARY:Jongens A 2 uit tegen Inter Rijswijk JA 2
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-04-02t19-00-00-02-00-kalinko-ja-2-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270402T170000Z
+DTEND:20270402T190000Z
+SUMMARY:Jongens A 2 uit tegen Kalinko JA 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-04-10t12-30-00-02-00-volevo-ja-2-kalinko-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270410T103000Z
+DTEND:20270410T123000Z
+SUMMARY:Jongens A 2 thuis tegen Kalinko JA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-2027-04-16t19-00-00-02-00-kalinko-ja-1-volevo-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270416T170000Z
+DTEND:20270416T190000Z
+SUMMARY:Jongens A 2 uit tegen Kalinko JA 1
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-beurt-2026-09-19t12-30-00-02-00-volevo-mc-3-vvv-delta-mc-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Jongens A 2: fluiten bij MC 3 tegen VVV Delta MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-beurt-2026-09-19t12-30-00-02-00-volevo-mc-5-zovoc-mc-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Jongens A 2: fluiten bij MC 5 tegen Zovoc MC 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-beurt-2026-10-31t15-00-00-01-00-volevo-mc-2-zovoc-jc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T140000Z
+DTEND:20261031T160000Z
+SUMMARY:Jongens A 2: fluiten bij MC 2 tegen Zovoc JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-beurt-2026-11-21t12-30-00-01-00-volevo-jc-1-inter-rijswijk-jc-2@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T113000Z
+DTEND:20261121T133000Z
+SUMMARY:Jongens A 2: fluiten bij JC 1 tegen Inter Rijswijk JC 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-beurt-2026-11-21t12-30-00-01-00-volevo-mc-4-kalinko-mc-3@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T113000Z
+DTEND:20261121T133000Z
+SUMMARY:Jongens A 2: fluiten bij MC 4 tegen Kalinko MC 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ja-2-beurt-2026-11-21t17-30-00-01-00-volevo-ds-1-next-volley-dordrecht
+ -ds-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T163000Z
+DTEND:20261121T183000Z
+SUMMARY:Jongens A 2: digitaal wedstrijdformulier en tellen bij DS 1 tegen 
+ Next Volley Dordrecht DS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

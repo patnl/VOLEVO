@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Meisjes B 4
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:mb-4-2026-09-12t14-30-00-02-00-kalinko-mb-4-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T123000Z
+DTEND:20260912T143000Z
+SUMMARY:Meisjes B 4 uit tegen Kalinko MB 4
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-09-19t12-30-00-02-00-volevo-mb-4-zovoc-mb-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Meisjes B 4 thuis tegen Zovoc MB 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-09-25t19-00-00-02-00-castellum-mb-1-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260925T170000Z
+DTEND:20260925T190000Z
+SUMMARY:Meisjes B 4 uit tegen Castellum MB 1
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-10-03t12-00-00-02-00-inter-rijswijk-mb-4-volevo-mb-4@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T100000Z
+DTEND:20261003T120000Z
+SUMMARY:Meisjes B 4 uit tegen Inter Rijswijk MB 4
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-10-09t20-15-00-02-00-zvh-mb-2-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T181500Z
+DTEND:20261009T201500Z
+SUMMARY:Meisjes B 4 uit tegen ZVH MB 2
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-10-17t12-30-00-02-00-volevo-mb-4-zvh-mb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T103000Z
+DTEND:20261017T123000Z
+SUMMARY:Meisjes B 4 thuis tegen ZVH MB 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-10-31t12-30-00-01-00-volevo-mb-4-kalinko-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T113000Z
+DTEND:20261031T133000Z
+SUMMARY:Meisjes B 4 thuis tegen Kalinko MB 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-11-07t12-30-00-01-00-volevo-mb-4-castellum-mb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T113000Z
+DTEND:20261107T133000Z
+SUMMARY:Meisjes B 4 thuis tegen Castellum MB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-11-21t17-30-00-01-00-volevo-mb-4-inter-rijswijk-mb-4@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T163000Z
+DTEND:20261121T183000Z
+SUMMARY:Meisjes B 4 thuis tegen Inter Rijswijk MB 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2026-12-12t18-00-00-01-00-zovoc-mb-5-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Meisjes B 4 uit tegen Zovoc MB 5
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-01-23t12-30-00-01-00-volevo-mb-4-velo-mb-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270123T113000Z
+DTEND:20270123T133000Z
+SUMMARY:Meisjes B 4 thuis tegen VELO MB 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-02-06t14-30-00-01-00-kalinko-mb-3-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270206T133000Z
+DTEND:20270206T153000Z
+SUMMARY:Meisjes B 4 uit tegen Kalinko MB 3
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-02-12t19-30-00-01-00-pqv-westland-data-giants-mb-1-volevo-mb
+ -4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T183000Z
+DTEND:20270212T203000Z
+SUMMARY:Meisjes B 4 uit tegen PQV Westland - Data Giants MB 1
+LOCATION:SC Vreeloo\, Veilingweg 16\, 2678LN\, De Lier
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-02-20t16-00-00-01-00-monza-mb-1-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Meisjes B 4 uit tegen Monza MB 1
+LOCATION:De Wielepet\, Heijdseweg 9\, 2681VN\, Monster
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-03-06t12-30-00-01-00-volevo-mb-4-monza-mb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270306T113000Z
+DTEND:20270306T133000Z
+SUMMARY:Meisjes B 4 thuis tegen Monza MB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-03-13t12-30-00-01-00-volevo-mb-4-pqv-westland-data-giants-mb
+ -1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T113000Z
+DTEND:20270313T133000Z
+SUMMARY:Meisjes B 4 thuis tegen PQV Westland - Data Giants MB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-03-19t19-00-00-01-00-volevo-mb-4-kalinko-mb-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270319T180000Z
+DTEND:20270319T200000Z
+SUMMARY:Meisjes B 4 thuis tegen Kalinko MB 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-04-03t16-30-00-02-00-timios-mb-2-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T143000Z
+DTEND:20270403T163000Z
+SUMMARY:Meisjes B 4 uit tegen Timios MB 2
+LOCATION:Groenswaard\, Wingerd 2\, 2742SK\, Waddinxveen
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-04-17t16-30-00-02-00-velo-mb-3-volevo-mb-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T143000Z
+DTEND:20270417T163000Z
+SUMMARY:Meisjes B 4 uit tegen VELO MB 3
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-2027-04-24t12-30-00-02-00-volevo-mb-4-timios-mb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270424T103000Z
+DTEND:20270424T123000Z
+SUMMARY:Meisjes B 4 thuis tegen Timios MB 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mb-4-beurt-2026-10-31t15-00-00-01-00-volevo-hs-1-kratos-08-hs-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T140000Z
+DTEND:20261031T160000Z
+SUMMARY:Meisjes B 4: tellen bij HS 1 tegen Kratos '08 HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

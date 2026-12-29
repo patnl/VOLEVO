@@ -1,0 +1,592 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Meisjes C 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:mc-1-2026-09-04t19-00-00-02-00-volevo-mc-1-zovoc-jc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260904T170000Z
+DTEND:20260904T190000Z
+SUMMARY:Meisjes C 1 thuis tegen Zovoc JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2026-09-12t16-30-00-02-00-kalinko-mc-1-volevo-mc-1@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T133500Z
+DTEND:20260912T134500Z
+SUMMARY:Reistijd Meisjes C 1 naar Houtrust sporthal
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (11 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-09-12t16-30-00-02-00-kalinko-mc-1-volevo-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T143000Z
+DTEND:20260912T163000Z
+SUMMARY:Meisjes C 1 uit tegen Kalinko MC 1
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2026-09-12t16-30-00-02-00-kalinko-mc-1-volevo-mc-1@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T163000Z
+DTEND:20260912T164000Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2026-09-19t09-45-00-02-00-inter-rijswijk-jc-1-volevo-mc-1@vo
+ levo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T065000Z
+DTEND:20260919T070000Z
+SUMMARY:Reistijd Meisjes C 1 naar De Altis
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (9 km). Dit is een schatt
+ ing\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-09-19t09-45-00-02-00-inter-rijswijk-jc-1-volevo-mc-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T074500Z
+DTEND:20260919T094500Z
+SUMMARY:Meisjes C 1 uit tegen Inter Rijswijk JC 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2026-09-19t09-45-00-02-00-inter-rijswijk-jc-1-volevo-mc-1@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T094500Z
+DTEND:20260919T095500Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
+ s.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-10-03t12-30-00-02-00-volevo-mc-1-sliedrecht-sport-xc-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T103000Z
+DTEND:20261003T123000Z
+SUMMARY:Meisjes C 1 thuis tegen Sliedrecht Sport XC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2026-10-10t17-00-00-02-00-next-volley-dordrecht-jc-1-volevo-
+ mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T132500Z
+DTEND:20261010T141500Z
+SUMMARY:Reistijd Meisjes C 1 naar De Dijk
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 50 minuten (53 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-10-10t17-00-00-02-00-next-volley-dordrecht-jc-1-volevo-mc-1@
+ volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T150000Z
+DTEND:20261010T170000Z
+SUMMARY:Meisjes C 1 uit tegen Next Volley Dordrecht JC 1
+LOCATION:De Dijk\, Sportcomplex Schenkeldijk 10\, 3328LE\, Dordrecht
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2026-10-10t17-00-00-02-00-next-volley-dordrecht-jc-1-volevo
+ -mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T170000Z
+DTEND:20261010T175000Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:De Dijk\, Sportcomplex Schenkeldijk 10\, 3328LE\, Dordrecht
+DESCRIPTION:Ongeveer 50 minuten (53 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-10-17t12-30-00-02-00-volevo-mc-1-inter-rijswijk-jc-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T103000Z
+DTEND:20261017T123000Z
+SUMMARY:Meisjes C 1 thuis tegen Inter Rijswijk JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-10-31t12-30-00-01-00-volevo-mc-1-next-volley-dordrecht-jc-1@
+ volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T113000Z
+DTEND:20261031T133000Z
+SUMMARY:Meisjes C 1 thuis tegen Next Volley Dordrecht JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2026-11-04t19-15-00-01-00-smash-66-mc-1-volevo-mc-1@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261104T165500Z
+DTEND:20261104T173000Z
+SUMMARY:Reistijd Meisjes C 1 naar Blokweer
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 35 minuten (40 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-11-04t19-15-00-01-00-smash-66-mc-1-volevo-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261104T181500Z
+DTEND:20261104T201500Z
+SUMMARY:Meisjes C 1 uit tegen Smash'66 MC 1
+LOCATION:Blokweer\, Sportlaan 3\, 2951HL\, Alblasserdam
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2026-11-04t19-15-00-01-00-smash-66-mc-1-volevo-mc-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261104T201500Z
+DTEND:20261104T205000Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:Blokweer\, Sportlaan 3\, 2951HL\, Alblasserdam
+DESCRIPTION:Ongeveer 35 minuten (40 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-11-21t12-30-00-01-00-volevo-mc-1-smash-66-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T113000Z
+DTEND:20261121T133000Z
+SUMMARY:Meisjes C 1 thuis tegen Smash'66 MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-11-27t19-00-00-01-00-volevo-mc-1-inter-rijswijk-mc-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T180000Z
+DTEND:20261127T200000Z
+SUMMARY:Meisjes C 1 thuis tegen Inter Rijswijk MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2026-12-11t19-30-00-01-00-inter-rijswijk-mc-1-volevo-mc-1@vo
+ levo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261211T173500Z
+DTEND:20261211T174500Z
+SUMMARY:Reistijd Meisjes C 1 naar De Altis
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (9 km). Dit is een schatt
+ ing\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-12-11t19-30-00-01-00-inter-rijswijk-mc-1-volevo-mc-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261211T183000Z
+DTEND:20261211T203000Z
+SUMMARY:Meisjes C 1 uit tegen Inter Rijswijk MC 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2026-12-11t19-30-00-01-00-inter-rijswijk-mc-1-volevo-mc-1@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261211T203000Z
+DTEND:20261211T204000Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Ongeveer 10 minuten (9 km). Dit is een schatting\, zonder file
+ s.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2026-12-18t19-00-00-01-00-ancora-rvv-mc-1-volevo-mc-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20261218T170000Z
+DTEND:20261218T171500Z
+SUMMARY:Reistijd Meisjes C 1 naar Boorsmazaal
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (16 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2026-12-18t19-00-00-01-00-ancora-rvv-mc-1-volevo-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261218T180000Z
+DTEND:20261218T200000Z
+SUMMARY:Meisjes C 1 uit tegen Ancora RVV MC 1
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2026-12-18t19-00-00-01-00-ancora-rvv-mc-1-volevo-mc-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261218T200000Z
+DTEND:20261218T201500Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:Ongeveer 15 minuten (16 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-01-22t19-00-00-01-00-volevo-mc-1-leython-dc-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270122T180000Z
+DTEND:20270122T200000Z
+SUMMARY:Meisjes C 1 thuis tegen Leython DC MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-01-23t12-30-00-01-00-volevo-mc-1-sliedrecht-sport-xc-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270123T113000Z
+DTEND:20270123T133000Z
+SUMMARY:Meisjes C 1 thuis tegen Sliedrecht Sport XC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2027-01-30t17-00-00-01-00-next-volley-dordrecht-jc-1-volevo-
+ mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T142500Z
+DTEND:20270130T151500Z
+SUMMARY:Reistijd Meisjes C 1 naar De Dijk
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 50 minuten (53 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-01-30t17-00-00-01-00-next-volley-dordrecht-jc-1-volevo-mc-1@
+ volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T160000Z
+DTEND:20270130T180000Z
+SUMMARY:Meisjes C 1 uit tegen Next Volley Dordrecht JC 1
+LOCATION:De Dijk\, Sportcomplex Schenkeldijk 10\, 3328LE\, Dordrecht
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2027-01-30t17-00-00-01-00-next-volley-dordrecht-jc-1-volevo
+ -mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T180000Z
+DTEND:20270130T185000Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:De Dijk\, Sportcomplex Schenkeldijk 10\, 3328LE\, Dordrecht
+DESCRIPTION:Ongeveer 50 minuten (53 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-02-05t19-00-00-01-00-volevo-mc-1-next-volley-dordrecht-jc-1@
+ volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270205T180000Z
+DTEND:20270205T200000Z
+SUMMARY:Meisjes C 1 thuis tegen Next Volley Dordrecht JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2027-02-13t09-00-00-01-00-sliedrecht-sport-xc-1-volevo-mc-1@
+ volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T063000Z
+DTEND:20270213T071500Z
+SUMMARY:Reistijd Meisjes C 1 naar De Basis
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 45 minuten (49 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-02-13t09-00-00-01-00-sliedrecht-sport-xc-1-volevo-mc-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T080000Z
+DTEND:20270213T100000Z
+SUMMARY:Meisjes C 1 uit tegen Sliedrecht Sport XC 1
+LOCATION:De Basis\, Benedenveer 3\, 3363AW\, Sliedrecht
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2027-02-13t09-00-00-01-00-sliedrecht-sport-xc-1-volevo-mc-1
+ @volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T100000Z
+DTEND:20270213T104500Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:De Basis\, Benedenveer 3\, 3363AW\, Sliedrecht
+DESCRIPTION:Ongeveer 45 minuten (49 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2027-02-20t09-00-00-01-00-leython-dc-mc-1-volevo-mc-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20270220T070000Z
+DTEND:20270220T071500Z
+SUMMARY:Reistijd Meisjes C 1 naar De Bloemerd
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (17 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-02-20t09-00-00-01-00-leython-dc-mc-1-volevo-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270220T080000Z
+DTEND:20270220T100000Z
+SUMMARY:Meisjes C 1 uit tegen Leython DC MC 1
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2027-02-20t09-00-00-01-00-leython-dc-mc-1-volevo-mc-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270220T100000Z
+DTEND:20270220T101500Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-03-06t12-30-00-01-00-volevo-mc-1-vv-utrecht-jc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270306T113000Z
+DTEND:20270306T133000Z
+SUMMARY:Meisjes C 1 thuis tegen VV Utrecht JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2027-03-20t13-30-00-01-00-vv-utrecht-jc-1-volevo-mc-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T104500Z
+DTEND:20270320T114500Z
+SUMMARY:Reistijd Meisjes C 1 naar Galgenwaard Sportcentrum
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 60 minuten (67 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-03-20t13-30-00-01-00-vv-utrecht-jc-1-volevo-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T123000Z
+DTEND:20270320T143000Z
+SUMMARY:Meisjes C 1 uit tegen VV Utrecht JC 1
+LOCATION:Galgenwaard Sportcentrum\, Herculesplein 341\, 3584AA\, Utrecht
+DESCRIPTION:Veld 10\nDit staat bij Nevobo nog als concept en kan verandere
+ n.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2027-03-20t13-30-00-01-00-vv-utrecht-jc-1-volevo-mc-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T143000Z
+DTEND:20270320T153000Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:Galgenwaard Sportcentrum\, Herculesplein 341\, 3584AA\, Utrecht
+DESCRIPTION:Ongeveer 60 minuten (67 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-04-03t12-30-00-02-00-volevo-mc-1-leython-dc-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T103000Z
+DTEND:20270403T123000Z
+SUMMARY:Meisjes C 1 thuis tegen Leython DC MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-heen-2027-04-10t09-00-00-02-00-prima-donna-kaas-huizen-jc-1-volev
+ o-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270410T050000Z
+DTEND:20270410T061500Z
+SUMMARY:Reistijd Meisjes C 1 naar Prima Donna Kaas Arena
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 75 minuten (82 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-04-10t09-00-00-02-00-prima-donna-kaas-huizen-jc-1-volevo-mc-
+ 1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270410T070000Z
+DTEND:20270410T090000Z
+SUMMARY:Meisjes C 1 uit tegen Prima Donna Kaas Huizen JC 1
+LOCATION:Prima Donna Kaas Arena\, Korenwolf 33\, 1273ND\, Huizen
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-terug-2027-04-10t09-00-00-02-00-prima-donna-kaas-huizen-jc-1-vole
+ vo-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270410T090000Z
+DTEND:20270410T101500Z
+SUMMARY:Reistijd Meisjes C 1 terug naar De Fluit
+LOCATION:Prima Donna Kaas Arena\, Korenwolf 33\, 1273ND\, Huizen
+DESCRIPTION:Ongeveer 75 minuten (82 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-2027-04-24t12-30-00-02-00-volevo-mc-1-prima-donna-kaas-huizen-jc-
+ 1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270424T103000Z
+DTEND:20270424T123000Z
+SUMMARY:Meisjes C 1 thuis tegen Prima Donna Kaas Huizen JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-beurt-2026-10-03t15-00-00-02-00-volevo-ja-1-dosko-thor-ja-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T130000Z
+DTEND:20261003T150000Z
+SUMMARY:Meisjes C 1: tellen bij JA 1 tegen Dosko/Thor JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-beurt-2026-10-03t15-00-00-02-00-volevo-ma-4-volevo-ma-3@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T130000Z
+DTEND:20261003T150000Z
+SUMMARY:Meisjes C 1: tellen bij MA 4 tegen MA 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-beurt-2026-10-17t15-00-00-02-00-volevo-ma-4-inter-rijswijk-ma-2@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T130000Z
+DTEND:20261017T150000Z
+SUMMARY:Meisjes C 1: tellen bij MA 4 tegen Inter Rijswijk MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-1-beurt-2026-11-21t15-00-00-01-00-volevo-ja-2-liusna-ja-1@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T140000Z
+DTEND:20261121T160000Z
+SUMMARY:Meisjes C 1: tellen bij JA 2 tegen Liusna JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

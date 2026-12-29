@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO L4 2
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:l4-2-heen-2026-09-19t11-00-00-02-00-sovicos-l4-2-volevo-l4-2@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T081000Z
+DTEND:20260919T081500Z
+SUMMARY:Reistijd L4 2 naar De Limiet
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 5 minuten (7 km). Dit is een schatti
+ ng\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-2026-09-19t11-00-00-02-00-sovicos-l4-2-volevo-l4-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T090000Z
+DTEND:20260919T103000Z
+SUMMARY:L4 2: 3 wedstrijden
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:11:00 tegen Sovicos L4 2\n11:20 tegen VOLEVO L4 6\n12:00 tegen
+  Zovoc L4 6\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-terug-2026-09-19t11-00-00-02-00-sovicos-l4-2-volevo-l4-2@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T103500Z
+SUMMARY:Reistijd L4 2 terug naar De Fluit
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Ongeveer 5 minuten (7 km). Dit is een schatting\, zonder files
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-heen-2026-10-31t13-00-00-01-00-volevo-l4-1-volevo-l4-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T110000Z
+DTEND:20261031T111500Z
+SUMMARY:Reistijd L4 2 naar Tanthof
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (17 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-2026-10-31t13-00-00-01-00-volevo-l4-1-volevo-l4-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T120000Z
+DTEND:20261031T141000Z
+SUMMARY:L4 2: 4 wedstrijden
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:13:00 tegen VOLEVO L4 1\n13:40 tegen Kratos '08 L4 2\n14:00 te
+ gen Sovicos L4 1\n14:40 tegen Kratos '08 L4 1\nActuele stand: https://vole
+ vo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-terug-2026-10-31t13-00-00-01-00-volevo-l4-1-volevo-l4-2@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T141000Z
+DTEND:20261031T142500Z
+SUMMARY:Reistijd L4 2 terug naar De Fluit
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-heen-2026-11-21t13-40-00-01-00-volevo-l4-2-deo-l4-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T114500Z
+DTEND:20261121T115500Z
+SUMMARY:Reistijd L4 2 naar Houtrust sporthal
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (11 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-2026-11-21t13-40-00-01-00-volevo-l4-2-deo-l4-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T124000Z
+DTEND:20261121T135000Z
+SUMMARY:L4 2: 3 wedstrijden
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:13:40 tegen DEO L4 1\n14:00 tegen VELO L4 1\n14:20 tegen Zovoc
+  L4 10\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l4-2-terug-2026-11-21t13-40-00-01-00-volevo-l4-2-deo-l4-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T135000Z
+DTEND:20261121T140000Z
+SUMMARY:Reistijd L4 2 terug naar De Fluit
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

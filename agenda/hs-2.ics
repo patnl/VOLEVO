@@ -1,0 +1,346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Heren 2
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:hs-2-2026-09-05t13-00-00-02-00-leython-dc-hs-3-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260905T110000Z
+DTEND:20260905T130000Z
+SUMMARY:Heren 2 uit tegen Leython DC HS 3
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-09-11t21-30-00-02-00-monza-hs-1-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260911T193000Z
+DTEND:20260911T213000Z
+SUMMARY:Heren 2 uit tegen Monza HS 1
+LOCATION:De Wielepet\, Heijdseweg 9\, 2681VN\, Monster
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-09-19t17-30-00-02-00-volevo-hs-2-velo-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T153000Z
+DTEND:20260919T173000Z
+SUMMARY:Heren 2 thuis tegen VELO HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-09-25t21-00-00-02-00-kalinko-hs-3-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260925T190000Z
+DTEND:20260925T210000Z
+SUMMARY:Heren 2 uit tegen Kalinko HS 3
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-10-03t12-30-00-02-00-volevo-hs-2-deo-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T103000Z
+DTEND:20261003T123000Z
+SUMMARY:Heren 2 thuis tegen DEO HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-10-09t21-00-00-02-00-castellum-hs-1-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T190000Z
+DTEND:20261009T210000Z
+SUMMARY:Heren 2 uit tegen Castellum HS 1
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-10-14t21-00-00-02-00-velo-hs-2-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261014T190000Z
+DTEND:20261014T210000Z
+SUMMARY:Heren 2 uit tegen VELO HS 2
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-10-31t17-30-00-01-00-volevo-hs-2-monza-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T163000Z
+DTEND:20261031T183000Z
+SUMMARY:Heren 2 thuis tegen Monza HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-11-07t17-30-00-01-00-volevo-hs-2-vollingo-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T163000Z
+DTEND:20261107T183000Z
+SUMMARY:Heren 2 thuis tegen VollinGo HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-11-13t21-30-00-01-00-vvv-delta-hs-1-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261113T203000Z
+DTEND:20261113T223000Z
+SUMMARY:Heren 2 uit tegen VVV Delta HS 1
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-11-21t12-30-00-01-00-volevo-hs-2-dosko-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T113000Z
+DTEND:20261121T133000Z
+SUMMARY:Heren 2 thuis tegen Dosko HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-11-27t19-30-00-01-00-velo-hs-2-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T183000Z
+DTEND:20261127T203000Z
+SUMMARY:Heren 2 uit tegen VELO HS 2
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2026-12-12t17-30-00-01-00-volevo-hs-2-leython-dc-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T163000Z
+DTEND:20261212T183000Z
+SUMMARY:Heren 2 thuis tegen Leython DC HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-01-15t21-30-00-01-00-deo-hs-1-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270115T203000Z
+DTEND:20270115T223000Z
+SUMMARY:Heren 2 uit tegen DEO HS 1
+LOCATION:Jan Janssenhal\, Sportparkweg 34\, 2631GA\, Nootdorp
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-01-30t17-30-00-01-00-volevo-hs-2-castellum-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T163000Z
+DTEND:20270130T183000Z
+SUMMARY:Heren 2 thuis tegen Castellum HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-02-05t21-30-00-01-00-monza-hs-1-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270205T203000Z
+DTEND:20270205T223000Z
+SUMMARY:Heren 2 uit tegen Monza HS 1
+LOCATION:De Wielepet\, Heijdseweg 9\, 2681VN\, Monster
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-02-13t14-30-00-01-00-vollingo-hs-1-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T133000Z
+DTEND:20270213T153000Z
+SUMMARY:Heren 2 uit tegen VollinGo HS 1
+LOCATION:De Zebra\, Goverwellesingel 10\, 2807DZ\, Gouda
+DESCRIPTION:Veld H1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-03-13t17-30-00-01-00-volevo-hs-2-vvv-delta-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T163000Z
+DTEND:20270313T183000Z
+SUMMARY:Heren 2 thuis tegen VVV Delta HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-03-20t13-30-00-01-00-dosko-hs-1-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T123000Z
+DTEND:20270320T143000Z
+SUMMARY:Heren 2 uit tegen Dosko HS 1
+LOCATION:De Stolp\, Jan Steenlaan 16\, 2821VB\, Stolwijk
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-04-03t17-30-00-02-00-volevo-hs-2-velo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T153000Z
+DTEND:20270403T173000Z
+SUMMARY:Heren 2 thuis tegen VELO HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-04-09t21-30-00-02-00-leython-dc-hs-2-volevo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270409T193000Z
+DTEND:20270409T213000Z
+SUMMARY:Heren 2 uit tegen Leython DC HS 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-2027-04-17t12-30-00-02-00-volevo-hs-2-kalinko-hs-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T103000Z
+DTEND:20270417T123000Z
+SUMMARY:Heren 2 thuis tegen Kalinko HS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-09-12t15-00-00-02-00-volevo-ma-2-inter-rijswijk-ma-1@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T130000Z
+DTEND:20260912T150000Z
+SUMMARY:Heren 2: fluiten bij MA 2 tegen Inter Rijswijk MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-09-12t15-00-00-02-00-volevo-mb-1-zovoc-mb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T130000Z
+DTEND:20260912T150000Z
+SUMMARY:Heren 2: fluiten bij MB 1 tegen Zovoc MB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nLet op! Spelen hoofdklasse\nActuele s
+ tand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-10-03t15-00-00-02-00-volevo-ja-1-dosko-thor-ja-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T130000Z
+DTEND:20261003T150000Z
+SUMMARY:Heren 2: fluiten bij JA 1 tegen Dosko/Thor JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-10-03t15-00-00-02-00-volevo-ma-4-volevo-ma-3@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T130000Z
+DTEND:20261003T150000Z
+SUMMARY:Heren 2: fluiten bij MA 4 tegen MA 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-10-15t21-00-00-02-00-volevo-ds-3-inter-rijswijk-ds-3@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261015T190000Z
+DTEND:20261015T210000Z
+SUMMARY:Heren 2: tellen bij DS 3 tegen Inter Rijswijk DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nNieuw ingepland: bekerwedstrijd\nActuele sta
+ nd: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-10-31t12-30-00-01-00-volevo-ja-2-leython-dc-ja-2@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T113000Z
+DTEND:20261031T133000Z
+SUMMARY:Heren 2: fluiten bij JA 2 tegen Leython DC JA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-11-07t12-30-00-01-00-volevo-ma-3-leython-dc-ma-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T113000Z
+DTEND:20261107T133000Z
+SUMMARY:Heren 2: fluiten bij MA 3 tegen Leython DC MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-11-21t15-00-00-01-00-volevo-ja-2-liusna-ja-1@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T140000Z
+DTEND:20261121T160000Z
+SUMMARY:Heren 2: fluiten bij JA 2 tegen Liusna JA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-2-beurt-2026-12-17t21-00-00-01-00-volevo-hs-4-vch-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:Heren 2: fluiten en tellen bij HS 4 tegen VCH HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO L3 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:l3-1-2026-09-19t09-30-00-02-00-volevo-l3-1-netwerk-l3-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T073000Z
+DTEND:20260919T085000Z
+SUMMARY:L3 1: 4 wedstrijden
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:09:30 tegen Netwerk L3 1\n09:50 tegen VOLEVO L3 2\n10:00 tegen
+  Inter Rijswijk L3 5\n10:20 tegen Zovoc L3 1\nActuele stand: https://volev
+ o.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l3-1-2026-10-31t09-30-00-01-00-volevo-l3-1-zovoc-l3-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T083000Z
+DTEND:20261031T102000Z
+SUMMARY:L3 1: 5 wedstrijden
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:09:30 tegen Zovoc L3 1\n09:40 tegen Kalinko L3 1\n10:20 tegen 
+ Netwerk L3 1\n10:40 tegen Netwerk L3 3\n10:50 tegen Netwerk L3 2\nActuele 
+ stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l3-1-2026-11-21t10-30-00-01-00-volevo-l3-1-netwerk-l3-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T093000Z
+DTEND:20261121T111000Z
+SUMMARY:L3 1: 5 wedstrijden
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:10:30 tegen Netwerk L3 4\n10:50 tegen VOLEVO L3 5\n11:20 tegen
+  Inter Rijswijk L3 2\n11:30 tegen Zovoc L3 1\n11:40 tegen Netwerk L3 5\nAc
+ tuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

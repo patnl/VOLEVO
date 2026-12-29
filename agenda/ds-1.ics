@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Dames 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ds-1-2026-09-05t17-00-00-02-00-merkala-zaanstad-ds-1-volevo-ds-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260905T150000Z
+DTEND:20260905T170000Z
+SUMMARY:Dames 1 uit tegen Merkala Zaanstad DS 1
+LOCATION:Topsportcentrum De Koog\, Wezelstraat 7\, 1541LZ\, Koog aan de Za
+ an
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-09-12t16-30-00-02-00-inter-rijswijk-ds-1-volevo-ds-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T143000Z
+DTEND:20260912T163000Z
+SUMMARY:Dames 1 uit tegen Inter Rijswijk DS 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-09-19t17-30-00-02-00-volevo-ds-1-van-rhijn-bouw-leython-dc-d
+ s-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T153000Z
+DTEND:20260919T173000Z
+SUMMARY:Dames 1 thuis tegen Van Rhijn Bouw Leython DC DS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-09-26t13-00-00-02-00-sliedrecht-sport-ds-3-volevo-ds-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260926T110000Z
+DTEND:20260926T130000Z
+SUMMARY:Dames 1 uit tegen Sliedrecht Sport DS 3
+LOCATION:De Basis\, Benedenveer 3\, 3363AW\, Sliedrecht
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-10-03t17-30-00-02-00-volevo-ds-1-zaanstad-ds-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T153000Z
+DTEND:20261003T173000Z
+SUMMARY:Dames 1 thuis tegen Zaanstad DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-10-10t14-00-00-02-00-volley-zuid-ds-1-volevo-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T120000Z
+DTEND:20261010T140000Z
+SUMMARY:Dames 1 uit tegen Volley Zuid DS 1
+LOCATION:Sporthal Stadionpark\, Marathonstraat 5\, 3078XX\, Rotterdam
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-10-31t17-30-00-01-00-volevo-ds-1-vc-wik-groot-ammers-ds-1@vo
+ levo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T163000Z
+DTEND:20261031T183000Z
+SUMMARY:Dames 1 thuis tegen VC WIK Groot-Ammers DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-11-07t17-30-00-01-00-volevo-ds-1-vollingo-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T163000Z
+DTEND:20261107T183000Z
+SUMMARY:Dames 1 thuis tegen VollinGo DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-11-12t21-30-00-01-00-goedemiddag-erasmus-volley-ds-1-volevo-
+ ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261112T203000Z
+DTEND:20261112T223000Z
+SUMMARY:Dames 1 uit tegen Goedemiddag! - Erasmus Volley DS 1
+LOCATION:Woudestein\, Burgemeester Oudlaan 50\, 3062PA\, Rotterdam
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-11-21t17-30-00-01-00-volevo-ds-1-next-volley-dordrecht-ds-2@
+ volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T163000Z
+DTEND:20261121T183000Z
+SUMMARY:Dames 1 thuis tegen Next Volley Dordrecht DS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-11-28t13-30-00-01-00-van-rhijn-bouw-leython-dc-ds-2-volevo-d
+ s-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261128T123000Z
+DTEND:20261128T143000Z
+SUMMARY:Dames 1 uit tegen Van Rhijn Bouw Leython DC DS 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2026-12-12t17-30-00-01-00-volevo-ds-1-inter-rijswijk-ds-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T163000Z
+DTEND:20261212T183000Z
+SUMMARY:Dames 1 thuis tegen Inter Rijswijk DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-01-16t13-00-00-01-00-zaanstad-ds-3-volevo-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270116T120000Z
+DTEND:20270116T140000Z
+SUMMARY:Dames 1 uit tegen Zaanstad DS 3
+LOCATION:Topsportcentrum De Koog\, Wezelstraat 7\, 1541LZ\, Koog aan de Za
+ an
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-01-30t17-30-00-01-00-volevo-ds-1-volley-zuid-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T163000Z
+DTEND:20270130T183000Z
+SUMMARY:Dames 1 thuis tegen Volley Zuid DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-02-06t15-45-00-01-00-vc-wik-groot-ammers-ds-1-volevo-ds-1@vo
+ levo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270206T144500Z
+DTEND:20270206T164500Z
+SUMMARY:Dames 1 uit tegen VC WIK Groot-Ammers DS 1
+LOCATION:De Reiger\, De Boomgaard 3\, 2964AV\, Groot-Ammers
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-02-13t16-45-00-01-00-vollingo-ds-1-volevo-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T154500Z
+DTEND:20270213T174500Z
+SUMMARY:Dames 1 uit tegen VollinGo DS 1
+LOCATION:De Zebra\, Goverwellesingel 10\, 2807DZ\, Gouda
+DESCRIPTION:Veld H1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-03-04t21-00-00-01-00-volevo-ds-1-goedemiddag-erasmus-volley-
+ ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270304T200000Z
+DTEND:20270304T220000Z
+SUMMARY:Dames 1 thuis tegen Goedemiddag! - Erasmus Volley DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-03-20t15-00-00-01-00-next-volley-dordrecht-ds-2-volevo-ds-1@
+ volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T140000Z
+DTEND:20270320T160000Z
+SUMMARY:Dames 1 uit tegen Next Volley Dordrecht DS 2
+LOCATION:De Dijk\, Sportcomplex Schenkeldijk 10\, 3328LE\, Dordrecht
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-04-03t17-30-00-02-00-volevo-ds-1-van-rhijn-bouw-leython-dc-d
+ s-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T153000Z
+DTEND:20270403T173000Z
+SUMMARY:Dames 1 thuis tegen Van Rhijn Bouw Leython DC DS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-04-10t16-30-00-02-00-inter-rijswijk-ds-1-volevo-ds-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270410T143000Z
+DTEND:20270410T163000Z
+SUMMARY:Dames 1 uit tegen Inter Rijswijk DS 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-2027-04-17t17-30-00-02-00-volevo-ds-1-sliedrecht-sport-ds-3@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T153000Z
+DTEND:20270417T173000Z
+SUMMARY:Dames 1 thuis tegen Sliedrecht Sport DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 7\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-09-03t21-00-00-02-00-volevo-ds-3-skc-ds-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260903T190000Z
+DTEND:20260903T210000Z
+SUMMARY:Dames 1: fluiten bij DS 3 tegen SKC DS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-09-10t21-00-00-02-00-volevo-ds-3-volleybaldirect-gemin
+ i-kangeroes-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260910T190000Z
+DTEND:20260910T210000Z
+SUMMARY:Dames 1: tellen bij DS 3 tegen Volleybaldirect/Gemini-Kangeroes DS
+  1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-09-19t12-30-00-02-00-volevo-ja-1-zvh-ja-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Dames 1: fluiten bij JA 1 tegen ZVH JA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-09-19t12-30-00-02-00-volevo-jb-2-vvv-delta-jb-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Dames 1: fluiten bij JB 2 tegen VVV Delta JB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-09-19t12-30-00-02-00-volevo-ma-3-kalinko-ma-1@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Dames 1: fluiten bij MA 3 tegen Kalinko MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-10-01t21-00-00-02-00-volevo-ds-3-irene-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261001T190000Z
+DTEND:20261001T210000Z
+SUMMARY:Dames 1: tellen bij DS 3 tegen Irene DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-10-01t21-00-00-02-00-volevo-ds-4-vcs-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261001T190000Z
+DTEND:20261001T210000Z
+SUMMARY:Dames 1: tellen bij DS 4 tegen VCS DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-10-03t12-30-00-02-00-volevo-ma-2-kalinko-ma-2@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T103000Z
+DTEND:20261003T123000Z
+SUMMARY:Dames 1: fluiten bij MA 2 tegen Kalinko MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-10-31t12-30-00-01-00-volevo-ma-2-zovoc-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T113000Z
+DTEND:20261031T133000Z
+SUMMARY:Dames 1: fluiten bij MA 2 tegen Zovoc MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-11-07t12-30-00-01-00-volevo-mb-1-spaarnestad-mb-1@vole
+ vo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T113000Z
+DTEND:20261107T133000Z
+SUMMARY:Dames 1: fluiten bij MB 1 tegen Spaarnestad MB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nLet op! Spelen hoofdklasse\nActuele stand: h
+ ttps://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ds-1-beurt-2026-11-19t21-00-00-01-00-volevo-ds-3-majella-ds-1@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261119T200000Z
+DTEND:20261119T220000Z
+SUMMARY:Dames 1: tellen bij DS 3 tegen Majella DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4 groot\nActuele stand: https://volevo.app/ap
+ p/team.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Jongens B 2
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:jb-2-2026-09-12t15-00-00-02-00-volevo-jb-2-netwerk-jb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T130000Z
+DTEND:20260912T150000Z
+SUMMARY:Jongens B 2 thuis tegen Netwerk JB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-09-19t12-30-00-02-00-volevo-jb-2-vvv-delta-jb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Jongens B 2 thuis tegen VVV Delta JB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-10-03t13-00-00-02-00-kratos-08-jb-1-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T110000Z
+DTEND:20261003T130000Z
+SUMMARY:Jongens B 2 uit tegen Kratos '08 JB 1
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-10-09t19-00-00-02-00-kalinko-jb-2-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T170000Z
+DTEND:20261009T190000Z
+SUMMARY:Jongens B 2 uit tegen Kalinko JB 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-10-17t17-30-00-02-00-volevo-jb-2-velo-jb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T153000Z
+DTEND:20261017T173000Z
+SUMMARY:Jongens B 2 thuis tegen VELO JB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-11-07t15-00-00-01-00-volevo-jb-2-kratos-08-jb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T140000Z
+DTEND:20261107T160000Z
+SUMMARY:Jongens B 2 thuis tegen Kratos '08 JB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-11-14t14-30-00-01-00-velo-jb-1-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261114T133000Z
+DTEND:20261114T153000Z
+SUMMARY:Jongens B 2 uit tegen VELO JB 1
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-11-21t17-30-00-01-00-volevo-jb-2-kalinko-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T163000Z
+DTEND:20261121T183000Z
+SUMMARY:Jongens B 2 thuis tegen Kalinko JB 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-11-27t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T183000Z
+DTEND:20261127T203000Z
+SUMMARY:Jongens B 2 uit tegen Netwerk JB 1
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2026-12-12t13-30-00-01-00-vvv-delta-jb-1-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T123000Z
+DTEND:20261212T143000Z
+SUMMARY:Jongens B 2 uit tegen VVV Delta JB 1
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-01-23t12-30-00-01-00-volevo-jb-2-zovoc-jb-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270123T113000Z
+DTEND:20270123T133000Z
+SUMMARY:Jongens B 2 thuis tegen Zovoc JB 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-01-30t12-30-00-01-00-volevo-jb-2-kalinko-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T113000Z
+DTEND:20270130T133000Z
+SUMMARY:Jongens B 2 thuis tegen Kalinko JB 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-02-06t00-00-00-01-00-kratos-08-jb-1-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Jongens B 2 uit tegen Kratos '08 JB 1
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:Veld H1\nDe aanvangstijd is nog niet bekend.\nDit staat bij Ne
+ vobo nog als concept en kan veranderen.\nActuele stand: https://volevo.app
+ /app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-02-12t19-30-00-01-00-netwerk-jb-1-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T183000Z
+DTEND:20270212T203000Z
+SUMMARY:Jongens B 2 uit tegen Netwerk JB 1
+LOCATION:Viergang\, Sportlaan 1\, 2641AZ\, Pijnacker
+DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-03-06t12-30-00-01-00-volevo-jb-2-kratos-08-jb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270306T113000Z
+DTEND:20270306T133000Z
+SUMMARY:Jongens B 2 thuis tegen Kratos '08 JB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-03-13t12-30-00-01-00-volevo-jb-2-zovoc-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T113000Z
+DTEND:20270313T133000Z
+SUMMARY:Jongens B 2 thuis tegen Zovoc JB 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-03-20t12-30-00-01-00-kalinko-jb-2-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T113000Z
+DTEND:20270320T133000Z
+SUMMARY:Jongens B 2 uit tegen Kalinko JB 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-04-03t12-30-00-02-00-volevo-jb-2-netwerk-jb-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T103000Z
+DTEND:20270403T123000Z
+SUMMARY:Jongens B 2 thuis tegen Netwerk JB 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-04-10t14-00-00-02-00-zovoc-jb-2-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270410T120000Z
+DTEND:20270410T140000Z
+SUMMARY:Jongens B 2 uit tegen Zovoc JB 2
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-2027-04-17t14-30-00-02-00-velo-jb-1-volevo-jb-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T123000Z
+DTEND:20270417T143000Z
+SUMMARY:Jongens B 2 uit tegen VELO JB 1
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-beurt-2026-09-19t15-00-00-02-00-volevo-hs-1-ancora-rvv-hs-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T130000Z
+DTEND:20260919T150000Z
+SUMMARY:Jongens B 2: tellen bij HS 1 tegen Ancora RVV HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-beurt-2026-09-19t15-00-00-02-00-volevo-ma-5-wvv-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T130000Z
+DTEND:20260919T150000Z
+SUMMARY:Jongens B 2: tellen bij MA 5 tegen WVV MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-beurt-2026-11-07t12-30-00-01-00-volevo-ds-4-inter-rijswijk-ds-3@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T113000Z
+DTEND:20261107T133000Z
+SUMMARY:Jongens B 2: tellen bij DS 4 tegen Inter Rijswijk DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jb-2-beurt-2026-11-07t17-30-00-01-00-volevo-hs-2-vollingo-hs-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T163000Z
+DTEND:20261107T183000Z
+SUMMARY:Jongens B 2: tellen bij HS 2 tegen VollinGo HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

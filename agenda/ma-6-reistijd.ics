@@ -1,0 +1,481 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Meisjes A 6
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ma-6-2026-09-12t12-30-00-02-00-volevo-ma-6-vvv-delta-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T103000Z
+DTEND:20260912T123000Z
+SUMMARY:Meisjes A 6 thuis tegen VVV Delta MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-09-19t12-30-00-02-00-volevo-ma-6-zovoc-ma-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T103000Z
+DTEND:20260919T123000Z
+SUMMARY:Meisjes A 6 thuis tegen Zovoc MA 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2026-09-26t16-00-00-02-00-monza-ma-1-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260926T125500Z
+DTEND:20260926T131500Z
+SUMMARY:Reistijd Meisjes A 6 naar De Wielepet
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 20 minuten (22 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-09-26t16-00-00-02-00-monza-ma-1-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260926T140000Z
+DTEND:20260926T160000Z
+SUMMARY:Meisjes A 6 uit tegen Monza MA 1
+LOCATION:De Wielepet\, Heijdseweg 9\, 2681VN\, Monster
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2026-09-26t16-00-00-02-00-monza-ma-1-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260926T160000Z
+DTEND:20260926T162000Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:De Wielepet\, Heijdseweg 9\, 2681VN\, Monster
+DESCRIPTION:Ongeveer 20 minuten (22 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2026-10-10t16-00-00-02-00-zovoc-ma-3-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T131000Z
+DTEND:20261010T131500Z
+SUMMARY:Reistijd Meisjes A 6 naar De Limiet
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 5 minuten (7 km). Dit is een schatti
+ ng\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-10-10t16-00-00-02-00-zovoc-ma-3-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T140000Z
+DTEND:20261010T160000Z
+SUMMARY:Meisjes A 6 uit tegen Zovoc MA 3
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2026-10-10t16-00-00-02-00-zovoc-ma-3-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T160000Z
+DTEND:20261010T160500Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Ongeveer 5 minuten (7 km). Dit is een schatting\, zonder files
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-10-17t15-00-00-02-00-volevo-ma-6-kratos-08-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T130000Z
+DTEND:20261017T150000Z
+SUMMARY:Meisjes A 6 thuis tegen Kratos '08 MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-10-31t15-00-00-01-00-volevo-ma-6-monza-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T140000Z
+DTEND:20261031T160000Z
+SUMMARY:Meisjes A 6 thuis tegen Monza MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2026-11-07t17-00-00-01-00-kratos-08-ma-1-volevo-ma-6@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T150000Z
+DTEND:20261107T151500Z
+SUMMARY:Reistijd Meisjes A 6 naar Tanthof
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (17 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-11-07t17-00-00-01-00-kratos-08-ma-1-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T160000Z
+DTEND:20261107T180000Z
+SUMMARY:Meisjes A 6 uit tegen Kratos '08 MA 1
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2026-11-07t17-00-00-01-00-kratos-08-ma-1-volevo-ma-6@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T180000Z
+DTEND:20261107T181500Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-11-21t17-30-00-01-00-volevo-ma-6-kalinko-ma-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T163000Z
+DTEND:20261121T183000Z
+SUMMARY:Meisjes A 6 thuis tegen Kalinko MA 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2026-11-28t15-30-00-01-00-vvv-delta-ma-1-volevo-ma-6@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261128T133000Z
+DTEND:20261128T134500Z
+SUMMARY:Reistijd Meisjes A 6 naar Kerkpolder
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (16 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-11-28t15-30-00-01-00-vvv-delta-ma-1-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261128T143000Z
+DTEND:20261128T163000Z
+SUMMARY:Meisjes A 6 uit tegen VVV Delta MA 1
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2026-11-28t15-30-00-01-00-vvv-delta-ma-1-volevo-ma-6@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20261128T163000Z
+DTEND:20261128T164500Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:Kerkpolder\, Kerkpolderweg 14\, 2625EB\, Delft
+DESCRIPTION:Ongeveer 15 minuten (16 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2026-12-12t14-30-00-01-00-kalinko-ma-4-volevo-ma-6@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T123500Z
+DTEND:20261212T124500Z
+SUMMARY:Reistijd Meisjes A 6 naar Houtrust sporthal
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (11 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2026-12-12t14-30-00-01-00-kalinko-ma-4-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T133000Z
+DTEND:20261212T153000Z
+SUMMARY:Meisjes A 6 uit tegen Kalinko MA 4
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2026-12-12t14-30-00-01-00-kalinko-ma-4-volevo-ma-6@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T153000Z
+DTEND:20261212T154000Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2027-01-16t12-30-00-01-00-kalinko-ma-5-volevo-ma-6@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20270116T103500Z
+DTEND:20270116T104500Z
+SUMMARY:Reistijd Meisjes A 6 naar Houtrust sporthal
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (11 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-01-16t12-30-00-01-00-kalinko-ma-5-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270116T113000Z
+DTEND:20270116T133000Z
+SUMMARY:Meisjes A 6 uit tegen Kalinko MA 5
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2027-01-16t12-30-00-01-00-kalinko-ma-5-volevo-ma-6@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20270116T133000Z
+DTEND:20270116T134000Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-01-23t12-30-00-01-00-volevo-ma-6-zvh-ma-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270123T113000Z
+DTEND:20270123T133000Z
+SUMMARY:Meisjes A 6 thuis tegen ZVH MA 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-01-30t12-30-00-01-00-volevo-ma-6-vollingo-ma-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T113000Z
+DTEND:20270130T133000Z
+SUMMARY:Meisjes A 6 thuis tegen VollinGo MA 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2027-02-13t12-15-00-01-00-zvh-ma-3-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T101000Z
+DTEND:20270213T103000Z
+SUMMARY:Reistijd Meisjes A 6 naar Swanla
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 20 minuten (20 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-02-13t12-15-00-01-00-zvh-ma-3-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T111500Z
+DTEND:20270213T131500Z
+SUMMARY:Meisjes A 6 uit tegen ZVH MA 3
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2027-02-13t12-15-00-01-00-zvh-ma-3-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270213T131500Z
+DTEND:20270213T133500Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:Swanla\, Burgemeester Klinkhamerweg 86\, 2761BJ\, Zevenhuizen ZH
+DESCRIPTION:Ongeveer 20 minuten (20 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2027-03-05t19-30-00-01-00-sovicos-ma-1-volevo-ma-6@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20270305T173500Z
+DTEND:20270305T174500Z
+SUMMARY:Reistijd Meisjes A 6 naar Steenwijklaan
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (12 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-03-05t19-30-00-01-00-sovicos-ma-1-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270305T183000Z
+DTEND:20270305T203000Z
+SUMMARY:Meisjes A 6 uit tegen Sovicos MA 1
+LOCATION:Steenwijklaan\, Steenwijklaan 16\, 2541RL\, 's-Gravenhage
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2027-03-05t19-30-00-01-00-sovicos-ma-1-volevo-ma-6@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20270305T203000Z
+DTEND:20270305T204000Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:Steenwijklaan\, Steenwijklaan 16\, 2541RL\, 's-Gravenhage
+DESCRIPTION:Ongeveer 10 minuten (12 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-heen-2027-04-03t14-30-00-02-00-vollingo-ma-3-volevo-ma-6@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T111500Z
+DTEND:20270403T114500Z
+SUMMARY:Reistijd Meisjes A 6 naar De Zebra
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 30 minuten (34 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-04-03t14-30-00-02-00-vollingo-ma-3-volevo-ma-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T123000Z
+DTEND:20270403T143000Z
+SUMMARY:Meisjes A 6 uit tegen VollinGo MA 3
+LOCATION:De Zebra\, Goverwellesingel 10\, 2807DZ\, Gouda
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-terug-2027-04-03t14-30-00-02-00-vollingo-ma-3-volevo-ma-6@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T143000Z
+DTEND:20270403T150000Z
+SUMMARY:Reistijd Meisjes A 6 terug naar De Fluit
+LOCATION:De Zebra\, Goverwellesingel 10\, 2807DZ\, Gouda
+DESCRIPTION:Ongeveer 30 minuten (34 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-04-17t12-30-00-02-00-volevo-ma-6-kalinko-ma-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T103000Z
+DTEND:20270417T123000Z
+SUMMARY:Meisjes A 6 thuis tegen Kalinko MA 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-2027-04-24t12-30-00-02-00-volevo-ma-6-sovicos-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270424T103000Z
+DTEND:20270424T123000Z
+SUMMARY:Meisjes A 6 thuis tegen Sovicos MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-beurt-2026-09-12t15-00-00-02-00-volevo-mc-5-castellum-mc-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T130000Z
+DTEND:20260912T150000Z
+SUMMARY:Meisjes A 6: fluiten bij MC 5 tegen Castellum MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nNo show: overgenomen door DS 9\nActue
+ le stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-beurt-2026-10-17t12-30-00-02-00-volevo-ma-5-deo-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T103000Z
+DTEND:20261017T123000Z
+SUMMARY:Meisjes A 6: tellen bij MA 5 tegen DEO MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-beurt-2026-10-17t17-30-00-02-00-volevo-ja-1-inter-rijswijk-ja-2@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T153000Z
+DTEND:20261017T173000Z
+SUMMARY:Meisjes A 6: tellen bij JA 1 tegen Inter Rijswijk JA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-beurt-2026-11-21t15-00-00-01-00-volevo-ds-2-forza-hoogland-ds-1@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T140000Z
+DTEND:20261121T160000Z
+SUMMARY:Meisjes A 6: tellen bij DS 2 tegen Forza Hoogland DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-6-beurt-2026-11-21t15-00-00-01-00-volevo-ds-4-volleybaldirect-gemin
+ i-kangeroes-ds-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T140000Z
+DTEND:20261121T160000Z
+SUMMARY:Meisjes A 6: tellen bij DS 4 tegen Volleybaldirect/Gemini-Kangeroe
+ s DS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,541 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Heren 5
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:hs-5-2026-09-25t19-00-00-02-00-volevo-hs-5-punch-hs-6@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260925T170000Z
+DTEND:20260925T190000Z
+SUMMARY:Heren 5 thuis tegen Punch HS 6
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-10-09t21-00-00-02-00-volevo-hs-5-skc-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T190000Z
+DTEND:20261009T210000Z
+SUMMARY:Heren 5 thuis tegen SKC HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2026-10-17t15-30-00-02-00-donar-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T123000Z
+DTEND:20261017T124500Z
+SUMMARY:Reistijd Heren 5 naar Broekplein
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (16 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-10-17t15-30-00-02-00-donar-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T133000Z
+DTEND:20261017T153000Z
+SUMMARY:Heren 5 uit tegen Donar HS 2
+LOCATION:Broekplein\, Broekplein 2\, 2318TJ\, Leiden
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2026-10-17t15-30-00-02-00-donar-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T153000Z
+DTEND:20261017T154500Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:Broekplein\, Broekplein 2\, 2318TJ\, Leiden
+DESCRIPTION:Ongeveer 15 minuten (16 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2026-10-31t14-00-00-01-00-zovoc-hs-3-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T121000Z
+DTEND:20261031T121500Z
+SUMMARY:Reistijd Heren 5 naar De Limiet
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 5 minuten (7 km). Dit is een schatti
+ ng\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-10-31t14-00-00-01-00-zovoc-hs-3-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T130000Z
+DTEND:20261031T150000Z
+SUMMARY:Heren 5 uit tegen Zovoc HS 3
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2026-10-31t14-00-00-01-00-zovoc-hs-3-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T150000Z
+DTEND:20261031T150500Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Ongeveer 5 minuten (7 km). Dit is een schatting\, zonder files
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2026-11-06t21-00-00-01-00-novo-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261106T185500Z
+DTEND:20261106T191500Z
+SUMMARY:Reistijd Heren 5 naar Sportpark Duinwetering
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 20 minuten (22 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-11-06t21-00-00-01-00-novo-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261106T200000Z
+DTEND:20261106T220000Z
+SUMMARY:Heren 5 uit tegen NOVO HS 2
+LOCATION:Sportpark Duinwetering\, Duinwetering 105\, 2203HM\, Noordwijk ZH
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2026-11-06t21-00-00-01-00-novo-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261106T220000Z
+DTEND:20261106T222000Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:Sportpark Duinwetering\, Duinwetering 105\, 2203HM\, Noordwijk ZH
+DESCRIPTION:Ongeveer 20 minuten (22 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-11-13t21-00-00-01-00-volevo-hs-5-castellum-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261113T200000Z
+DTEND:20261113T220000Z
+SUMMARY:Heren 5 thuis tegen Castellum HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 3\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2026-11-20t21-00-00-01-00-ancora-rvv-hs-2-volevo-hs-5@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20261120T190000Z
+DTEND:20261120T191500Z
+SUMMARY:Reistijd Heren 5 naar Boorsmazaal
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (16 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-11-20t21-00-00-01-00-ancora-rvv-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261120T200000Z
+DTEND:20261120T220000Z
+SUMMARY:Heren 5 uit tegen Ancora RVV HS 2
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2026-11-20t21-00-00-01-00-ancora-rvv-hs-2-volevo-hs-5@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261120T220000Z
+DTEND:20261120T221500Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:Boorsmazaal\, Zwanenburgstraat 61\, 2225DZ\, Katwijk ZH
+DESCRIPTION:Ongeveer 15 minuten (16 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-11-27t21-00-00-01-00-volevo-hs-5-ggv-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T200000Z
+DTEND:20261127T220000Z
+SUMMARY:Heren 5 thuis tegen GGV HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2026-12-04t20-00-00-01-00-ggv-hs-1-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261204T180500Z
+DTEND:20261204T181500Z
+SUMMARY:Reistijd Heren 5 naar Sportcomplex 1574
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (11 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-12-04t20-00-00-01-00-ggv-hs-1-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261204T190000Z
+DTEND:20261204T210000Z
+SUMMARY:Heren 5 uit tegen GGV HS 1
+LOCATION:Sportcomplex 1574\, Telderskade 399\, 2321TR\, Leiden
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2026-12-04t20-00-00-01-00-ggv-hs-1-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261204T210000Z
+DTEND:20261204T211000Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:Sportcomplex 1574\, Telderskade 399\, 2321TR\, Leiden
+DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2026-12-11t19-15-00-01-00-setumup-hs-1-volevo-hs-5@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261211T170000Z
+DTEND:20261211T173000Z
+SUMMARY:Reistijd Heren 5 naar Het Spant
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 30 minuten (31 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-12-11t19-15-00-01-00-setumup-hs-1-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261211T181500Z
+DTEND:20261211T201500Z
+SUMMARY:Heren 5 uit tegen Setumup HS 1
+LOCATION:Het Spant\, Larikslaan 20\, 2451BV\, Leimuiden
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2026-12-11t19-15-00-01-00-setumup-hs-1-volevo-hs-5@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261211T201500Z
+DTEND:20261211T204500Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:Het Spant\, Larikslaan 20\, 2451BV\, Leimuiden
+DESCRIPTION:Ongeveer 30 minuten (31 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2026-12-18t19-30-00-01-00-castellum-hs-2-volevo-hs-5@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261218T172000Z
+DTEND:20261218T174500Z
+SUMMARY:Reistijd Heren 5 naar Sporthal de Meteoor
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 25 minuten (25 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2026-12-18t19-30-00-01-00-castellum-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261218T183000Z
+DTEND:20261218T203000Z
+SUMMARY:Heren 5 uit tegen Castellum HS 2
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2026-12-18t19-30-00-01-00-castellum-hs-2-volevo-hs-5@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20261218T203000Z
+DTEND:20261218T205500Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:Ongeveer 25 minuten (25 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2027-01-15t21-00-00-01-00-volevo-hs-5-donar-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270115T200000Z
+DTEND:20270115T220000Z
+SUMMARY:Heren 5 thuis tegen Donar HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2027-01-29t21-30-00-01-00-skc-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270129T193500Z
+DTEND:20270129T194500Z
+SUMMARY:Reistijd Heren 5 naar Universitair SC
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (12 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2027-01-29t21-30-00-01-00-skc-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270129T203000Z
+DTEND:20270129T223000Z
+SUMMARY:Heren 5 uit tegen SKC HS 2
+LOCATION:Universitair SC\, Goliuspad 22\, 2333BH\, Leiden
+DESCRIPTION:Veld 3\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2027-01-29t21-30-00-01-00-skc-hs-2-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270129T223000Z
+DTEND:20270129T224000Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:Universitair SC\, Goliuspad 22\, 2333BH\, Leiden
+DESCRIPTION:Ongeveer 10 minuten (12 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2027-02-05t21-00-00-01-00-volevo-hs-5-zovoc-hs-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270205T200000Z
+DTEND:20270205T220000Z
+SUMMARY:Heren 5 thuis tegen Zovoc HS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2027-02-12t21-00-00-01-00-volevo-hs-5-novo-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T200000Z
+DTEND:20270212T220000Z
+SUMMARY:Heren 5 thuis tegen NOVO HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2027-03-19t19-00-00-01-00-volevo-hs-5-ancora-rvv-hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270319T180000Z
+DTEND:20270319T200000Z
+SUMMARY:Heren 5 thuis tegen Ancora RVV HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2027-04-09t19-00-00-02-00-volevo-hs-5-setumup-hs-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270409T170000Z
+DTEND:20270409T190000Z
+SUMMARY:Heren 5 thuis tegen Setumup HS 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-heen-2027-04-17t14-00-00-02-00-punch-hs-6-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T110000Z
+DTEND:20270417T111500Z
+SUMMARY:Reistijd Heren 5 naar TU-Sportcentrum
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (14 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-2027-04-17t14-00-00-02-00-punch-hs-6-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T120000Z
+DTEND:20270417T140000Z
+SUMMARY:Heren 5 uit tegen Punch HS 6
+LOCATION:TU-Sportcentrum\, Mekelweg 8\, 2628CD\, Delft
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-terug-2027-04-17t14-00-00-02-00-punch-hs-6-volevo-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270417T140000Z
+DTEND:20270417T141500Z
+SUMMARY:Reistijd Heren 5 terug naar De Fluit
+LOCATION:TU-Sportcentrum\, Mekelweg 8\, 2628CD\, Delft
+DESCRIPTION:Ongeveer 15 minuten (14 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-09-19t15-00-00-02-00-volevo-ma-5-wvv-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T130000Z
+DTEND:20260919T150000Z
+SUMMARY:Heren 5: fluiten bij MA 5 tegen WVV MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-09-25t21-00-00-02-00-volevo-hs-4-jupiter-hs-2@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20260925T190000Z
+DTEND:20260925T210000Z
+SUMMARY:Heren 5: fluiten bij HS 4 tegen Jupiter HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-10-09t19-00-00-02-00-volevo-ds-7-sovicos-ds-3@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T170000Z
+DTEND:20261009T190000Z
+SUMMARY:Heren 5: fluiten bij DS 7 tegen Sovicos DS 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-10-09t19-00-00-02-00-volevo-hs-4-punch-hs-5@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261009T170000Z
+DTEND:20261009T190000Z
+SUMMARY:Heren 5: fluiten en tellen bij HS 4 tegen Punch HS 5
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-10-15t21-00-00-02-00-volevo-ds-9-sovicos-ds-7@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261015T190000Z
+DTEND:20261015T210000Z
+SUMMARY:Heren 5: fluiten en tellen bij DS 9 tegen Sovicos DS 7
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-10-15t21-00-00-02-00-volevo-hs-6-skc-hs-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261015T190000Z
+DTEND:20261015T210000Z
+SUMMARY:Heren 5: tellen bij HS 6 tegen SKC HS 8
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-11-07t15-00-00-01-00-volevo-ma-4-vsts-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T140000Z
+DTEND:20261107T160000Z
+SUMMARY:Heren 5: fluiten bij MA 4 tegen VSTS MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-11-21t17-30-00-01-00-volevo-jb-2-kalinko-jb-2@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T163000Z
+DTEND:20261121T183000Z
+SUMMARY:Heren 5: fluiten bij JB 2 tegen Kalinko JB 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-11-27t19-00-00-01-00-volevo-ds-7-timios-ds-2@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T180000Z
+DTEND:20261127T200000Z
+SUMMARY:Heren 5: fluiten bij DS 7 tegen Timios DS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-11-27t19-00-00-01-00-volevo-mc-1-inter-rijswijk-mc-1@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261127T180000Z
+DTEND:20261127T200000Z
+SUMMARY:Heren 5: fluiten bij MC 1 tegen Inter Rijswijk MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nLet op! Spelen hoofdklasse\nActuele stand: h
+ ttps://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hs-5-beurt-2026-12-12t12-30-00-01-00-volevo-mb-2-inter-rijswijk-mb-3@v
+ olevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:Heren 5: fluiten bij MB 2 tegen Inter Rijswijk MB 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

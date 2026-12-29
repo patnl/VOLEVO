@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Jongens C 2
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:jc-2-2027-01-23t12-30-00-01-00-volevo-jc-2-zovoc-mc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270123T113000Z
+DTEND:20270123T133000Z
+SUMMARY:Jongens C 2 thuis tegen Zovoc MC 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-2027-01-30t12-30-00-01-00-volevo-jc-2-kalinko-jc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270130T113000Z
+DTEND:20270130T133000Z
+SUMMARY:Jongens C 2 thuis tegen Kalinko JC 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-heen-2027-02-12t19-00-00-01-00-castellum-mc-3-volevo-jc-2@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T165000Z
+DTEND:20270212T171500Z
+SUMMARY:Reistijd Jongens C 2 naar Sporthal de Meteoor
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 25 minuten (25 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-2027-02-12t19-00-00-01-00-castellum-mc-3-volevo-jc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T180000Z
+DTEND:20270212T200000Z
+SUMMARY:Jongens C 2 uit tegen Castellum MC 3
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-terug-2027-02-12t19-00-00-01-00-castellum-mc-3-volevo-jc-2@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T200000Z
+DTEND:20270212T202500Z
+SUMMARY:Reistijd Jongens C 2 terug naar De Fluit
+LOCATION:Sporthal de Meteoor\, Henry Dunantweg 3\, 2402NM\, Alphen aan den
+  Rijn
+DESCRIPTION:Ongeveer 25 minuten (25 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-heen-2027-02-19t19-00-00-01-00-zovoc-mc-2-volevo-jc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270219T171000Z
+DTEND:20270219T171500Z
+SUMMARY:Reistijd Jongens C 2 naar De Limiet
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 5 minuten (7 km). Dit is een schatti
+ ng\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-2027-02-19t19-00-00-01-00-zovoc-mc-2-volevo-jc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270219T180000Z
+DTEND:20270219T200000Z
+SUMMARY:Jongens C 2 uit tegen Zovoc MC 2
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-terug-2027-02-19t19-00-00-01-00-zovoc-mc-2-volevo-jc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270219T200000Z
+DTEND:20270219T200500Z
+SUMMARY:Reistijd Jongens C 2 terug naar De Fluit
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Ongeveer 5 minuten (7 km). Dit is een schatting\, zonder files
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-2027-03-06t12-30-00-01-00-volevo-jc-2-leython-dc-mc-4@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270306T113000Z
+DTEND:20270306T133000Z
+SUMMARY:Jongens C 2 thuis tegen Leython DC MC 4
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-heen-2027-03-13t14-30-00-01-00-kalinko-jc-2-volevo-jc-2@volevo.ap
+ p
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T123500Z
+DTEND:20270313T124500Z
+SUMMARY:Reistijd Jongens C 2 naar Houtrust sporthal
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 10 minuten (11 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-2027-03-13t14-30-00-01-00-kalinko-jc-2-volevo-jc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T133000Z
+DTEND:20270313T153000Z
+SUMMARY:Jongens C 2 uit tegen Kalinko JC 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 4\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-terug-2027-03-13t14-30-00-01-00-kalinko-jc-2-volevo-jc-2@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T153000Z
+DTEND:20270313T154000Z
+SUMMARY:Reistijd Jongens C 2 terug naar De Fluit
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Ongeveer 10 minuten (11 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-heen-2027-04-03t11-00-00-02-00-leython-dc-mc-4-volevo-jc-2@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T080000Z
+DTEND:20270403T081500Z
+SUMMARY:Reistijd Jongens C 2 naar De Bloemerd
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
+ aanvang in de zaal te zijn.\nOngeveer 15 minuten (17 km). Dit is een schat
+ ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-2027-04-03t11-00-00-02-00-leython-dc-mc-4-volevo-jc-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T090000Z
+DTEND:20270403T110000Z
+SUMMARY:Jongens C 2 uit tegen Leython DC MC 4
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-terug-2027-04-03t11-00-00-02-00-leython-dc-mc-4-volevo-jc-2@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T110000Z
+DTEND:20270403T111500Z
+SUMMARY:Reistijd Jongens C 2 terug naar De Fluit
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Ongeveer 15 minuten (17 km). Dit is een schatting\, zonder fil
+ es.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-2-2027-04-24t12-30-00-02-00-volevo-jc-2-castellum-mc-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270424T103000Z
+DTEND:20270424T123000Z
+SUMMARY:Jongens C 2 thuis tegen Castellum MC 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

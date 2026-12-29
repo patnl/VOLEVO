@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO L5 10
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:l5-10-2026-09-19t13-10-00-02-00-kalinko-l5-2-volevo-l5-10@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T111000Z
+DTEND:20260919T132000Z
+SUMMARY:L5 10: 4 wedstrijden
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:13:10 tegen Kalinko L5 2\n13:30 tegen VOLEVO L5 9\n14:10 tegen
+  Zovoc L5 2\n14:50 tegen Inter Rijswijk L5 2\nActuele stand: https://volev
+ o.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l5-10-2026-10-31t14-20-00-01-00-volevo-l5-10-volevo-l5-8@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T132000Z
+DTEND:20261031T155000Z
+SUMMARY:L5 10: 4 wedstrijden
+LOCATION:Tanthof\, Henk van Riessenlaan 5\, 2626AB\, Delft
+DESCRIPTION:14:20 tegen VOLEVO L5 8\n15:20 tegen Inter Rijswijk L5 1\n15:4
+ 0 tegen VOLEVO L5 9\n16:20 tegen Zovoc L5 1\nActuele stand: https://volevo
+ .app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l5-10-2026-11-21t14-20-00-01-00-zovoc-l5-3-volevo-l5-10@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T132000Z
+DTEND:20261121T145000Z
+SUMMARY:L5 10: 3 wedstrijden
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:14:20 tegen Zovoc L5 3\n15:00 tegen Inter Rijswijk L5 3\n15:20
+  tegen Inter Rijswijk L5 4\nActuele stand: https://volevo.app/app/team.htm
+ l
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l5-10-2026-12-12t13-50-00-01-00-zovoc-l5-2-volevo-l5-10@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261212T125000Z
+DTEND:20261212T144000Z
+SUMMARY:L5 10: 4 wedstrijden
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:13:50 tegen Zovoc L5 2\n14:10 tegen Monza L5 1\n14:50 tegen Zo
+ voc L5 3\n15:10 tegen VOLEVO L5 9\nActuele stand: https://volevo.app/app/t
+ eam.html
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

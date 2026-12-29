@@ -1,0 +1,325 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOLEVO//Teamagenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOLEVO Meisjes A 2
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ma-2-2026-09-04t19-00-00-02-00-volevo-ma-2-velo-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260904T170000Z
+DTEND:20260904T190000Z
+SUMMARY:Meisjes A 2 thuis tegen VELO MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-09-12t15-00-00-02-00-volevo-ma-2-inter-rijswijk-ma-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T130000Z
+DTEND:20260912T150000Z
+SUMMARY:Meisjes A 2 thuis tegen Inter Rijswijk MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-09-19t18-00-00-02-00-zovoc-ma-2-volevo-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260919T160000Z
+DTEND:20260919T180000Z
+SUMMARY:Meisjes A 2 uit tegen Zovoc MA 2
+LOCATION:De Limiet\, Buytenparklaan 6\, 2717AX\, Zoetermeer
+DESCRIPTION:Veld 4\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-10-03t12-30-00-02-00-volevo-ma-2-kalinko-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T103000Z
+DTEND:20261003T123000Z
+SUMMARY:Meisjes A 2 thuis tegen Kalinko MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 5\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-10-10t12-00-00-02-00-inter-rijswijk-ma-1-volevo-ma-2@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261010T100000Z
+DTEND:20261010T120000Z
+SUMMARY:Meisjes A 2 uit tegen Inter Rijswijk MA 1
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-10-17t17-30-00-02-00-volevo-ma-2-inter-rijswijk-ma-3@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261017T153000Z
+DTEND:20261017T173000Z
+SUMMARY:Meisjes A 2 thuis tegen Inter Rijswijk MA 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-10-31t12-30-00-01-00-volevo-ma-2-zovoc-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261031T113000Z
+DTEND:20261031T133000Z
+SUMMARY:Meisjes A 2 thuis tegen Zovoc MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-11-07t15-00-00-01-00-volevo-ma-2-velo-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T140000Z
+DTEND:20261107T160000Z
+SUMMARY:Meisjes A 2 thuis tegen VELO MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-11-14t18-30-00-01-00-velo-ma-1-volevo-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261114T173000Z
+DTEND:20261114T193000Z
+SUMMARY:Meisjes A 2 uit tegen VELO MA 1
+LOCATION:Velo-hal\, Noordweg 26\, 2291EE\, Wateringen
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-11-21t14-15-00-01-00-inter-rijswijk-ma-3-volevo-ma-2@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261121T131500Z
+DTEND:20261121T151500Z
+SUMMARY:Meisjes A 2 uit tegen Inter Rijswijk MA 3
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2026-11-28t12-30-00-01-00-kalinko-ma-2-volevo-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261128T113000Z
+DTEND:20261128T133000Z
+SUMMARY:Meisjes A 2 uit tegen Kalinko MA 2
+LOCATION:Houtrust sporthal\, Laan van Poot 22\, 2566EC\, 's-Gravenhage
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-01-16t16-30-00-01-00-inter-rijswijk-ma-2-volevo-ma-2@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270116T153000Z
+DTEND:20270116T173000Z
+SUMMARY:Meisjes A 2 uit tegen Inter Rijswijk MA 2
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-01-23t12-30-00-01-00-volevo-ma-2-wvv-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270123T113000Z
+DTEND:20270123T133000Z
+SUMMARY:Meisjes A 2 thuis tegen WVV MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-02-12t19-00-00-01-00-volevo-ma-2-leython-dc-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270212T180000Z
+DTEND:20270212T200000Z
+SUMMARY:Meisjes A 2 thuis tegen Leython DC MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-03-06t09-00-00-01-00-leython-dc-ma-1-volevo-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270306T080000Z
+DTEND:20270306T100000Z
+SUMMARY:Meisjes A 2 uit tegen Leython DC MA 1
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-03-13t11-00-00-01-00-volevo-ma-2-vco-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270313T100000Z
+DTEND:20270313T120000Z
+SUMMARY:Meisjes A 2 thuis tegen VCO MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-03-20t11-00-00-01-00-leython-dc-ma-2-volevo-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270320T100000Z
+DTEND:20270320T120000Z
+SUMMARY:Meisjes A 2 uit tegen Leython DC MA 2
+LOCATION:De Bloemerd\, Bloemerd 1\, 2353BZ\, Leiderdorp
+DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-04-03t12-30-00-02-00-volevo-ma-2-leython-dc-ma-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270403T103000Z
+DTEND:20270403T123000Z
+SUMMARY:Meisjes A 2 thuis tegen Leython DC MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-04-10t11-00-00-02-00-vco-ma-1-volevo-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270410T090000Z
+DTEND:20270410T110000Z
+SUMMARY:Meisjes A 2 uit tegen VCO MA 1
+LOCATION:De Cuyl\, de Voscuyl 36\, 2341BJ\, Oegstgeest
+DESCRIPTION:Veld 1\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-04-16t19-15-00-02-00-wvv-ma-2-volevo-ma-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20270416T171500Z
+DTEND:20270416T191500Z
+SUMMARY:Meisjes A 2 uit tegen WVV MA 2
+LOCATION:De Duinpan\, Dr. Mansveltkade 11\, 2242TZ\, Wassenaar
+DESCRIPTION:Veld 3\nDit staat bij Nevobo nog als concept en kan veranderen
+ .\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-2027-04-24t12-30-00-02-00-volevo-ma-2-inter-rijswijk-ma-2@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20270424T103000Z
+DTEND:20270424T123000Z
+SUMMARY:Meisjes A 2 thuis tegen Inter Rijswijk MA 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nDit staat bij Nevobo nog als concept 
+ en kan veranderen.\nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-beurt-2026-09-12t12-30-00-02-00-volevo-jc-1-vvv-delta-jc-1@volevo
+ .app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T103000Z
+DTEND:20260912T123000Z
+SUMMARY:Meisjes A 2: fluiten bij JC 1 tegen VVV Delta JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-beurt-2026-09-12t12-30-00-02-00-volevo-mc-4-zovoc-mc-3@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20260912T103000Z
+DTEND:20260912T123000Z
+SUMMARY:Meisjes A 2: fluiten bij MC 4 tegen Zovoc MC 3
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:Veld nog niet bevestigd\nActuele stand: https://volevo.app/app
+ /team.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-beurt-2026-10-03t15-00-00-02-00-volevo-hs-1-next-volley-dordrecht
+ -hs-2@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T130000Z
+DTEND:20261003T150000Z
+SUMMARY:Meisjes A 2: digitaal wedstrijdformulier bij HS 1 tegen Next Volle
+ y Dordrecht HS 2
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-beurt-2026-10-03t15-00-00-02-00-volevo-mc-3-netwerk-jc-1@volevo.a
+ pp
+DTSTAMP:20261229T091128Z
+DTSTART:20261003T130000Z
+DTEND:20261003T150000Z
+SUMMARY:Meisjes A 2: fluiten bij MC 3 tegen Netwerk JC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 6\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-beurt-2026-11-07t12-30-00-01-00-volevo-jc-1-zvh-mc-1@volevo.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T113000Z
+DTEND:20261107T133000Z
+SUMMARY:Meisjes A 2: fluiten bij JC 1 tegen ZVH MC 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 2\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-beurt-2026-11-07t12-30-00-01-00-volevo-ma-3-leython-dc-ma-1@volev
+ o.app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T113000Z
+DTEND:20261107T133000Z
+SUMMARY:Meisjes A 2: tellen bij MA 3 tegen Leython DC MA 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Bocht · veld 4\nActuele stand: https://volevo.app/app/team
+ .html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2-beurt-2026-11-07t17-30-00-01-00-volevo-ds-1-vollingo-ds-1@volevo.
+ app
+DTSTAMP:20261229T091128Z
+DTSTART:20261107T163000Z
+DTEND:20261107T183000Z
+SUMMARY:Meisjes A 2: digitaal wedstrijdformulier bij DS 1 tegen VollinGo D
+ S 1
+LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
+DESCRIPTION:De Tas · veld 1\nActuele stand: https://volevo.app/app/team.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
