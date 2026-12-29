@@ -33,17 +33,24 @@ test('een toernooi met korte wedstrijden in dezelfde hal is één afspraak met �
   assert.match(lijst[1].uitleg, /09:30 tegen Club 0\\n09:50 tegen Club 1\\n10:30 tegen Club 2/);
 });
 
+test('een toernooi met wedstrijden om het uur eindigt een uur na de laatste start, niet na een half uur', () => {
+  const wedstrijden = ['14:00', '15:00'].map((t) => ({ tijdstip: '2027-01-09T' + t + ':00+01:00', thuis: 'Club', uit: L3, status: 'gepland', ...KOOG }));
+  assert.deepEqual(kern(afspraken({ wedstrijden, team: L3 })).slice(1), [
+    ['20270109T130000Z', '20270109T150000Z', 'L3 3: 2 wedstrijden'],
+    ['20270109T150000Z', '20270109T160000Z', 'Reistijd L3 3 terug naar De Fluit']]);
+});
+
 test('een dag in dezelfde hal is één keer heen en terug, ook met uren ertussen; een andere hal of dag heeft eigen reistijd', () => {
   const om = (tijdstip, hal) => ({ tijdstip, thuis: 'Club ' + tijdstip.slice(8, 16), uit: L3, status: 'gepland', ...KOOG, hal });
-  const wedstrijden = [om('2027-01-09T09:45:00+01:00', 'De Koog'), om('2027-01-09T11:45:00+01:00', 'De Koog'), om('2027-01-09T15:00:00+01:00', 'De Reiger'), om('2027-01-10T09:45:00+01:00', 'De Reiger')];
+  const wedstrijden = [om('2027-01-09T09:45:00+01:00', 'De Koog'), om('2027-01-09T11:45:00+01:00', 'De Koog'), om('2027-01-09T20:00:00+01:00', 'De Reiger'), om('2027-01-10T09:45:00+01:00', 'De Reiger')];
   assert.deepEqual(kern(afspraken({ wedstrijden, team: L3 })), [
     ['20270109T070000Z', '20270109T080000Z', 'Reistijd L3 3 naar De Koog'],
     ['20270109T084500Z', '20270109T104500Z', 'L3 3 uit tegen Club 09T09:45'],
     ['20270109T104500Z', '20270109T124500Z', 'L3 3 uit tegen Club 09T11:45'],
     ['20270109T124500Z', '20270109T134500Z', 'Reistijd L3 3 terug naar De Fluit'],
-    ['20270109T121500Z', '20270109T131500Z', 'Reistijd L3 3 naar De Reiger'],
-    ['20270109T140000Z', '20270109T160000Z', 'L3 3 uit tegen Club 09T15:00'],
-    ['20270109T160000Z', '20270109T170000Z', 'Reistijd L3 3 terug naar De Fluit'],
+    ['20270109T171500Z', '20270109T181500Z', 'Reistijd L3 3 naar De Reiger'],
+    ['20270109T190000Z', '20270109T210000Z', 'L3 3 uit tegen Club 09T20:00'],
+    ['20270109T210000Z', '20270109T220000Z', 'Reistijd L3 3 terug naar De Fluit'],
     ['20270110T070000Z', '20270110T080000Z', 'Reistijd L3 3 naar De Reiger'],
     ['20270110T084500Z', '20270110T104500Z', 'L3 3 uit tegen Club 10T09:45'],
     ['20270110T104500Z', '20270110T114500Z', 'Reistijd L3 3 terug naar De Fluit']]);

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import Wedstrijden from '../shared/wedstrijden.js';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
-const MINUUT = 60e3, DUUR = 120, DUUR_TOERNOOIWEDSTRIJD = 30, VOORAF = 45;
+const MINUUT = 60e3, DUUR = 120, MINSTENS = 30, VOORAF = 45;
 const DE_FLUIT = { hal: 'De Fluit', plaats: 'Leidschendam' };
 
 const tijdOnbekend = (w) => !/T(?!00:00)/.test(w.tijdstip);
@@ -25,6 +25,11 @@ function groepeer(wedstrijden, hoortBij) {
 const perDagInHal = (wedstrijden) => groepeer(wedstrijden, (a, b) => a.tijdstip.slice(0, 10) === b.tijdstip.slice(0, 10));
 const perToernooi = (wedstrijden) => groepeer(wedstrijden, (a, b) => !tijdOnbekend(a) && start(b) - start(a) < DUUR * MINUUT);
 
+function einde(groep) {
+  const tussentijden = groep.slice(1).map((w, i) => start(w) - start(groep[i]));
+  return start(groep.at(-1)) + Math.max(MINSTENS * MINUUT, Math.min(DUUR * MINUUT, ...tussentijden));
+}
+
 const kenmerk = (w) => slug(w.tijdstip + ' ' + w.thuis + ' ' + w.uit);
 
 function wedstrijdAfspraak(groep, team, correcties) {
@@ -37,7 +42,7 @@ function wedstrijdAfspraak(groep, team, correcties) {
   const afspraak = { id: kenmerk(w), titel: naam + (toernooi ? ': ' + groep.length + ' wedstrijden' : (p.eigenThuis ? ' thuis' : ' uit') + ' tegen ' + p.tegen),
     plek: plek(w), uitleg, voorlopig: w.status === 'concept' };
   if (tijdOnbekend(w)) return { ...afspraak, dag: w.tijdstip.slice(0, 10) };
-  return { ...afspraak, van: start(w), tot: start(groep.at(-1)) + (toernooi ? DUUR_TOERNOOIWEDSTRIJD : DUUR) * MINUUT };
+  return { ...afspraak, van: start(w), tot: einde(groep) };
 }
 
 function dagAfspraken(dag, team, correcties, metReis) {
