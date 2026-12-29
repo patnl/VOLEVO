@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:35:29 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:41:58 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
@@ -415,14 +415,6 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[23 jan 0:00: Kratos '08 MA 1 - VOLEVO MA 5]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2120707</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120707</guid>
-      <description><![CDATA[Wedstrijd: 3000MA2L2 CE, Datum: zaterdag 23 januari, 0:00, Speellocatie: Tanthof, Henk van Riessenlaan 5, 2626AB  Delft]]></description>
-      <pubDate>Sat, 23 Jan 2027 00:00:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[23 jan 11:00: Leython DC JB 1 - VOLEVO JB 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2120048</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2120048</guid>
@@ -589,6 +581,14 @@
       <description><![CDATA[Wedstrijd: 3000DPE   CH, Datum: zaterdag 23 januari, 14:30, Speellocatie: Sportpark Duinwetering, Duinwetering 105, 2203HM  Noordwijk ZH]]></description>
       <pubDate>Sat, 23 Jan 2027 14:30:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[23 jan 15:00: Kratos '08 MA 1 - VOLEVO MA 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2120707</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120707</guid>
+      <description><![CDATA[Wedstrijd: 3000MA2L2 CE, Datum: zaterdag 23 januari, 15:00, Speellocatie: Tanthof, Henk van Riessenlaan 5, 2626AB  Delft]]></description>
+      <pubDate>Sat, 23 Jan 2027 15:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[27 jan 19:30: AVV Keistad DS 3 - VOLEVO DS 2]]></title>
@@ -975,14 +975,6 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[6 feb 0:00: Kratos '08 JB 1 - VOLEVO JB 2]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2122903</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2122903</guid>
-      <description><![CDATA[Wedstrijd: 3000JB2E2 BE, Datum: zaterdag 6 februari, 0:00, Speellocatie: Tanthof, Henk van Riessenlaan 5, 2626AB  Delft]]></description>
-      <pubDate>Sat, 06 Feb 2027 00:00:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[6 feb 10:00: Inter Rijswijk MC 2 - VOLEVO MC 5]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2119782</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2119782</guid>
@@ -1029,6 +1021,14 @@
       <description><![CDATA[Wedstrijd: 90002ED   IH, Datum: zaterdag 6 februari, 15:45, Speellocatie: De Reiger, De Boomgaard 3, 2964AV  Groot-Ammers]]></description>
       <pubDate>Sat, 06 Feb 2027 15:45:00 +0100</pubDate>
       <nevobo:status>gepland</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[6 feb 16:00: Kratos '08 JB 1 - VOLEVO JB 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2122903</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2122903</guid>
+      <description><![CDATA[Wedstrijd: 3000JB2E2 BE, Datum: zaterdag 6 februari, 16:00, Speellocatie: Tanthof, Henk van Riessenlaan 5, 2626AB  Delft]]></description>
+      <pubDate>Sat, 06 Feb 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[6 feb 16:00: Kratos '08 MC 2 - VOLEVO MC 4]]></title>

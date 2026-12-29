@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:35:31 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:24:05 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/resultaten.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[ZVH JC 1 - VOLEVO JC 1, Uitslag: 3-2]]></title>
@@ -527,11 +527,51 @@
       <nevobo:status>gespeeld</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[VOLEVO MB - vc De Where MB, Uitslag: 2-0]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2101406</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2101406</guid>
+      <description><![CDATA[Wedstrijd: VOLEVO MB - vc De Where MB, Uitslag: 2-0, Setstanden: 25-5, 25-17]]></description>
+      <pubDate>Sun, 29 Nov 2026 12:30:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[Ardea MC - VOLEVO MC, Uitslag: 0-2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2101323</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2101323</guid>
+      <description><![CDATA[Wedstrijd: Ardea MC - VOLEVO MC, Uitslag: 0-2, Setstanden: 18-25, 21-25]]></description>
+      <pubDate>Sun, 29 Nov 2026 11:45:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[VOLEVO MB - VV Utrecht MB, Uitslag: 2-0]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2101405</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2101405</guid>
+      <description><![CDATA[Wedstrijd: VOLEVO MB - VV Utrecht MB, Uitslag: 2-0, Setstanden: 25-13, 25-22]]></description>
+      <pubDate>Sun, 29 Nov 2026 11:40:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[vc De Where MC - VOLEVO MC, Uitslag: 0-2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2101326</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2101326</guid>
       <description><![CDATA[Wedstrijd: vc De Where MC - VOLEVO MC, Uitslag: 0-2, Setstanden: 20-25, 9-25]]></description>
       <pubDate>Sun, 29 Nov 2026 10:50:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[VV Amsterdam MB - VOLEVO MB, Uitslag: 0-2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2101409</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2101409</guid>
+      <description><![CDATA[Wedstrijd: VV Amsterdam MB - VOLEVO MB, Uitslag: 0-2, Setstanden: 18-25, 11-25]]></description>
+      <pubDate>Sun, 29 Nov 2026 09:50:00 +0100</pubDate>
+      <nevobo:status>gespeeld</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[VOLEVO MC - Albatros MC, Uitslag: 0-2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2101317</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2101317</guid>
+      <description><![CDATA[Wedstrijd: VOLEVO MC - Albatros MC, Uitslag: 0-2, Setstanden: 25-27, 20-25]]></description>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
       <nevobo:status>gespeeld</nevobo:status>
     </item>
     <item>
