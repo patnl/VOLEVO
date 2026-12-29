@@ -13,36 +13,44 @@ const klok = (w) => w.tijdstip.slice(11, 16);
 const plek = (w) => { const l = Wedstrijden.locatie(w); return [l.naam, l.adres].filter(Boolean).join(', '); };
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
-function perToernooi(wedstrijden) {
+function groepeer(wedstrijden, hoortBij) {
   const groepen = [];
   for (const w of wedstrijden) {
     const vorige = groepen.at(-1)?.at(-1);
-    if (vorige && !tijdOnbekend(w) && !tijdOnbekend(vorige) && vorige.hal === w.hal && start(w) - start(vorige) < DUUR * MINUUT) groepen.at(-1).push(w);
+    if (vorige && vorige.hal === w.hal && hoortBij(vorige, w)) groepen.at(-1).push(w);
     else groepen.push([w]);
   }
   return groepen;
 }
+const perDagInHal = (wedstrijden) => groepeer(wedstrijden, (a, b) => a.tijdstip.slice(0, 10) === b.tijdstip.slice(0, 10));
+const perToernooi = (wedstrijden) => groepeer(wedstrijden, (a, b) => !tijdOnbekend(a) && start(b) - start(a) < DUUR * MINUUT);
 
-function wedstrijdAfspraken(groep, team, correcties, metReis) {
-  const [w] = groep, naam = Wedstrijden.teamNaam(team), toernooi = groep.length > 1;
-  const tegen = (x) => { const p = Wedstrijden.perspectief(x, team); return (p.eigenThuis ? 'thuis' : 'uit') + ' tegen ' + p.tegen; };
-  const id = slug(w.tijdstip + ' ' + w.thuis + ' ' + w.uit);
+const kenmerk = (w) => slug(w.tijdstip + ' ' + w.thuis + ' ' + w.uit);
+
+function wedstrijdAfspraak(groep, team, correcties) {
+  const [w] = groep, naam = Wedstrijden.teamNaam(team), toernooi = groep.length > 1, p = Wedstrijden.perspectief(w, team);
   const uitleg = [
     ...(toernooi ? groep.map((x) => klok(x) + ' tegen ' + Wedstrijden.perspectief(x, team).tegen) : [Wedstrijden.veldTekst(w, correcties)]),
     tijdOnbekend(w) ? 'De aanvangstijd is nog niet bekend.' : '',
     w.status === 'concept' ? 'Dit staat bij Nevobo nog als concept en kan veranderen.' : ''
   ];
-  const afspraak = { id, titel: naam + (toernooi ? ': ' + groep.length + ' wedstrijden' : ' ' + tegen(w)), plek: plek(w), uitleg, voorlopig: w.status === 'concept' };
-  if (tijdOnbekend(w)) return [{ ...afspraak, dag: w.tijdstip.slice(0, 10) }];
-  const van = start(w), tot = start(groep.at(-1)) + (toernooi ? DUUR_TOERNOOIWEDSTRIJD : DUUR) * MINUUT;
-  const reis = metReis ? Wedstrijden.reis(w) : null;
-  if (!reis) return [{ ...afspraak, van, tot }];
+  const afspraak = { id: kenmerk(w), titel: naam + (toernooi ? ': ' + groep.length + ' wedstrijden' : (p.eigenThuis ? ' thuis' : ' uit') + ' tegen ' + p.tegen),
+    plek: plek(w), uitleg, voorlopig: w.status === 'concept' };
+  if (tijdOnbekend(w)) return { ...afspraak, dag: w.tijdstip.slice(0, 10) };
+  return { ...afspraak, van: start(w), tot: start(groep.at(-1)) + (toernooi ? DUUR_TOERNOOIWEDSTRIJD : DUUR) * MINUUT };
+}
+
+function dagAfspraken(dag, team, correcties, metReis) {
+  const afspraken = perToernooi(dag).map((g) => wedstrijdAfspraak(g, team, correcties));
+  const eerste = dag.find((w) => !tijdOnbekend(w)), reis = metReis && eerste ? Wedstrijden.reis(eerste) : null;
+  if (!reis) return afspraken;
+  const naam = Wedstrijden.teamNaam(team), id = kenmerk(eerste), voorlopig = eerste.status === 'concept', eind = afspraken.at(-1).tot;
   const schatting = 'Ongeveer ' + reis.minuten + ' minuten (' + reis.km + ' km). Dit is een schatting, zonder files.';
   return [
-    { id: 'heen-' + id, titel: 'Reistijd ' + naam + ' naar ' + w.hal, plek: plek(DE_FLUIT), van: reis.vertrek.getTime(), tot: van - VOORAF * MINUUT,
-      uitleg: ['Verzamelen en vertrekken bij De Fluit, om ' + VOORAF + ' minuten voor de aanvang in de zaal te zijn.', schatting], voorlopig: afspraak.voorlopig },
-    { ...afspraak, van, tot },
-    { id: 'terug-' + id, titel: 'Reistijd ' + naam + ' terug naar De Fluit', plek: plek(w), van: tot, tot: tot + reis.minuten * MINUUT, uitleg: [schatting], voorlopig: afspraak.voorlopig }
+    { id: 'heen-' + id, titel: 'Reistijd ' + naam + ' naar ' + eerste.hal, plek: plek(DE_FLUIT), van: reis.vertrek.getTime(), tot: start(eerste) - VOORAF * MINUUT,
+      uitleg: ['Verzamelen en vertrekken bij De Fluit, om ' + VOORAF + ' minuten voor de aanvang in de zaal te zijn.', schatting], voorlopig },
+    ...afspraken,
+    { id: 'terug-' + id, titel: 'Reistijd ' + naam + ' terug naar De Fluit', plek: plek(eerste), van: eind, tot: eind + reis.minuten * MINUUT, uitleg: [schatting], voorlopig }
   ];
 }
 
@@ -84,7 +92,7 @@ function vevent(a, team, stempel) {
 export function maakAgenda({ wedstrijden, officials, correcties, team, metReis, nu }) {
   const eigen = Wedstrijden.speelbaar(wedstrijden).filter((w) => w.tijdstip && (w.thuis === team || w.uit === team)).sort((a, b) => start(a) - start(b));
   const afspraken = [
-    ...perToernooi(eigen).flatMap((g) => wedstrijdAfspraken(g, team, correcties, metReis)),
+    ...perDagInHal(eigen).flatMap((dag) => dagAfspraken(dag, team, correcties, metReis)),
     ...beurtAfspraken(Wedstrijden.beurten(wedstrijden, officials, Wedstrijden.teamCode(team)), team, correcties)
   ];
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//VOLEVO//Teamagenda//NL', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',

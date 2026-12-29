@@ -11,7 +11,7 @@ function afspraken(opties) {
   const ics = maakAgenda({ officials: {}, correcties: {}, metReis: true, nu: Date.parse('2026-12-29T08:00:00Z'), ...opties });
   return ics.replace(/\r\n /g, '').split('BEGIN:VEVENT').slice(1).map((blok) => {
     const veld = (naam) => new RegExp('^' + naam + '[^:\\r]*:(.*)\\r$', 'm').exec(blok)?.[1];
-    return { titel: veld('SUMMARY'), van: veld('DTSTART'), tot: veld('DTEND'), plek: veld('LOCATION'), uitleg: veld('DESCRIPTION') };
+    return { titel: veld('SUMMARY'), van: veld('DTSTART'), tot: veld('DTEND'), plek: veld('LOCATION'), uid: veld('UID'), uitleg: veld('DESCRIPTION') };
   });
 }
 const kern = (lijst) => lijst.map((a) => [a.van, a.tot, a.titel]);
@@ -31,6 +31,36 @@ test('een toernooi met korte wedstrijden in dezelfde hal is één afspraak met �
   assert.deepEqual(lijst.map((a) => a.titel), ['Reistijd L3 3 naar De Koog', 'L3 3: 3 wedstrijden', 'Reistijd L3 3 terug naar De Fluit']);
   assert.deepEqual([lijst[1].van, lijst[1].tot], ['20270116T083000Z', '20270116T100000Z']);
   assert.match(lijst[1].uitleg, /09:30 tegen Club 0\\n09:50 tegen Club 1\\n10:30 tegen Club 2/);
+});
+
+test('een dag in dezelfde hal is één keer heen en terug, ook met uren ertussen; een andere hal of dag heeft eigen reistijd', () => {
+  const om = (tijdstip, hal) => ({ tijdstip, thuis: 'Club ' + tijdstip.slice(8, 16), uit: L3, status: 'gepland', ...KOOG, hal });
+  const wedstrijden = [om('2027-01-09T09:45:00+01:00', 'De Koog'), om('2027-01-09T11:45:00+01:00', 'De Koog'), om('2027-01-09T15:00:00+01:00', 'De Reiger'), om('2027-01-10T09:45:00+01:00', 'De Reiger')];
+  assert.deepEqual(kern(afspraken({ wedstrijden, team: L3 })), [
+    ['20270109T070000Z', '20270109T080000Z', 'Reistijd L3 3 naar De Koog'],
+    ['20270109T084500Z', '20270109T104500Z', 'L3 3 uit tegen Club 09T09:45'],
+    ['20270109T104500Z', '20270109T124500Z', 'L3 3 uit tegen Club 09T11:45'],
+    ['20270109T124500Z', '20270109T134500Z', 'Reistijd L3 3 terug naar De Fluit'],
+    ['20270109T121500Z', '20270109T131500Z', 'Reistijd L3 3 naar De Reiger'],
+    ['20270109T140000Z', '20270109T160000Z', 'L3 3 uit tegen Club 09T15:00'],
+    ['20270109T160000Z', '20270109T170000Z', 'Reistijd L3 3 terug naar De Fluit'],
+    ['20270110T070000Z', '20270110T080000Z', 'Reistijd L3 3 naar De Reiger'],
+    ['20270110T084500Z', '20270110T104500Z', 'L3 3 uit tegen Club 10T09:45'],
+    ['20270110T104500Z', '20270110T114500Z', 'Reistijd L3 3 terug naar De Fluit']]);
+});
+
+test('een thuiswedstrijd in De Fluit krijgt geen reistijd', () => {
+  const wedstrijden = [{ tijdstip: '2027-01-30T17:30:00+01:00', thuis: DS1, uit: 'Volley Zuid DS 1', status: 'gepland', ...FLUIT }];
+  assert.deepEqual(kern(afspraken({ wedstrijden, team: DS1 })), [['20270130T163000Z', '20270130T183000Z', 'Dames 1 thuis tegen Volley Zuid DS 1']]);
+});
+
+test('elke afspraak heeft een eigen UID, ook reistijd en een beurt bij de eigen wedstrijd', () => {
+  const uit = (tijdstip) => ({ tijdstip, thuis: 'Zaanstad DS 3', uit: DS1, status: 'gepland', ...KOOG });
+  const wedstrijden = [uit('2027-01-16T13:00:00+01:00'), uit('2027-03-06T13:00:00+01:00')];
+  const officials = { '2027-01-16T13:00:00+01:00|Zaanstad DS 3|VOLEVO DS 1': [{ taak: 'teller', team: 'DS 1' }] };
+  const uids = afspraken({ wedstrijden, officials, team: DS1 }).map((a) => a.uid);
+  assert.equal(uids.length, 7);
+  assert.equal(new Set(uids).size, 7);
 });
 
 test('vervallen wedstrijden verdwijnen, ook hun reistijd en beurten; een onbekende tijd wordt een hele dag', () => {
