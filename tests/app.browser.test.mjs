@@ -521,3 +521,18 @@ test('volevo.app zelf opent de app', SKIP, async () => {
   await p.goto(basis + 'index.html'); await p.waitForURL(/\/app\/(index\.html)?$/);
   await p.sluit();
 });
+
+test('Mijn team: het abonnement hoort bij het gekozen team, en de schakelaar kiest de agenda met reistijd', SKIP, async () => {
+  const p = await pagina();
+  await p.ga('team.html');
+  await p.locator('#agenda summary').click();
+  const abonneer = () => p.locator('#agenda-abonneer').getAttribute('href');
+  assert.match(await abonneer(), /^webcal:\/\/[^/]+\/agenda\/ma-4\.ics$/);
+  await p.getByLabel('Met reistijd').check();
+  assert.match(await abonneer(), /\/agenda\/ma-4-reistijd\.ics$/);
+  assert.match(await tekst(p, '#agenda-link'), /^http:\/\/[^/]+\/agenda\/ma-4-reistijd\.ics$/);
+  await p.selectOption('#team', 'VOLEVO DS 1');
+  assert.match(await abonneer(), /\/agenda\/ds-1\.ics$/);
+  assert.deepEqual(p.fouten, []);
+  await p.sluit();
+});

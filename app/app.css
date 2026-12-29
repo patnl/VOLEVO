@@ -165,6 +165,10 @@ details.door-blok[open] > summary .ic { transform: rotate(90deg); }
 details.door-blok .binnen { padding: 0 0 16px; color: #2E3350; }
 details.door-blok ol, details.door-blok ul { margin: 6px 0 0; padding-left: 1.3rem; }
 details.door-blok li { margin: 6px 0; }
+.vink { display: flex; gap: 12px; align-items: flex-start; min-height: 44px; margin: 14px 0; cursor: pointer; }
+.vink input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--blauw); }
+.vink strong, .vink .klein { display: block; }
+.link { margin: 10px 0 14px; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
 
 /* Stand van het team */
 .standpil { display: flex; align-items: baseline; gap: 6px; text-decoration: none; padding: 6px 14px; border-radius: 12px; background: var(--mint-licht); color: var(--inkt); min-height: 44px; }

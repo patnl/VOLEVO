@@ -8,14 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap">
-<link rel="stylesheet" href="app.css?v=e3ba33874042">
+<link rel="stylesheet" href="app.css?v=a61c9f3e5025">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="VOLEVO">
 <script>var VOLEVO_DATA = '../';</script>
 <script src="../overrides.js?v=4fcc8f3ef3cc"></script>
-<script src="../shared/wedstrijden.js?v=d3a7e810f0e3"></script>
-<script src="app.js?v=4b967e4ff5cd"></script>
+<script src="../shared/wedstrijden.js?v=095ad5bac20b"></script>
+<script src="app.js?v=ad66cb95d249"></script>
 <script src="resultaten.js?v=3f70f22a95ff"></script>
 </head>
 <body>
@@ -66,6 +66,32 @@ function beurtenHtml(D, naam) {
   }).join('') + '</div>' + (taken.length > 4 ? '<p class="klein" style="padding-top:10px">En nog ' + (taken.length - 4) + ' daarna.</p>' : '');
 }
 
+function agendaLink(naam, metReis) { return new URL('../agenda/' + Wedstrijden.agendaBestand(naam, metReis), location.href).href; }
+function agendaHtml(naam) {
+  var link = agendaLink(naam, false);
+  return '<details class="door-blok" id="agenda"><summary class="door laag">Zet in je agenda' + App.icoon('verder') + '</summary><div class="binnen">' +
+    '<p>Abonneer je op de agenda van ' + App.esc(App.teamNaam(naam)) + ': alle wedstrijden en jullie fluit- en telbeurten. Wijzigingen komen vanzelf mee.</p>' +
+    '<label class="vink"><input type="checkbox" id="agendareis"><span><strong>Met reistijd</strong><span class="klein">Bij uitwedstrijden een aparte afspraak ervoor en erna, vanaf De Fluit en weer terug.</span></span></label>' +
+    '<div class="acties"><a class="knop vol" id="agenda-abonneer" href="' + App.esc(link.replace(/^https?:/, 'webcal:')) + '">Abonneer</a><button type="button" class="knop" id="agenda-kopieer">Kopieer link</button></div>' +
+    '<p class="klein link" id="agenda-link">' + App.esc(link) + '</p>' +
+    '<h3>Google Agenda (Android)</h3><ol><li>Tik op <strong>Kopieer link</strong> en stuur de link naar je computer.</li><li>Open daar <strong>calendar.google.com</strong>.</li>' +
+    '<li>Klik bij <strong>Andere agenda\'s</strong> op het plusje en kies <strong>Via URL</strong>.</li><li>Plak de link. De agenda verschijnt daarna ook op je telefoon.</li></ol>' +
+    '<p class="klein">Je agenda haalt wijzigingen zelf op; bij Google kan dat 12 uur of langer duren. Kijk op de wedstrijddag dus altijd in de app. Wil je wisselen tussen met en zonder reistijd? Verwijder dan eerst het oude abonnement.</p></div></details>';
+}
+function koppelAgenda(naam) {
+  var vink = document.getElementById('agendareis'), kopieer = document.getElementById('agenda-kopieer'), tekst = document.getElementById('agenda-link');
+  vink.addEventListener('change', function () {
+    var link = agendaLink(naam, vink.checked);
+    document.getElementById('agenda-abonneer').href = link.replace(/^https?:/, 'webcal:');
+    tekst.textContent = link;
+    kopieer.textContent = 'Kopieer link';
+  });
+  kopieer.addEventListener('click', async function () {
+    try { await navigator.clipboard.writeText(tekst.textContent); kopieer.textContent = 'Gekopieerd'; }
+    catch (e) { kopieer.textContent = 'Kopieer de link hieronder zelf'; }
+  });
+}
+
 App.start({ pagina: 'team', titel: 'Mijn team', teamKeuze: 'verplicht', kiesTekst: 'Dan zie je hier de stand, jullie fluit- en telbeurten, de volgende wedstrijden en de laatste uitslag.',
   toon: function (D, naam) {
     var versie = ++teamVersie, stand = App.teamStand(D, naam), delen = stand.beschikbaar ? App.standDelen(stand.tekst) : null;
@@ -79,13 +105,14 @@ App.start({ pagina: 'team', titel: 'Mijn team', teamKeuze: 'verplicht', kiesTeks
       '<section aria-label="Fluiten en tellen"><div class="sectiekop"><h2>Fluiten en tellen</h2><a href="fluiten.html">Alle beurten</a></div>' + beurtenHtml(D, naam) + '</section>' +
       '<section id="komend" aria-label="Volgende wedstrijden"><div class="sectiekop"><h2>Volgende wedstrijden</h2><a href="programma.html">Programma</a></div><div id="teamprogramma">' + komendHtml(D, naam, []) + '</div></section>' +
       '<section id="gespeeld" aria-label="Laatste uitslag"><div class="sectiekop"><h2>Laatste uitslag</h2><a href="uitslagen.html">Uitslagen</a></div><div id="teamuitslagen" aria-live="polite"><p class="klein">Uitslagen ophalen…</p></div></section>' +
-      '<section aria-label="Meer voor ' + App.esc(App.teamNaam(naam)) + '">' +
+      '<section aria-label="Meer voor ' + App.esc(App.teamNaam(naam)) + '">' + agendaHtml(naam) +
       '<a class="door laag" href="training.html">Trainingsschema' + App.icoon('verder') + '</a>' +
       '<a class="door laag" href="wijzigingen.html">Wijzigingen in het programma' + App.icoon('verder') + '</a>' +
       App.beginscherm() + '</section>';
     Promise.resolve().then(function () { toonGespeeld(naam, versie, D); });
     return html;
-  } });
+  },
+  na: function (D, naam) { koppelAgenda(naam); } });
 </script>
 </body>
 </html>
