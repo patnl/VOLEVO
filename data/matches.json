@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-28T22:54:00+00:00",
+ "gegenereerd": "2026-12-29T20:20:02+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -7527,29 +7527,27 @@
    "tijdstip": "2026-11-29T09:00:00+01:00",
    "thuis": "VOLEVO MC",
    "uit": "Albatros MC",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Topsportcentrum Almere",
    "plaats": "Almere",
    "adres": "Pierre de Coubertinlaan 7",
    "postcode": "1362LA",
    "lat": 52.34233,
    "lon": 5.15819,
-   "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/0ea54611-fea6-4a8e-a51b-a5c4e528ea00"
+   "veld": "4"
   },
   {
    "tijdstip": "2026-11-29T09:50:00+01:00",
    "thuis": "VV Amsterdam MB",
    "uit": "VOLEVO MB",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Topsportcentrum Almere",
    "plaats": "Almere",
    "adres": "Pierre de Coubertinlaan 7",
    "postcode": "1362LA",
    "lat": 52.34233,
    "lon": 5.15819,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/791e5b30-ace8-40bc-b807-f79d6812a687"
+   "veld": "1"
   },
   {
    "tijdstip": "2026-11-29T10:50:00+01:00",
@@ -7569,43 +7567,40 @@
    "tijdstip": "2026-11-29T11:40:00+01:00",
    "thuis": "VOLEVO MB",
    "uit": "VV Utrecht MB",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Topsportcentrum Almere",
    "plaats": "Almere",
    "adres": "Pierre de Coubertinlaan 7",
    "postcode": "1362LA",
    "lat": 52.34233,
    "lon": 5.15819,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/3384d380-d849-4982-b9ba-86a512bd9bbb"
+   "veld": "1"
   },
   {
    "tijdstip": "2026-11-29T11:45:00+01:00",
    "thuis": "Ardea MC",
    "uit": "VOLEVO MC",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Topsportcentrum Almere",
    "plaats": "Almere",
    "adres": "Pierre de Coubertinlaan 7",
    "postcode": "1362LA",
    "lat": 52.34233,
    "lon": 5.15819,
-   "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/ef2334e3-eee6-4a65-a78b-ae16223bff1b"
+   "veld": "4"
   },
   {
    "tijdstip": "2026-11-29T12:30:00+01:00",
    "thuis": "VOLEVO MB",
    "uit": "vc De Where MB",
-   "status": "gepland",
+   "status": "gespeeld",
    "hal": "Topsportcentrum Almere",
    "plaats": "Almere",
    "adres": "Pierre de Coubertinlaan 7",
    "postcode": "1362LA",
    "lat": 52.34233,
    "lon": 5.15819,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/cb44f4f3-b310-4b3b-958e-5b20a3cade47"
+   "veld": "1"
   },
   {
    "tijdstip": "2026-12-03T19:30:00+01:00",
@@ -9173,20 +9168,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/23cf144b-972a-4795-9d0d-ab9d1ad187bd"
   },
   {
-   "tijdstip": "2027-01-23T00:00:00+01:00",
-   "thuis": "Kratos '08 MA 1",
-   "uit": "VOLEVO MA 5",
-   "status": "concept",
-   "hal": "Tanthof",
-   "plaats": "Delft",
-   "adres": "Henk van Riessenlaan 5",
-   "postcode": "2626AB",
-   "lat": 51.97869,
-   "lon": 4.36797,
-   "veld": "H1",
-   "dwf": "https://dwf.nevobo.nl/matches/39f45439-0b24-4833-9021-ce98ead2dc2f"
-  },
-  {
    "tijdstip": "2027-01-23T11:00:00+01:00",
    "thuis": "Leython DC JB 1",
    "uit": "VOLEVO JB 1",
@@ -9479,6 +9460,20 @@
    "lon": 4.44556,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/202e3a56-ea68-479b-80f5-00825bdfffa8"
+  },
+  {
+   "tijdstip": "2027-01-23T15:00:00+01:00",
+   "thuis": "Kratos '08 MA 1",
+   "uit": "VOLEVO MA 5",
+   "status": "concept",
+   "hal": "Tanthof",
+   "plaats": "Delft",
+   "adres": "Henk van Riessenlaan 5",
+   "postcode": "2626AB",
+   "lat": 51.97869,
+   "lon": 4.36797,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/39f45439-0b24-4833-9021-ce98ead2dc2f"
   },
   {
    "tijdstip": "2027-01-27T19:30:00+01:00",
@@ -10153,20 +10148,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/4aa31662-bfeb-4866-9bdb-2bfb2b1ca6ed"
   },
   {
-   "tijdstip": "2027-02-06T00:00:00+01:00",
-   "thuis": "Kratos '08 JB 1",
-   "uit": "VOLEVO JB 2",
-   "status": "concept",
-   "hal": "Tanthof",
-   "plaats": "Delft",
-   "adres": "Henk van Riessenlaan 5",
-   "postcode": "2626AB",
-   "lat": 51.97869,
-   "lon": 4.36797,
-   "veld": "H1",
-   "dwf": "https://dwf.nevobo.nl/matches/7047d57f-6c85-4c96-9b0c-2f5e114959dc"
-  },
-  {
    "tijdstip": "2027-02-06T10:00:00+01:00",
    "thuis": "Inter Rijswijk MC 2",
    "uit": "VOLEVO MC 5",
@@ -10249,6 +10230,20 @@
    "lon": 4.83264,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/43c14c6e-5ed6-478a-b489-b3d717d9b1e1"
+  },
+  {
+   "tijdstip": "2027-02-06T16:00:00+01:00",
+   "thuis": "Kratos '08 JB 1",
+   "uit": "VOLEVO JB 2",
+   "status": "concept",
+   "hal": "Tanthof",
+   "plaats": "Delft",
+   "adres": "Henk van Riessenlaan 5",
+   "postcode": "2626AB",
+   "lat": 51.97869,
+   "lon": 4.36797,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/7047d57f-6c85-4c96-9b0c-2f5e114959dc"
   },
   {
    "tijdstip": "2027-02-06T16:00:00+01:00",
@@ -10503,20 +10498,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/17ad3840-11d5-491f-b112-a431c3c033ad"
   },
   {
-   "tijdstip": "2027-02-13T11:00:00+01:00",
-   "thuis": "VTC Woerden MA 1",
-   "uit": "VOLEVO MA 1",
-   "status": "concept",
-   "hal": "Thijs van der Polshal",
-   "plaats": "Woerden",
-   "adres": "Jozef Israëlslaan 58",
-   "postcode": "3443CT",
-   "lat": 52.09199,
-   "lon": 4.86971,
-   "veld": "4",
-   "dwf": "https://dwf.nevobo.nl/matches/ba133b9b-5414-4b68-b532-b445cce15808"
-  },
-  {
    "tijdstip": "2027-02-13T12:15:00+01:00",
    "thuis": "ZVH MA 1",
    "uit": "VOLEVO MA 3",
@@ -10711,6 +10692,20 @@
    "lon": 4.44556,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/2f48dee7-1072-4523-b99b-139bd38bde51"
+  },
+  {
+   "tijdstip": "2027-02-18T19:00:00+01:00",
+   "thuis": "VTC Woerden MA 1",
+   "uit": "VOLEVO MA 1",
+   "status": "concept",
+   "hal": "Thijs van der Polshal",
+   "plaats": "Woerden",
+   "adres": "Jozef Israëlslaan 58",
+   "postcode": "3443CT",
+   "lat": 52.09199,
+   "lon": 4.86971,
+   "veld": "4",
+   "dwf": "https://dwf.nevobo.nl/matches/ba133b9b-5414-4b68-b532-b445cce15808"
   },
   {
    "tijdstip": "2027-02-18T21:00:00+01:00",
