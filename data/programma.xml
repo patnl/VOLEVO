@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Wed, 30 Dec 2026 16:22:05 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:16:05 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
@@ -887,6 +887,14 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[4 feb 19:30: VOLEVO MA 3 - ZVH MA 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2125777</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125777</guid>
+      <description><![CDATA[Wedstrijd: 3000MA1K2 EB, Datum: donderdag 4 februari, 19:30, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
+      <pubDate>Thu, 04 Feb 2027 19:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[4 feb 21:00: VOLEVO DS 2 - Switch Hooglanderveen DS 1]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2009720</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2009720</guid>
@@ -1071,6 +1079,14 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[10 feb 19:00: Sovicos MC 1 - VOLEVO MC 7]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2125734</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125734</guid>
+      <description><![CDATA[Wedstrijd: 3000XC3P2 CE, Datum: woensdag 10 februari, 19:00, Speellocatie: Steenwijklaan, Steenwijklaan 16, 2541RL  's-Gravenhage]]></description>
+      <pubDate>Wed, 10 Feb 2027 19:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[12 feb 19:00: VOLEVO DS 7 - Gemini-Kangeroes DS 5]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2041513</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2041513</guid>
@@ -1131,14 +1147,6 @@
       <link>https://api.nevobo.nl/permalink/wedstrijd/2116928</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2116928</guid>
       <description><![CDATA[Wedstrijd: 3000MB2M2 DE, Datum: vrijdag 12 februari, 19:30, Speellocatie: SC Vreeloo, Veilingweg 16, 2678LN  De Lier]]></description>
-      <pubDate>Fri, 12 Feb 2027 19:30:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[12 feb 19:30: Sovicos MC 1 - VOLEVO MC 7]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2125734</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125734</guid>
-      <description><![CDATA[Wedstrijd: 3000XC3P2 CE, Datum: vrijdag 12 februari, 19:30, Speellocatie: Steenwijklaan, Steenwijklaan 16, 2541RL  's-Gravenhage]]></description>
       <pubDate>Fri, 12 Feb 2027 19:30:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
@@ -2055,10 +2063,10 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[20 mrt 14:30: VollinGo JB 1 - VOLEVO JB 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2120071</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120071</guid>
-      <description><![CDATA[Wedstrijd: 3000JB1D2 FE, Datum: zaterdag 20 maart, 14:30, Speellocatie: De Zebra, Goverwellesingel 10, 2807DZ  Gouda]]></description>
+      <title><![CDATA[20 mrt 14:30: VSTS MB 1 - VOLEVO MB 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2119406</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119406</guid>
+      <description><![CDATA[Wedstrijd: 3000MB1J2 ED, Datum: zaterdag 20 maart, 14:30, Speellocatie: De Sporthoeve, Vromade 1, 2411LG  Bodegraven]]></description>
       <pubDate>Sat, 20 Mar 2027 14:30:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
@@ -2087,10 +2095,10 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[20 mrt 16:30: VSTS MB 1 - VOLEVO MB 3]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2119406</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119406</guid>
-      <description><![CDATA[Wedstrijd: 3000MB1J2 ED, Datum: zaterdag 20 maart, 16:30, Speellocatie: De Sporthoeve, Vromade 1, 2411LG  Bodegraven]]></description>
+      <title><![CDATA[20 mrt 16:30: VollinGo JB 1 - VOLEVO JB 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2120071</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120071</guid>
+      <description><![CDATA[Wedstrijd: 3000JB1D2 FE, Datum: zaterdag 20 maart, 16:30, Speellocatie: De Zebra, Goverwellesingel 10, 2807DZ  Gouda]]></description>
       <pubDate>Sat, 20 Mar 2027 16:30:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
@@ -2405,14 +2413,6 @@
       <description><![CDATA[Wedstrijd: 3000H2F   DH, Datum: vrijdag 9 april, 19:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
       <pubDate>Fri, 09 Apr 2027 19:00:00 +0200</pubDate>
       <nevobo:status>gepland</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[9 apr 19:00: VOLEVO MA 3 - ZVH MA 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2125777</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2125777</guid>
-      <description><![CDATA[Wedstrijd: 3000MA1K2 EB, Datum: vrijdag 9 april, 19:00, Speellocatie: De Fluit, Fluitpolderplein 1, 2262ED  Leidschendam]]></description>
-      <pubDate>Fri, 09 Apr 2027 19:00:00 +0200</pubDate>
-      <nevobo:status>concept</nevobo:status>
     </item>
     <item>
       <title><![CDATA[9 apr 19:00: VOLEVO MC 2 - ZVH MC 1]]></title>
