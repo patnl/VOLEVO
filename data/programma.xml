@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Wed, 30 Dec 2026 08:20:52 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:22:05 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
@@ -1167,14 +1167,6 @@
       <nevobo:status>gepland</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[13 feb 9:00: Sliedrecht Sport XC 1 - VOLEVO MC 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2119926</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119926</guid>
-      <description><![CDATA[Wedstrijd: 3000XCTA2 DE, Datum: zaterdag 13 februari, 9:00, Speellocatie: De Basis, Benedenveer 3, 3363AW  Sliedrecht]]></description>
-      <pubDate>Sat, 13 Feb 2027 09:00:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[13 feb 12:15: ZVH MA 1 - VOLEVO MA 3]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2125773</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2125773</guid>
@@ -1220,6 +1212,14 @@
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2119770</guid>
       <description><![CDATA[Wedstrijd: 3000XC2Q2 BE, Datum: zaterdag 13 februari, 14:30, Speellocatie: Houtrust sporthal, Laan van Poot 22, 2566EC  's-Gravenhage]]></description>
       <pubDate>Sat, 13 Feb 2027 14:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[13 feb 14:45: Sliedrecht Sport XC 1 - VOLEVO MC 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2119926</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2119926</guid>
+      <description><![CDATA[Wedstrijd: 3000XCTA2 DE, Datum: zaterdag 13 februari, 14:45, Speellocatie: De Basis, Benedenveer 3, 3363AW  Sliedrecht]]></description>
+      <pubDate>Sat, 13 Feb 2027 14:45:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
