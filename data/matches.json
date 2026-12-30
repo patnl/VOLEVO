@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-30T07:01:20+00:00",
+ "gegenereerd": "2026-12-30T19:52:17+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -9994,6 +9994,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/bd0e2abb-11cc-4f20-9b70-0db483e199b7"
   },
   {
+   "tijdstip": "2027-02-04T19:30:00+01:00",
+   "thuis": "VOLEVO MA 3",
+   "uit": "ZVH MA 1",
+   "status": "concept",
+   "hal": "De Fluit",
+   "plaats": "Leidschendam",
+   "adres": "Fluitpolderplein 1",
+   "postcode": "2262ED",
+   "lat": 52.09332,
+   "lon": 4.39517,
+   "veld": "7",
+   "dwf": "https://dwf.nevobo.nl/matches/39cce6dd-f005-4753-9eed-d5ee3aeb4a62"
+  },
+  {
    "tijdstip": "2027-02-04T21:00:00+01:00",
    "thuis": "VOLEVO DS 2",
    "uit": "Switch Hooglanderveen DS 1",
@@ -10316,6 +10330,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/7962325c-aa99-4f4b-86d7-2c61f6b71157"
   },
   {
+   "tijdstip": "2027-02-10T19:00:00+01:00",
+   "thuis": "Sovicos MC 1",
+   "uit": "VOLEVO MC 7",
+   "status": "concept",
+   "hal": "Steenwijklaan",
+   "plaats": "'s-Gravenhage",
+   "adres": "Steenwijklaan 16",
+   "postcode": "2541RL",
+   "lat": 52.04496,
+   "lon": 4.28492,
+   "veld": "1",
+   "dwf": "https://dwf.nevobo.nl/matches/bab0faa7-33da-4bac-b61d-f27b77cc2cd3"
+  },
+  {
    "tijdstip": "2027-02-12T19:00:00+01:00",
    "thuis": "Castellum MC 3",
    "uit": "VOLEVO JC 2",
@@ -10428,20 +10456,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/21d9c8d8-7a01-42bd-a8ca-028c838c4cc1"
   },
   {
-   "tijdstip": "2027-02-12T19:30:00+01:00",
-   "thuis": "Sovicos MC 1",
-   "uit": "VOLEVO MC 7",
-   "status": "concept",
-   "hal": "Steenwijklaan",
-   "plaats": "'s-Gravenhage",
-   "adres": "Steenwijklaan 16",
-   "postcode": "2541RL",
-   "lat": 52.04496,
-   "lon": 4.28492,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/bab0faa7-33da-4bac-b61d-f27b77cc2cd3"
-  },
-  {
    "tijdstip": "2027-02-12T21:00:00+01:00",
    "thuis": "VOLEVO DS 5",
    "uit": "VOLEVO DS 6",
@@ -10482,20 +10496,6 @@
    "lon": 4.39517,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/86d70b00-4eea-4498-a509-8bc21967e1a5"
-  },
-  {
-   "tijdstip": "2027-02-13T09:00:00+01:00",
-   "thuis": "Sliedrecht Sport XC 1",
-   "uit": "VOLEVO MC 1",
-   "status": "concept",
-   "hal": "De Basis",
-   "plaats": "Sliedrecht",
-   "adres": "Benedenveer 3",
-   "postcode": "3363AW",
-   "lat": 51.82752,
-   "lon": 4.74483,
-   "veld": "2",
-   "dwf": "https://dwf.nevobo.nl/matches/17ad3840-11d5-491f-b112-a431c3c033ad"
   },
   {
    "tijdstip": "2027-02-13T12:15:00+01:00",
@@ -10580,6 +10580,20 @@
    "lon": 4.74464,
    "veld": "H1",
    "dwf": "https://dwf.nevobo.nl/matches/6f74baac-352d-4005-aceb-605df7f72c26"
+  },
+  {
+   "tijdstip": "2027-02-13T14:45:00+01:00",
+   "thuis": "Sliedrecht Sport XC 1",
+   "uit": "VOLEVO MC 1",
+   "status": "concept",
+   "hal": "De Basis",
+   "plaats": "Sliedrecht",
+   "adres": "Benedenveer 3",
+   "postcode": "3363AW",
+   "lat": 51.82752,
+   "lon": 4.74483,
+   "veld": "2",
+   "dwf": "https://dwf.nevobo.nl/matches/17ad3840-11d5-491f-b112-a431c3c033ad"
   },
   {
    "tijdstip": "2027-02-13T16:00:00+01:00",
@@ -12037,20 +12051,6 @@
    "dwf": "https://dwf.nevobo.nl/matches/99948ad7-7449-4d09-9dbe-229de18aff33"
   },
   {
-   "tijdstip": "2027-03-20T14:30:00+01:00",
-   "thuis": "VollinGo JB 1",
-   "uit": "VOLEVO JB 1",
-   "status": "concept",
-   "hal": "De Zebra",
-   "plaats": "Gouda",
-   "adres": "Goverwellesingel 10",
-   "postcode": "2807DZ",
-   "lat": 52.00562,
-   "lon": 4.74464,
-   "veld": "1",
-   "dwf": "https://dwf.nevobo.nl/matches/6dab0799-9c5e-45d6-893a-74d23c4ba56f"
-  },
-  {
    "tijdstip": "2027-03-20T15:00:00+01:00",
    "thuis": "Forza Hoogland DS 1",
    "uit": "VOLEVO DS 2",
@@ -12105,6 +12105,20 @@
    "lon": 4.75181,
    "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/8656dc2e-84c9-4391-bf69-0219ef548597"
+  },
+  {
+   "tijdstip": "2027-03-20T16:30:00+01:00",
+   "thuis": "VollinGo JB 1",
+   "uit": "VOLEVO JB 1",
+   "status": "concept",
+   "hal": "De Zebra",
+   "plaats": "Gouda",
+   "adres": "Goverwellesingel 10",
+   "postcode": "2807DZ",
+   "lat": 52.00562,
+   "lon": 4.74464,
+   "veld": "4",
+   "dwf": "https://dwf.nevobo.nl/matches/6dab0799-9c5e-45d6-893a-74d23c4ba56f"
   },
   {
    "tijdstip": "2027-03-20T17:30:00+01:00",
@@ -12651,20 +12665,6 @@
    "lon": 4.39517,
    "veld": "4",
    "dwf": "https://dwf.nevobo.nl/matches/e2746dc6-8b73-4bce-a4a1-62a30fa14a63"
-  },
-  {
-   "tijdstip": "2027-04-09T19:00:00+02:00",
-   "thuis": "VOLEVO MA 3",
-   "uit": "ZVH MA 1",
-   "status": "concept",
-   "hal": "De Fluit",
-   "plaats": "Leidschendam",
-   "adres": "Fluitpolderplein 1",
-   "postcode": "2262ED",
-   "lat": 52.09332,
-   "lon": 4.39517,
-   "veld": "7",
-   "dwf": "https://dwf.nevobo.nl/matches/39cce6dd-f005-4753-9eed-d5ee3aeb4a62"
   },
   {
    "tijdstip": "2027-04-09T19:00:00+02:00",
