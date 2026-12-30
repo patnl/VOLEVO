@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-29T20:20:02+00:00",
+ "gegenereerd": "2026-12-30T07:01:20+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -10778,6 +10778,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/65982603-159c-4bb2-8e3d-eb5ea7984281"
   },
   {
+   "tijdstip": "2027-02-20T14:00:00+01:00",
+   "thuis": "Monza MB 1",
+   "uit": "VOLEVO MB 4",
+   "status": "concept",
+   "hal": "De Wielepet",
+   "plaats": "Monster",
+   "adres": "Heijdseweg 9",
+   "postcode": "2681VN",
+   "lat": 52.02805,
+   "lon": 4.16851,
+   "veld": "3",
+   "dwf": "https://dwf.nevobo.nl/matches/70d3b2ca-167b-4e20-b548-a2effa041bb1"
+  },
+  {
    "tijdstip": "2027-02-20T15:30:00+01:00",
    "thuis": "VV Utrecht DS 4",
    "uit": "VOLEVO DS 2",
@@ -10804,20 +10818,6 @@
    "lon": 4.16851,
    "veld": "1",
    "dwf": "https://dwf.nevobo.nl/matches/f14fd019-689f-486f-8093-6623707e0650"
-  },
-  {
-   "tijdstip": "2027-02-20T16:00:00+01:00",
-   "thuis": "Monza MB 1",
-   "uit": "VOLEVO MB 4",
-   "status": "concept",
-   "hal": "De Wielepet",
-   "plaats": "Monster",
-   "adres": "Heijdseweg 9",
-   "postcode": "2681VN",
-   "lat": 52.02805,
-   "lon": 4.16851,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/70d3b2ca-167b-4e20-b548-a2effa041bb1"
   },
   {
    "tijdstip": "2027-02-26T19:30:00+01:00",
