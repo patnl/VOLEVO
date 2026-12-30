@@ -4,7 +4,7 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Tue, 29 Dec 2026 19:43:05 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:37:07 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
     <item>
       <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
@@ -1175,14 +1175,6 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
-      <title><![CDATA[13 feb 11:00: VTC Woerden MA 1 - VOLEVO MA 1]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2120902</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120902</guid>
-      <description><![CDATA[Wedstrijd: 3000MAHC2 DC, Datum: zaterdag 13 februari, 11:00, Speellocatie: Thijs van der Polshal, Jozef Israëlslaan 58, 3443CT  Woerden]]></description>
-      <pubDate>Sat, 13 Feb 2027 11:00:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
       <title><![CDATA[13 feb 12:15: ZVH MA 1 - VOLEVO MA 3]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2125773</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2125773</guid>
@@ -1295,6 +1287,14 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[18 feb 19:00: VTC Woerden MA 1 - VOLEVO MA 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2120902</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2120902</guid>
+      <description><![CDATA[Wedstrijd: 3000MAHC2 DC, Datum: donderdag 18 februari, 19:00, Speellocatie: Thijs van der Polshal, Jozef Israëlslaan 58, 3443CT  Woerden]]></description>
+      <pubDate>Thu, 18 Feb 2027 19:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[18 feb 21:00: VOLEVO DS 3 - Inter Rijswijk DS 2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2009694</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2009694</guid>
@@ -1335,6 +1335,14 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[20 feb 14:00: Monza MB 1 - VOLEVO MB 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2116918</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2116918</guid>
+      <description><![CDATA[Wedstrijd: 3000MB2M2 CE, Datum: zaterdag 20 februari, 14:00, Speellocatie: De Wielepet, Heijdseweg 9, 2681VN  Monster]]></description>
+      <pubDate>Sat, 20 Feb 2027 14:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[20 feb 15:30: VV Utrecht DS 4 - VOLEVO DS 2]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2009610</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2009610</guid>
@@ -1347,14 +1355,6 @@
       <link>https://api.nevobo.nl/permalink/wedstrijd/2125805</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2125805</guid>
       <description><![CDATA[Wedstrijd: 3000MA2K2 DF, Datum: zaterdag 20 februari, 16:00, Speellocatie: De Wielepet, Heijdseweg 9, 2681VN  Monster]]></description>
-      <pubDate>Sat, 20 Feb 2027 16:00:00 +0100</pubDate>
-      <nevobo:status>concept</nevobo:status>
-    </item>
-    <item>
-      <title><![CDATA[20 feb 16:00: Monza MB 1 - VOLEVO MB 4]]></title>
-      <link>https://api.nevobo.nl/permalink/wedstrijd/2116918</link>
-      <guid>https://api.nevobo.nl/permalink/wedstrijd/2116918</guid>
-      <description><![CDATA[Wedstrijd: 3000MB2M2 CE, Datum: zaterdag 20 februari, 16:00, Speellocatie: De Wielepet, Heijdseweg 9, 2681VN  Monster]]></description>
       <pubDate>Sat, 20 Feb 2027 16:00:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
