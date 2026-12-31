@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-30T19:52:17+00:00",
+ "gegenereerd": "2026-12-31T07:04:19+00:00",
  "wedstrijden": [
   {
    "tijdstip": "2026-09-03T21:00:00+02:00",
@@ -9052,7 +9052,7 @@
    "postcode": "3584AA",
    "lat": 52.07787,
    "lon": 5.14473,
-   "veld": "1",
+   "veld": "9",
    "dwf": "https://dwf.nevobo.nl/matches/455c9103-6d74-43ea-952a-2e4423b697db"
   },
   {
@@ -12051,6 +12051,20 @@
    "dwf": "https://dwf.nevobo.nl/matches/99948ad7-7449-4d09-9dbe-229de18aff33"
   },
   {
+   "tijdstip": "2027-03-20T14:30:00+01:00",
+   "thuis": "VSTS MB 1",
+   "uit": "VOLEVO MB 3",
+   "status": "concept",
+   "hal": "De Sporthoeve",
+   "plaats": "Bodegraven",
+   "adres": "Vromade 1",
+   "postcode": "2411LG",
+   "lat": 52.07717,
+   "lon": 4.75181,
+   "veld": "5",
+   "dwf": "https://dwf.nevobo.nl/matches/8656dc2e-84c9-4391-bf69-0219ef548597"
+  },
+  {
    "tijdstip": "2027-03-20T15:00:00+01:00",
    "thuis": "Forza Hoogland DS 1",
    "uit": "VOLEVO DS 2",
@@ -12091,20 +12105,6 @@
    "lon": 4.32616,
    "veld": "3",
    "dwf": "https://dwf.nevobo.nl/matches/46ff37f3-b978-4d0f-822d-d5564d077964"
-  },
-  {
-   "tijdstip": "2027-03-20T16:30:00+01:00",
-   "thuis": "VSTS MB 1",
-   "uit": "VOLEVO MB 3",
-   "status": "concept",
-   "hal": "De Sporthoeve",
-   "plaats": "Bodegraven",
-   "adres": "Vromade 1",
-   "postcode": "2411LG",
-   "lat": 52.07717,
-   "lon": 4.75181,
-   "veld": "3",
-   "dwf": "https://dwf.nevobo.nl/matches/8656dc2e-84c9-4391-bf69-0219ef548597"
   },
   {
    "tijdstip": "2027-03-20T16:30:00+01:00",

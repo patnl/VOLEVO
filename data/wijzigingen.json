@@ -1,6 +1,27 @@
 {
-  "bijgewerkt": "2026-12-30T19:52:17+00:00",
+  "bijgewerkt": "2026-12-31T07:04:19+00:00",
   "wijzigingen": [
+    {
+      "id": "verplaatst|2027-03-20T16:30:00+01:00|VSTS MB 1|VOLEVO MB 3|2027-03-20T14:30:00+01:00|VSTS MB 1|VOLEVO MB 3",
+      "gezien": "2026-12-31T07:04:19+00:00",
+      "soort": "verplaatst",
+      "thuis": "VSTS MB 1",
+      "uit": "VOLEVO MB 3",
+      "van": {
+        "tijdstip": "2027-03-20T16:30:00+01:00",
+        "hal": "De Sporthoeve",
+        "plaats": "Bodegraven",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-03-20T14:30:00+01:00",
+        "hal": "De Sporthoeve",
+        "plaats": "Bodegraven",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
     {
       "id": "verplaatst|2027-02-12T19:30:00+01:00|Sovicos MC 1|VOLEVO MC 7|2027-02-10T19:00:00+01:00|Sovicos MC 1|VOLEVO MC 7",
       "gezien": "2026-12-30T19:52:17+00:00",
@@ -2833,27 +2854,6 @@
       },
       "naar": {
         "tijdstip": "2027-01-23T12:30:00+01:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "verplaatst|2027-02-12T19:00:00+01:00|VOLEVO JA 1|Inter Rijswijk JA 1|2027-04-24T12:30:00+02:00|VOLEVO JA 1|Inter Rijswijk JA 1",
-      "gezien": "2026-12-22T23:29:24+00:00",
-      "soort": "verplaatst",
-      "thuis": "VOLEVO JA 1",
-      "uit": "Inter Rijswijk JA 1",
-      "van": {
-        "tijdstip": "2027-02-12T19:00:00+01:00",
-        "hal": "De Fluit",
-        "plaats": "Leidschendam",
-        "status": "concept"
-      },
-      "naar": {
-        "tijdstip": "2027-04-24T12:30:00+02:00",
         "hal": "De Fluit",
         "plaats": "Leidschendam",
         "status": "concept"
