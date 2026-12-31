@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:l3-8-opwarmen-2026-11-21t11-00-00-01-00-volevo-l3-8-kalinko-l3-2@volev
  o.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20261231T201043Z
 DTSTART:20261121T091500Z
 DTEND:20261121T100000Z
 SUMMARY:Opwarmen L3 8
@@ -20,7 +20,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:l3-8-2026-11-21t11-00-00-01-00-volevo-l3-8-kalinko-l3-2@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20261231T201043Z
 DTSTART:20261121T100000Z
 DTEND:20261121T111000Z
 SUMMARY:L3 8: 5 wedstrijden
@@ -29,5 +29,30 @@ DESCRIPTION:11:00 tegen Kalinko L3 2\n11:10 tegen VELO L3 5\n11:20 tegen V
  ELO L3 2\n11:30 tegen VELO L3 3\n11:40 tegen Zovoc L3 3\nActuele stand: ht
  tps://volevo.app/app/team.html
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:l3-8-opwarmen-2027-01-09t09-30-00-01-00-volevo-l3-8-zovoc-l3-3@volevo.
+ app
+DTSTAMP:20261231T201043Z
+DTSTART:20270109T074500Z
+DTEND:20270109T083000Z
+SUMMARY:Opwarmen L3 8
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
+ \nActuele stand: https://volevo.app/app/team.html
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:l3-8-2027-01-09t09-30-00-01-00-volevo-l3-8-zovoc-l3-3@volevo.app
+DTSTAMP:20261231T201043Z
+DTSTART:20270109T083000Z
+DTEND:20270109T101000Z
+SUMMARY:L3 8: 5 wedstrijden
+LOCATION:De Altis\, de Bruyn Kopsstraat 1\, 2288EC\, Rijswijk ZH
+DESCRIPTION:09:30 tegen Zovoc L3 3\n09:40 tegen Kalinko L3 5\n10:00 tegen 
+ VELO L3 4\n10:20 tegen Zovoc L3 3\n10:40 tegen Kalinko L3 5\nDit staat bij
+  Nevobo nog als concept en kan veranderen.\nActuele stand: https://volevo.
+ app/app/team.html
+STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
