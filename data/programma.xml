@@ -4,8 +4,80 @@
     <title>RSS feed Nederlandse Volleybalbond</title>
     <link>https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss</link>
     <description>Wedstrijdprogramma van de Nederlandse volleybalcompetitie, georganiseerd door de Nederlandse Volleybalbond</description>
-    <lastBuildDate>Thu, 31 Dec 2026 10:04:05 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:56:05 +0100</lastBuildDate>
     <atom:link href="https://api.nevobo.nl/export/vereniging/CNZ6B97/programma.rss" rel="self" type="text/xml"/>
+    <item>
+      <title><![CDATA[9 jan 9:30: VELO L2 1 - VOLEVO L2 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128889</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128889</guid>
+      <description><![CDATA[Wedstrijd: 3000VH22AECD, Datum: zaterdag 9 januari, 9:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:30: VOLEVO L3 1 - VOLEVO L3 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129100</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129100</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BECD, Datum: zaterdag 9 januari, 9:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:30: Inter Rijswijk L3 5 - VOLEVO L3 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128934</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128934</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31CECD, Datum: zaterdag 9 januari, 9:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:30: VOLEVO L3 8 - Zovoc L3 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129110</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129110</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32BECD, Datum: zaterdag 9 januari, 9:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:40: VOLEVO L2 3 - Kalinko L2 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128885</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128885</guid>
+      <description><![CDATA[Wedstrijd: 3000VH22AEDA, Datum: zaterdag 9 januari, 9:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:40: Kalinko L3 2 - VOLEVO L3 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129096</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129096</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BEBC, Datum: zaterdag 9 januari, 9:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:40: VOLEVO L3 4 - Inter Rijswijk L3 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129101</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129101</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BEDA, Datum: zaterdag 9 januari, 9:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:40: VOLEVO L3 3 - Inter Rijswijk L3 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128935</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128935</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31CEDA, Datum: zaterdag 9 januari, 9:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:40: Kalinko L3 5 - VOLEVO L3 8]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129106</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129106</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32BEBC, Datum: zaterdag 9 januari, 9:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
     <item>
       <title><![CDATA[9 jan 9:45: Zovoc JB - VOLEVO JB]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2113390</link>
@@ -31,6 +103,222 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[9 jan 9:50: VOLEVO L3 2 - Kalinko L3 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128913</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128913</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31AECB, Datum: zaterdag 9 januari, 9:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:50: VOLEVO L3 5 - DEO L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128948</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128948</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31DEAD, Datum: zaterdag 9 januari, 9:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 9:50: VELO L3 2 - VOLEVO L3 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128978</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128978</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32CECB, Datum: zaterdag 9 januari, 9:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 09:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:00: VOLEVO L2 3 - VELO L2 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128886</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128886</guid>
+      <description><![CDATA[Wedstrijd: 3000VH22AEDE, Datum: zaterdag 9 januari, 10:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:00: VOLEVO L3 1 - Inter Rijswijk L3 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129097</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129097</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BECA, Datum: zaterdag 9 januari, 10:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:00: VOLEVO L3 4 - Kalinko L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129102</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129102</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BEDB, Datum: zaterdag 9 januari, 10:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:00: VOLEVO L3 3 - Kalinko L3 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128936</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128936</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31CEDB, Datum: zaterdag 9 januari, 10:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:00: VOLEVO L3 8 - VELO L3 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129107</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129107</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32BECA, Datum: zaterdag 9 januari, 10:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:10: VOLEVO L2 3 - Kratos '08 L2 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128897</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128897</guid>
+      <description><![CDATA[Wedstrijd: 3000VH22AEDB, Datum: zaterdag 9 januari, 10:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:10: Zovoc L3 1 - VOLEVO L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128917</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128917</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31AEDC, Datum: zaterdag 9 januari, 10:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:10: Inter Rijswijk L3 4 - VOLEVO L3 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128942</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128942</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31DEBA, Datum: zaterdag 9 januari, 10:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:10: VOLEVO L3 6 - Zovoc L3 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128977</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128977</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32CEBA, Datum: zaterdag 9 januari, 10:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:20: VOLEVO L3 4 - VOLEVO L3 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129103</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129103</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BEDC, Datum: zaterdag 9 januari, 10:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:20: VOLEVO L3 3 - Inter Rijswijk L3 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128937</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128937</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31CEDC, Datum: zaterdag 9 januari, 10:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:20: Zovoc L3 3 - VOLEVO L3 8]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129113</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129113</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32BEDC, Datum: zaterdag 9 januari, 10:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:30: VOLEVO L3 2 - Inter Rijswijk L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128911</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128911</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31AECA, Datum: zaterdag 9 januari, 10:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:30: Netwerk L3 1 - VOLEVO L3 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128941</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128941</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31DECA, Datum: zaterdag 9 januari, 10:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:30: Kalinko L3 4 - VOLEVO L3 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128981</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128981</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32CEDB, Datum: zaterdag 9 januari, 10:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:40: Zovoc L2 3 - VOLEVO L2 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128888</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128888</guid>
+      <description><![CDATA[Wedstrijd: 3000VH22AEFD, Datum: zaterdag 9 januari, 10:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:40: Inter Rijswijk L3 1 - VOLEVO L3 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129104</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129104</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BEAD, Datum: zaterdag 9 januari, 10:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:40: VOLEVO L3 1 - Kalinko L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129099</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129099</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31BECB, Datum: zaterdag 9 januari, 10:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:40: Inter Rijswijk L3 3 - VOLEVO L3 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128938</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128938</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31CEAD, Datum: zaterdag 9 januari, 10:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:40: VOLEVO L3 8 - Kalinko L3 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129109</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129109</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32BECB, Datum: zaterdag 9 januari, 10:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:50: VOLEVO L2 1 - Zovoc L2 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129086</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129086</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21BECD, Datum: zaterdag 9 januari, 10:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:50: Kalinko L3 3 - VOLEVO L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128910</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128910</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31AEBC, Datum: zaterdag 9 januari, 10:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:50: DEO L3 2 - VOLEVO L3 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128945</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128945</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31DEDA, Datum: zaterdag 9 januari, 10:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 10:50: VOLEVO L3 6 - VELO L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128975</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128975</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32CEBC, Datum: zaterdag 9 januari, 10:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 10:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[9 jan 11:00: VOLEVO JA - Madjoe JA]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2112202</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2112202</guid>
@@ -44,6 +332,150 @@
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2113439</guid>
       <description><![CDATA[Wedstrijd: 8000V-JC02EA, Datum: zaterdag 9 januari, 11:00, Speellocatie: Yvonne van Gennip Sporthal, Sportweg 7, 2024CN  Haarlem]]></description>
       <pubDate>Sat, 09 Jan 2027 11:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:00: Kalinko L2 1 - VOLEVO L2 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129087</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129087</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21BEBC, Datum: zaterdag 9 januari, 11:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:00: VOLEVO L3 2 - Zovoc L3 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128914</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128914</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31AECD, Datum: zaterdag 9 januari, 11:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:00: VOLEVO L3 5 - Inter Rijswijk L3 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128939</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128939</guid>
+      <description><![CDATA[Wedstrijd: 3000VH31DEAB, Datum: zaterdag 9 januari, 11:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:00: Zovoc L3 4 - VOLEVO L3 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128974</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128974</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32CEAB, Datum: zaterdag 9 januari, 11:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:10: Zovoc L2 2 - VOLEVO L2 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128870</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128870</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21AEDE, Datum: zaterdag 9 januari, 11:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:10: VOLEVO L3 7 - Zovoc L3 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128959</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128959</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32AEEF, Datum: zaterdag 9 januari, 11:10, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:10:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:20: VOLEVO L2 2 - Monza L2 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128871</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128871</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21AEEC, Datum: zaterdag 9 januari, 11:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:20: VOLEVO L2 1 - Inter Rijswijk L2 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129089</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129089</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21BECA, Datum: zaterdag 9 januari, 11:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:20: VOLEVO L3 7 - VELO L3 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128960</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128960</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32AEEC, Datum: zaterdag 9 januari, 11:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:20: VOLEVO L4 5 - Sovicos L4 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129151</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129151</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42CEDC, Datum: zaterdag 9 januari, 11:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:20: Kratos '08 L4 3 - VOLEVO L4 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129147</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129147</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42CEEB, Datum: zaterdag 9 januari, 11:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:30: Zovoc L2 1 - VOLEVO L2 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129092</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129092</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21BEDC, Datum: zaterdag 9 januari, 11:30, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:30:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:40: VOLEVO L2 2 - Inter Rijswijk L2 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128872</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128872</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21AEEA, Datum: zaterdag 9 januari, 11:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:40: Kalinko L3 6 - VOLEVO L3 7]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128951</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128951</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32AEDE, Datum: zaterdag 9 januari, 11:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:40: VOLEVO L4 4 - VOLEVO L4 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129144</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129144</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42CEBD, Datum: zaterdag 9 januari, 11:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:50: Kalinko L2 2 - VOLEVO L2 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128868</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128868</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21AEBE, Datum: zaterdag 9 januari, 11:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:50: VOLEVO L2 1 - Kalinko L2 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129093</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129093</guid>
+      <description><![CDATA[Wedstrijd: 3000VH21BECB, Datum: zaterdag 9 januari, 11:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:50:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 11:50: DEO L3 1 - VOLEVO L3 7]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128958</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128958</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32AEBE, Datum: zaterdag 9 januari, 11:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 11:50:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
@@ -79,11 +511,107 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[9 jan 12:00: VOLEVO L4 1 - VELO L4 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129137</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129137</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42BEAD, Datum: zaterdag 9 januari, 12:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:20: VOLEVO L4 2 - VELO L4 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129134</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129134</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42AECB, Datum: zaterdag 9 januari, 12:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:20: VOLEVO L4 4 - VELO L4 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129153</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129153</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42CEBA, Datum: zaterdag 9 januari, 12:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:20: VOLEVO L4 5 - Kratos '08 L4 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129149</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129149</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42CEDE, Datum: zaterdag 9 januari, 12:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:40: VOLEVO L4 2 - Zovoc L4 10]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129129</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129129</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42AECE, Datum: zaterdag 9 januari, 12:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:40: VOLEVO L4 1 - Kratos '08 L4 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129142</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129142</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42BEAB, Datum: zaterdag 9 januari, 12:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:40: Sovicos L4 3 - VOLEVO L4 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129150</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129150</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42CECB, Datum: zaterdag 9 januari, 12:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 12:40: Zovoc L4 11 - VOLEVO L4 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129154</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129154</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42CEFD, Datum: zaterdag 9 januari, 12:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 12:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[9 jan 13:00: VOLEVO JB - Volley2B JB]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2113393</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2113393</guid>
       <description><![CDATA[Wedstrijd: 8000V-JB06BD, Datum: zaterdag 9 januari, 13:00, Speellocatie: Swanla, Burgemeester Klinkhamerweg 86, 2761BJ  Zevenhuizen ZH]]></description>
       <pubDate>Sat, 09 Jan 2027 13:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 13:00: Kalinko L4 4 - VOLEVO L4 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129140</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129140</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42BECA, Datum: zaterdag 9 januari, 13:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 13:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 13:20: Kratos '08 L4 1 - VOLEVO L4 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129131</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129131</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42AEAC, Datum: zaterdag 9 januari, 13:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 13:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 13:20: Monza L4 2 - VOLEVO L4 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129157</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129157</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42DEAB, Datum: zaterdag 9 januari, 13:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 13:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 13:40: Sovicos L4 1 - VOLEVO L4 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129132</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129132</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42AEDC, Datum: zaterdag 9 januari, 13:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 13:40:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
@@ -119,6 +647,30 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[9 jan 14:00: VOLEVO L4 3 - Kalinko L4 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129158</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129158</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42DEBC, Datum: zaterdag 9 januari, 14:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 14:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 14:20: Sovicos L4 2 - VOLEVO L4 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129159</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129159</guid>
+      <description><![CDATA[Wedstrijd: 3000VH42DEDB, Datum: zaterdag 9 januari, 14:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 14:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 14:40: Zovoc L5 6 - VOLEVO L5 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129072</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129072</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52AEBC, Datum: zaterdag 9 januari, 14:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 14:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[9 jan 15:00: AMVJ-Martinus JA - VOLEVO JA]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2112198</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2112198</guid>
@@ -135,11 +687,139 @@
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
+      <title><![CDATA[9 jan 15:00: VOLEVO L5 4 - VELO L5 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129067</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129067</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52AEEF, Datum: zaterdag 9 januari, 15:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:00: VOLEVO L5 1 - VOLEVO L5 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129078</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129078</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52BECD, Datum: zaterdag 9 januari, 15:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:20: VELO L5 3 - VOLEVO L5 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129071</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129071</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52AEFC, Datum: zaterdag 9 januari, 15:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:20: VOLEVO L5 5 - VOLEVO L5 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129081</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129081</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52CEAB, Datum: zaterdag 9 januari, 15:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:40: VOLEVO L5 3 - Kalinko L5 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129065</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129065</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52AECD, Datum: zaterdag 9 januari, 15:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:40: VOLEVO L5 4 - PQV Westland - Data Giants L5 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129070</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129070</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52AEEA, Datum: zaterdag 9 januari, 15:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:40: VOLEVO L5 1 - Kalinko L5 3]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129074</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129074</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52BECA, Datum: zaterdag 9 januari, 15:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 15:40: VOLEVO L5 6 - VELO L5 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129077</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129077</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52BEDB, Datum: zaterdag 9 januari, 15:40, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 15:40:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
       <title><![CDATA[9 jan 16:00: VOLEVO JC - Spaarnestad JC]]></title>
       <link>https://api.nevobo.nl/permalink/wedstrijd/2113440</link>
       <guid>https://api.nevobo.nl/permalink/wedstrijd/2113440</guid>
       <description><![CDATA[Wedstrijd: 8000V-JC02EB, Datum: zaterdag 9 januari, 16:00, Speellocatie: Yvonne van Gennip Sporthal, Sportweg 7, 2024CN  Haarlem]]></description>
       <pubDate>Sat, 09 Jan 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:00: Zovoc L5 6 - VOLEVO L5 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129069</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129069</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52AEBE, Datum: zaterdag 9 januari, 16:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:00: Kalinko L5 3 - VOLEVO L5 6]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129073</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129073</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52BEAD, Datum: zaterdag 9 januari, 16:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:00: VELO L5 1 - VOLEVO L5 1]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129076</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129076</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52BEBC, Datum: zaterdag 9 januari, 16:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:00: VELO L5 2 - VOLEVO L5 5]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129080</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129080</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52CECA, Datum: zaterdag 9 januari, 16:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:00: Kalinko L5 4 - VOLEVO L5 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129083</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129083</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52CEDB, Datum: zaterdag 9 januari, 16:00, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:00:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:20: VOLEVO L5 5 - Kalinko L5 4]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129079</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129079</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52CEAD, Datum: zaterdag 9 januari, 16:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 16:20: VOLEVO L5 2 - VELO L5 2]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2129082</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2129082</guid>
+      <description><![CDATA[Wedstrijd: 3000VH52CEBC, Datum: zaterdag 9 januari, 16:20, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 16:20:00 +0100</pubDate>
+      <nevobo:status>concept</nevobo:status>
+    </item>
+    <item>
+      <title><![CDATA[9 jan 17:50: VELO L3 1 - VOLEVO L3 7]]></title>
+      <link>https://api.nevobo.nl/permalink/wedstrijd/2128957</link>
+      <guid>https://api.nevobo.nl/permalink/wedstrijd/2128957</guid>
+      <description><![CDATA[Wedstrijd: 3000VH32AEAE, Datum: zaterdag 9 januari, 17:50, Speellocatie: De Altis, de Bruyn Kopsstraat 1, 2288EC  Rijswijk ZH]]></description>
+      <pubDate>Sat, 09 Jan 2027 17:50:00 +0100</pubDate>
       <nevobo:status>concept</nevobo:status>
     </item>
     <item>
