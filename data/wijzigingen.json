@@ -1,6 +1,27 @@
 {
-  "bijgewerkt": "2027-01-01T20:18:03+00:00",
+  "bijgewerkt": "2027-01-02T07:01:56+00:00",
   "wijzigingen": [
+    {
+      "id": "verplaatst|2027-04-03T11:00:00+02:00|Leython DC MC 4|VOLEVO JC 2|2027-04-02T19:30:00+02:00|Leython DC MC 4|VOLEVO JC 2",
+      "gezien": "2027-01-02T07:01:56+00:00",
+      "soort": "verplaatst",
+      "thuis": "Leython DC MC 4",
+      "uit": "VOLEVO JC 2",
+      "van": {
+        "tijdstip": "2027-04-03T11:00:00+02:00",
+        "hal": "De Bloemerd",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "naar": {
+        "tijdstip": "2027-04-02T19:30:00+02:00",
+        "hal": "De Does",
+        "plaats": "Leiderdorp",
+        "status": "concept"
+      },
+      "veldVoorheen": null,
+      "officials": []
+    },
     {
       "id": "verplaatst|2027-01-16T16:30:00+01:00|Inter Rijswijk MA 2|VOLEVO MA 2|2027-01-29T19:30:00+01:00|Inter Rijswijk MA 2|VOLEVO MA 2",
       "gezien": "2027-01-01T20:18:03+00:00",
@@ -2740,22 +2761,6 @@
       "soort": "nieuw",
       "thuis": "VOLEVO L5 4",
       "uit": "PQV Westland - Data Giants L5 1",
-      "van": null,
-      "naar": {
-        "tijdstip": "2027-01-09T15:40:00+01:00",
-        "hal": "De Altis",
-        "plaats": "Rijswijk ZH",
-        "status": "concept"
-      },
-      "veldVoorheen": null,
-      "officials": []
-    },
-    {
-      "id": "nieuw|None|2027-01-09T15:40:00+01:00|VOLEVO L5 6|VELO L5 1",
-      "gezien": "2026-12-31T20:10:09+00:00",
-      "soort": "nieuw",
-      "thuis": "VOLEVO L5 6",
-      "uit": "VELO L5 1",
       "van": null,
       "naar": {
         "tijdstip": "2027-01-09T15:40:00+01:00",
