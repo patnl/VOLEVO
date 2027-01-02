@@ -8,37 +8,35 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:ja-opwarmen-2027-01-09t11-00-00-01-00-volevo-ja-madjoe-ja@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T091500Z
 DTEND:20270109T100000Z
 SUMMARY:Opwarmen JA
 LOCATION:Thijs van der Polshal\, Jozef Israëlslaan 58\, 3443CT\, Woerden
 DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
  \nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-2027-01-09t11-00-00-01-00-volevo-ja-madjoe-ja@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T100000Z
 DTEND:20270109T120000Z
 SUMMARY:JA: 2 wedstrijden
 LOCATION:Thijs van der Polshal\, Jozef Israëlslaan 58\, 3443CT\, Woerden
-DESCRIPTION:11:00 tegen Madjoe JA\n12:00 tegen AVV Keistad JA\nDit staat b
- ij Nevobo nog als concept en kan veranderen.\nActuele stand: https://volev
- o.app/app/team.html
-STATUS:TENTATIVE
+DESCRIPTION:11:00 tegen Madjoe JA\n12:00 tegen AVV Keistad JA\nActuele sta
+ nd: https://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ja-2027-01-09t14-00-00-01-00-volevo-ja-zovoc-ja@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T130000Z
 DTEND:20270109T150000Z
 SUMMARY:JA: 2 wedstrijden
 LOCATION:Thijs van der Polshal\, Jozef Israëlslaan 58\, 3443CT\, Woerden
-DESCRIPTION:14:00 tegen Zovoc JA\n15:00 tegen AMVJ-Martinus JA\nDit staat 
- bij Nevobo nog als concept en kan veranderen.\nActuele stand: https://vole
- vo.app/app/team.html
-STATUS:TENTATIVE
+DESCRIPTION:14:00 tegen Zovoc JA\n15:00 tegen AMVJ-Martinus JA\nActuele st
+ and: https://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

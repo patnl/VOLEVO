@@ -8,47 +8,44 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:jc-opwarmen-2027-01-09t11-00-00-01-00-volevo-jc-zovoc-jc@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T091500Z
 DTEND:20270109T100000Z
 SUMMARY:Opwarmen JC
 LOCATION:Yvonne van Gennip Sporthal\, Sportweg 7\, 2024CN\, Haarlem
 DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
  \nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-2027-01-09t11-00-00-01-00-volevo-jc-zovoc-jc@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T100000Z
 DTEND:20270109T120000Z
 SUMMARY:JC: 2 wedstrijden
 LOCATION:Yvonne van Gennip Sporthal\, Sportweg 7\, 2024CN\, Haarlem
-DESCRIPTION:11:00 tegen Zovoc JC\n12:00 tegen Limes JC\nDit staat bij Nevo
- bo nog als concept en kan veranderen.\nActuele stand: https://volevo.app/a
- pp/team.html
-STATUS:TENTATIVE
+DESCRIPTION:11:00 tegen Zovoc JC\n12:00 tegen Limes JC\nActuele stand: htt
+ ps://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-2027-01-09t14-00-00-01-00-v-v-ouderkerk-jc-volevo-jc@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T130000Z
 DTEND:20270109T150000Z
 SUMMARY:JC uit tegen V.V.Ouderkerk JC
 LOCATION:Yvonne van Gennip Sporthal\, Sportweg 7\, 2024CN\, Haarlem
-DESCRIPTION:Veld H1\nDit staat bij Nevobo nog als concept en kan verandere
- n.\nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+DESCRIPTION:Veld H1\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jc-2027-01-09t16-00-00-01-00-volevo-jc-spaarnestad-jc@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T150000Z
 DTEND:20270109T170000Z
 SUMMARY:JC thuis tegen Spaarnestad JC
 LOCATION:Yvonne van Gennip Sporthal\, Sportweg 7\, 2024CN\, Haarlem
-DESCRIPTION:Veld CC\nDit staat bij Nevobo nog als concept en kan verandere
- n.\nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+DESCRIPTION:Veld CC\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

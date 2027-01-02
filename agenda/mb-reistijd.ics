@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:mb-heen-2026-11-29t09-50-00-01-00-vv-amsterdam-mb-volevo-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20261129T065500Z
 DTEND:20261129T080500Z
 SUMMARY:Reistijd MB naar Topsportcentrum Almere
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mb-opwarmen-2026-11-29t09-50-00-01-00-vv-amsterdam-mb-volevo-mb@volevo
  .app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20261129T080500Z
 DTEND:20261129T085000Z
 SUMMARY:Opwarmen MB
@@ -33,7 +33,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-2026-11-29t09-50-00-01-00-vv-amsterdam-mb-volevo-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20261129T085000Z
 DTEND:20261129T122000Z
 SUMMARY:MB: 3 wedstrijden
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mb-terug-2026-11-29t09-50-00-01-00-vv-amsterdam-mb-volevo-mb@volevo.ap
  p
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20261129T122000Z
 DTEND:20261129T133000Z
 SUMMARY:Reistijd MB terug naar De Fluit
@@ -58,7 +58,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-heen-2027-01-09t09-45-00-01-00-volevo-mb-atak-55-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T065500Z
 DTEND:20270109T080000Z
 SUMMARY:Reistijd MB naar Kees Boekehal
@@ -66,61 +66,58 @@ LOCATION:Sporthal De Fluit\, Fluitpolderplein 3\, 2262 ED Leidschendam
 DESCRIPTION:Verzamelen en vertrekken bij De Fluit\, om 45 minuten voor de 
  aanvang in de zaal te zijn.\nOngeveer 65 minuten (71 km). Dit is een schat
  ting\, zonder files.\nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-opwarmen-2027-01-09t09-45-00-01-00-volevo-mb-atak-55-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T080000Z
 DTEND:20270109T084500Z
 SUMMARY:Opwarmen MB
 LOCATION:Kees Boekehal\, Kees Boekelaan 18\, 3723BA\, Bilthoven
 DESCRIPTION:In de zaal: omkleden en opwarmen\, 45 minuten voor de aanvang.
  \nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-2027-01-09t09-45-00-01-00-volevo-mb-atak-55-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T084500Z
 DTEND:20270109T104500Z
 SUMMARY:MB thuis tegen Atak'55 MB
 LOCATION:Kees Boekehal\, Kees Boekelaan 18\, 3723BA\, Bilthoven
-DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
- .\nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-2027-01-09t12-00-00-01-00-volevo-mb-vhz-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T110000Z
 DTEND:20270109T130000Z
 SUMMARY:MB thuis tegen VHZ MB
 LOCATION:Kees Boekehal\, Kees Boekelaan 18\, 3723BA\, Bilthoven
-DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
- .\nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-2027-01-09t14-00-00-01-00-volley2b-mb-volevo-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T130000Z
 DTEND:20270109T150000Z
 SUMMARY:MB uit tegen Volley2B MB
 LOCATION:Kees Boekehal\, Kees Boekelaan 18\, 3723BA\, Bilthoven
-DESCRIPTION:Veld 2\nDit staat bij Nevobo nog als concept en kan veranderen
- .\nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+DESCRIPTION:Veld 2\nActuele stand: https://volevo.app/app/team.html
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mb-terug-2027-01-09t09-45-00-01-00-volevo-mb-atak-55-mb@volevo.app
-DTSTAMP:20261229T122946Z
+DTSTAMP:20270102T070209Z
 DTSTART:20270109T150000Z
 DTEND:20270109T160500Z
 SUMMARY:Reistijd MB terug naar De Fluit
 LOCATION:Kees Boekehal\, Kees Boekelaan 18\, 3723BA\, Bilthoven
 DESCRIPTION:Ongeveer 65 minuten (71 km). Dit is een schatting\, zonder fil
  es.\nActuele stand: https://volevo.app/app/team.html
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
